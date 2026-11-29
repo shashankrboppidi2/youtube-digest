@@ -579,3 +579,227 @@ Ruchir Sharma warns that rising rates are deflating the AI financing bubble, mak
 
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 16:29Z -->
+
+## TL;DR
+
+**Most bullish:**  
+- **AI sector overall** — 1 video – Elad Gil sees a “punctuated‑equilibrium” wave that will create big winners after rapid early growth (Sourcery)  
+- **AI‑driven cyber‑security** — 1 video – Elad Gil’s firm just invested in a company it believes can become the market leader (Sourcery)  
+- **AI‑security services** — 1 video – Kate Smaje notes 80% of executives expect productivity gains from AI agents, driving demand for security‑focused consulting (The Information)  
+- **AMD** — 1 video – Jose Najarro highlights massive AI‑accelerator orders, CPU shortages and strong cash giving upside (Jose Najarro Stocks)  
+- **NVDA** — 1 video – Wall Street Journal cites “handshake deals … back on the table” after Jensen Huang’s return, supporting near‑term GPU demand (Big Technology)  
+
+**Most cautious:**  
+- **AMD** — 1 video – Large share grant to OpenAI/Meta (≈19.5% of shares) creates dilution risk (Jose Najarro Stocks)  
+- **NVDA** — 1 video – Governance concerns (lack of succession plan) and Elon Musk’s warning of lost deals raise risk (Big Technology)  
+- **AI agents ROI** — 1 video – Only 6% of firms report measurable ROI from AI agents, limiting near‑term value (The Information)  
+- **China AI sector** – 1 video – Export controls and loss of ability to rent Nvidia GPUs abroad tighten compute supply for Chinese labs (Big Technology)  
+- **Data‑center financing** – 1 video – Yields on data‑center‑linked bonds spiked, stalling IPOs and making chip financing harder (The Information)  
+
+**Trends:**  
+- AI‑driven cyber‑security investments are accelerating as firms seek market‑leading solutions (Sourcery)  
+- Chinese AI labs are losing the “fallback” of renting Nvidia GPUs in Southeast Asia, tightening compute supply (Big Technology)  
+- OpenAI’s internal chip development could erode Nvidia’s dominant demand source (The Information)  
+
+**Risks & black swans:**  
+- Unregulated short‑seller research can trigger sudden double‑digit drops in AI‑related stocks (Six Five Media)  
+- Governance and succession risks at Nvidia could derail its growth trajectory (Big Technology)  
+- Tightening export controls on advanced chips threaten revenue for China‑focused AI companies (Big Technology)  
+- Rising bond yields on data‑center financing could choke funding for new data‑center projects and chip purchases (The Information)  
+
+**Private & pre‑IPO watch:**  
+- **CoreWeave** — private cloud‑GPU provider; stock up 22% today but down 10% over the month after a scandal, indicating volatility (Big Technology)
+
+## What Does Jensen's Comeback Mean for China's AI Industry?
+
+**Big Technology** · 7:03 · Nov 27 · [watch](https://www.youtube.com/watch?v=t-Qi3n7YUTo)
+
+**Bottom line:** Jensen Huang’s return stabilizes Nvidia in the short term, but heightened export controls and governance concerns create both upside for U.S. AI players and downside risk for China‑focused AI and chip supply chains.
+
+**Signals:**
+- 🟢 **Bullish** NVDA – Wall Street Journal note that “handshake deals … are back on the table” and Jensen’s comeback eases immediate supply‑chain worries, supporting near‑term demand for Nvidia GPUs [2:02](https://youtu.be/t-Qi3n7YUTo?t=122).
+- 🔴 **Cautious** NVDA – Elon Musk warning that “critical deals will be lost” without Jensen and the board’s lack of succession plan raise governance risk [1:01](https://youtu.be/t-Qi3n7YUTo?t=61).
+- 🔴 **Cautious** China AI sector – Robert Bygone’s X post flags that Chinese labs lose the ability to rent Nvidia chips abroad and face equipment shortages for domestic chips, threatening revenue for China‑based AI firms [6:05](https://youtu.be/t-Qi3n7YUTo?t=365).
+
+**AI & private markets:**
+- CoreWeave (private cloud‑GPU provider) is up 22% today but down 10% over the past month, reflecting volatility after the scandal [1:01](https://youtu.be/t-Qi3n7YUTo?t=61).
+- Chinese AI labs lose the “fallback” of renting Nvidia GPUs in Southeast Asia as that loophole closes, tightening their compute supply [6:05](https://youtu.be/t-Qi3n7YUTo?t=365).
+- Distillation‑based model copying becomes harder as OpenAI and Anthropic restrict access, forcing Chinese labs to fund more independent training, increasing cash burn [6:05](https://youtu.be/t-Qi3n7YUTo?t=365).
+
+**Moats, risks & black swans:**
+- Moat: Nvidia’s dominance in high‑performance GPUs for AI training and inference remains unmatched, underpinning its pricing power [0:00](https://youtu.be/t-Qi3n7YUTo?t=0).
+- Risk: Governance risk at Nvidia – reliance on Jensen’s personal relationships, lack of formal contracts, and no clear succession plan could trigger supply‑chain disruptions if he departs again [1:01](https://youtu.be/t-Qi3n7YUTo?t=61).
+- Black swan: Rapid implementation of stricter U.S. export controls could abruptly cut off Chinese access to Nvidia chips, collapsing the nascent Chinese AI compute market [4:04](https://youtu.be/t-Qi3n7YUTo?t=244).
+
+**Key insights:**
+- Export‑control tightening is likely to become “much more difficult” for Chinese AI labs to obtain Nvidia GPUs, creating a structural headwind for China’s AI industry [4:04](https://youtu.be/t-Qi3n7YUTo?t=244).
+- Nvidia has formed a new National Security and Export‑Control Committee and is hiring a chief compliance officer, signaling a shift toward formalized compliance after the scandal [5:04](https://youtu.be/t-Qi3n7YUTo?t=304).
+- The “handshake” deal model that sustained Nvidia’s supply chain is being replaced by formal contracts, which could reduce flexibility but increase predictability for customers [2:02](https://youtu.be/t-Qi3n7YUTo?t=122).
+
+**Jump to:** [2:02](https://youtu.be/t-Qi3n7YUTo?t=122) handshake deals back on the table · [4:04](https://youtu.be/t-Qi3n7YUTo?t=244) export‑control tightening impacts China · [5:04](https://youtu.be/t-Qi3n7YUTo?t=304) Nvidia’s new compliance committee and CCO search
+
+## If You Own AMD Stock ... GET READY!!
+
+**Jose Najarro Stocks** · 22:35 · Nov 26 · [watch](https://www.youtube.com/watch?v=CoBWpQcrtFg)
+
+**Bottom line:** AMD’s AI‑focused product rollout, massive purchase commitments and ample cash give the company strong upside, but the large share grant to OpenAI/Meta creates dilution risk that investors must weigh.
+
+**Signals:**
+- 🟢 Bullish AMD – Jose Najarro – stock down 37.5% from 52‑week high but up ~90% YTD; forward P/E 24‑26, price target $350‑$375 [0:00](https://youtu.be/CoBWpQcrtFg?t=0)
+- 🟢 Bullish AMD – Jose Najarro – CPU shortage and Intel supply‑chain lag will boost AMD CPU demand [1:00](https://youtu.be/CoBWpQcrtFg?t=60)
+- 🟢 Bullish AMD – Jose Najarro – MI455 AI accelerator and Helios rack shipping, ramp through 2027 adds top‑ and bottom‑line upside [1:00](https://youtu.be/CoBWpQcrtFg?t=60)
+- 🟢 Bullish AMD – host – AI purchase commitments rose from $12.2 bn to $48.8 bn in three quarters, $22.2 bn due in 2027 [16:25](https://youtu.be/CoBWpQcrtFg?t=985)
+- 🟢 Bullish AMD – Lisa Su – demand exceeds supply even after locking in wafer, substrate, memory, assembly and test capacity [17:27](https://youtu.be/CoBWpQcrtFg?t=1047)
+- 🟢 Bullish AMD – host – Q3 2026 revenue $13.4 bn (+45% YoY); expects 80% revenue growth in 2027, server revenue to double, data‑center revenue >80% growth [19:28](https://youtu.be/CoBWpQcrtFg?t=1168)
+- 🟢 Bullish AMD – host – FY 2027 forward P/E ~26; FY 2028 forward P/E ~16.1 versus Nvidia ~9.2 and ~6.7, implying valuation upside [20:30](https://youtu.be/CoBWpQcrtFg?t=1230)
+- 🔴 Cautious AMD – Jose Najarro – 320 M shares (~19.5% of current) to be granted to OpenAI and Meta, vesting to ~16.3% by 2030, tied to compute milestones, creates dilution risk [12:19](https://youtu.be/CoBWpQcrtFg?t=739)
+- 🔴 Cautious AMD – host – $8.5 bn back‑stop guarantees could be called if partners default, though defaults seen as unlikely [17:27](https://youtu.be/CoBWpQcrtFg?t=1047)
+- 🔴 Cautious AMD – host – warrants exist and may dilute shareholders, though not deemed “worst” [21:31](https://youtu.be/CoBWpQcrtFg?t=1291)
+
+**AI & private markets:**
+- AI agents will need more “tool calling,” boosting CPU demand for AMD’s processors [2:02](https://youtu.be/CoBWpQcrtFg?t=122)
+- AMD’s MI455 accelerator positioned to capture a share of the growing AI‑accelerator market [2:02](https://youtu.be/CoBWpQcrtFg?t=122)
+- Helios rack shipments began Q3, ramping up Q4; strategic customers include OpenAI, Anthropic, Meta, Oracle, Microsoft [15:23](https://youtu.be/CoBWpQcrtFg?t=923)
+- Export‑control risk: short report claims AMD firmware on blacklisted IEIT servers; Najarro says evidence weak, licenses may still apply, limited impact [3:04‑4:05]
+- AMD FY2025 China & Hong Kong revenue 22.4% vs Nvidia 13.1%; CPU‑centric business faces fewer export restrictions than Nvidia’s GPU business [9:13‑10:14]
+
+**Moats, risks & black swans:**
+- Moat: AMD’s strong CPU market position and ability to secure memory/wafer allocations for advanced packaging give it leverage over supply‑chain partners [13:20](https://youtu.be/CoBWpQcrtFg?t=800)
+- Risk: Dilution from 320 M share grant to OpenAI/Meta (~19.5% of shares) if stock price stays high [12:19](https://youtu.be/CoBWpQcrtFg?t=739)
+- Risk: Potential back‑stop guarantees of $8.5 bn could be called if a partner defaults [17:27](https://youtu.be/CoBWpQcrtFg?t=1047)
+- Risk: Warrant dilution acknowledged but downplayed [21:31](https://youtu.be/CoBWpQcrtFg?t=1291)
+
+**Key insights:**
+- AMD’s AI‑accelerator pipeline (MI455, Helios rack) is expected to ramp through 2027, adding both revenue and margin upside [1:00‑1:00]
+- Purchase commitments jumped four‑fold to $48.8 bn, with $22.2 bn slated for 2027, indicating strong visibility into future AI spend [16:25](https://youtu.be/CoBWpQcrtFg?t=985)
+- Revenue mix shows AMD’s China exposure (22.4%) is higher than Nvidia’s, but its CPU focus faces fewer export controls, reducing geopolitical risk [9:13‑10:14]
+
+**Jump to:** [0:00](https://youtu.be/CoBWpQcrtFg?t=0) bullish AMD outlook · [12:19](https://youtu.be/CoBWpQcrtFg?t=739) dilution risk from OpenAI/Meta share grant · [16:25](https://youtu.be/CoBWpQcrtFg?t=985) four‑fold rise in AI purchase commitments
+
+## Elad Gil on why Marc Andreessen keeps winning across eras
+
+**Sourcery with Molly O'Shea** · 1:49 · Nov 26 · [watch](https://www.youtube.com/shorts/5l-97NHuoL8)
+
+**Bottom line:**  
+Marc Andreessen’s ability to repeatedly identify top talent and back breakthrough technologies across very different tech eras is presented as the core reason he continues to “win,” suggesting his network and judgment remain a durable competitive edge for his venture activities.
+
+**Key insights:**  
+- Andreessen succeeded in the Netscape era, delivering “explosive revenue” and a rapid IPO, then leveraged that success into founding a leading VC firm that continues to back top founders [0:45](https://youtu.be/5l-97NHuoL8?t=45).  
+- The video argues that the rare ability to “bridge one thing into the next” across cycles comes from consistently spotting “the smartest people” and forming “founder clicks,” a pattern seen historically from Renaissance artists to 20th‑century Hungarian mathematicians [0:55‑1:00].  
+
+**Jump to:**  
+[0:45](https://youtu.be/5l-97NHuoL8?t=45) Andreessen’s Netscape success · [0:55](https://youtu.be/5l-97NHuoL8?t=55) Talent‑network advantage across eras
+
+## Elad Gil: Most AI Companies Should Sell Now
+
+**Sourcery with Molly O'Shea** · 1:13:23 · Nov 26 · [watch](https://www.youtube.com/watch?v=pvcKnPGCvSg)
+
+**Bottom line:**  
+Elad Gil argues most AI startups are on a very fast‑moving timeline and should consider a sale within 12‑18 months, because the market will quickly consolidate after a burst of trillion‑dollar valuations that are unlikely to be sustainable.  
+
+**Signals**  
+- 🟢 **AI sector overall** – Elad Gil, bullish on the “punctuated equilibrium” wave that will create big winners after rapid early growth. [10:08](https://youtu.be/pvcKnPGCvSg?t=608)  
+- 🔴 **Early‑stage AI startups** – Elad Gil, cautious; founders now raise $10‑20 M at $100‑200 M valuations (10× 2022 levels) and face “extremely high” revenue expectations despite being months old. [0:00](https://youtu.be/pvcKnPGCvSg?t=0)  
+- 🔴 **Ultra‑large AI valuations** – Elad Gil, mixed; a $100 T market‑cap would need $10 T revenue, an implausible share of US GDP. [16:12](https://youtu.be/pvcKnPGCvSg?t=972)  
+- 🟢 **AI‑driven cyber‑security** – Elad Gil, bullish; his firm just invested in a company it believes can become the market leader. [22:16](https://youtu.be/pvcKnPGCvSg?t=1336)  
+- 🔴 **“Vice”‑type consumer ventures (OnlyFans, gambling)** – Molly O’Shea, cautious; historically unfundable by traditional VCs and have uncertain exit paths. [48:39](https://youtu.be/pvcKnPGCvSg?t=2919)  
+- 🟡 **AI‑model “winner‑takes‑all” narrative** – Elad Gil, mixed; compute‑constrained clusters keep multiple players viable, suggesting an oligopoly short‑term. [23:16](https://youtu.be/pvcKnPGCvSg?t=1396)  
+- 🔴 **AI firms with slowing growth or new large competitors** – Elad Gil, cautious; founders should watch for entrants that could sharply cut growth as a sell signal. [56:48](https://youtu.be/pvcKnPGCvSg?t=3408)  
+
+**AI & private markets**  
+- Anthropic & OpenAI grew from zero to ~\$1 T market caps in five years, showing unprecedented adoption speed. [8:06](https://youtu.be/pvcKnPGCvSg?t=486)  
+- Claude (Anthropic) launched <1 year ago and sparked a “coding revolution,” powering many co‑working tools. [8:06](https://youtu.be/pvcKnPGCvSg?t=486)  
+- Private AI startup **character.ai** (founded 2020, funded 2021) was backed by Noam Shazeer and was once expected to become a “ChatGPT‑type” product. [26:19](https://youtu.be/pvcKnPGCvSg?t=1579)  
+- Gil’s team estimates OpenAI + Anthropic each could generate $100 B in revenue, together ~0.5 % of US GDP; adding cloud AI spend still “half a percent of a percent.” [18:13](https://youtu.be/pvcKnPGCvSg?t=1093)  
+- AI infrastructure requires more than chips: power, land, and data‑center campuses; Zone is building next‑gen campuses to bring compute online faster. [25:18](https://youtu.be/pvcKnPGCvSg?t=1518)  
+- Founder‑quality jump post‑GPT‑3.5 (2020‑2022) produced a wave of highly technical, aggressive founders; now a mix of opportunistic “larpers” is re‑emerging. [1:04:52](https://youtu.be/pvcKnPGCvSg?t=3892)  
+
+**Moats, risks & black swans**  
+- Moat: **OpenAI & Anthropic** – early investment gave them a lead in foundation models; Gil’s “stack” view (data centers → chips → models → infra → apps) underpins durable advantage. [21:16](https://youtu.be/pvcKnPGCvSg?t=1276)  
+- Moat: **Perplexity** – strong founder (Arvin) with rapid prototyping and deep product thinking provides a durable execution edge. [1:07:54](https://youtu.be/pvcKnPGCvSg?t=4074)  
+- Risk: Over‑optimistic valuations and founder expectations as “zero‑to‑trillion” narratives become common. [11:09](https://youtu.be/pvcKnPGCvSg?t=669)  
+- Risk: Compute‑constrained training clusters limit any single firm from pulling far ahead, keeping the market oligopolistic. [23:16](https://youtu.be/pvcKnPGCvSg?t=1396)  
+- Risk: Rare‑earth supply chain distortion from Chinese government control creates pricing risk for AI‑related hardware. [46:38](https://youtu.be/pvcKnPGCvSg?t=2798)  
+- Black swan: AI‑doom narratives (extinction, singularity, “AI psychosis”) could affect talent sentiment and hiring. [30:21](https://youtu.be/pvcKnPGCvSg?t=1821)  
+
+**Key insights**  
+- AI progress is compressed: one calendar year equals 3‑5 years of typical tech development, leading to rapid rise/fall cycles. [10:08](https://youtu.be/pvcKnPGCvSg?t=608)  
+- Lab‑level AI models are 6‑9 months ahead of most engineers; Silicon Valley engineers are 6‑12 months ahead of other regions, while average users lag further behind. [9:06](https://youtu.be/pvcKnPGCvSg?t=546)  
+- AI‑driven chip design cycles will shrink dramatically as models generate new architectures and migrate software to new chipsets faster than historically possible. [1:11:56](https://youtu.be/pvcKnPGCvSg?t=4316)  
+- The “winner‑takes‑all” model is unlikely in the near term because compute‑constrained clusters keep multiple AI firms competitive. [23:16](https://youtu.be/pvcKnPGCvSg?t=1396)  
+
+**Jump to**  
+[10:08](https://youtu.be/pvcKnPGCvSg?t=608) AI sector bullish vs ultra‑large valuation concerns · [22:16](https://youtu.be/pvcKnPGCvSg?t=1336) AI‑driven cyber‑security investment · [54:46](https://youtu.be/pvcKnPGCvSg?t=3286) Sale‑window signal for most AI startups within 12‑18 months
+
+## The Growing Challenges Facing Jensen Huang at Nvidia, McKinsey CTO on AI ROI Gap
+
+**The Information** · 38:52 · Nov 26 · [watch](https://www.youtube.com/watch?v=gjdHoFPtY5o)
+
+**Bottom line:**  
+Nvidia faces mounting political, governance and financing headwinds that could curb its growth, while the broader AI market shows uneven ROI and a shift toward security‑focused applications.
+
+**Signals:**  
+- 🟡 Mixed **Nvidia** (NVDA) – Phoebe Liu, cautious on diversification and AI‑financing circularity; Mark Weinberg, bullish on short‑term price after Jensen’s return but warns of long‑term governance risk. [1:14](https://youtu.be/gjdHoFPtY5o?t=74)[27:38](https://youtu.be/gjdHoFPtY5o?t=1658)  
+- 🟢 Bullish **AI‑security services** – Kate Smaje notes 80% of execs see personal productivity gains from AI agents, driving demand for security‑focused consulting. [33:44](https://youtu.be/gjdHoFPtY5o?t=2024)  
+- 🔴 Cautious **AI agents ROI** – Kate Smaje, only 6% of firms report measurable ROI from AI agents, indicating limited near‑term value. [34:45](https://youtu.be/gjdHoFPtY5o?t=2085)  
+- 🟡 Mixed **AI chip market** – OpenAI’s internal chip development could erode Nvidia’s share as it is currently Nvidia’s biggest demand driver. [2:16](https://youtu.be/gjdHoFPtY5o?t=136)  
+- 🔴 Cautious **Data‑center financing** – Yields on data‑center‑linked bonds spiked, stalling some data‑center IPOs and making chip financing harder at higher rates. [3:16](https://youtu.be/gjdHoFPtY5o?t=196)  
+
+**AI & private markets:**  
+- OpenAI is heavily investing in its own AI chips, a move that could cut Nvidia’s demand if successful. [2:16](https://youtu.be/gjdHoFPtY5o?t=136)  
+- Coding and cyber‑security are the two AI‑driven enterprise applications where spending is “doubling down” despite broader AI budget pressures. [28:40](https://youtu.be/gjdHoFPtY5o?t=1720)  
+- Only 6% of organizations are generating measurable ROI from AI agents, per McKinsey’s State of AI survey. [34:45](https://youtu.be/gjdHoFPtY5o?t=2085)  
+
+**Moats, risks & black swans:**  
+- Moat: Nvidia – independent directors could provide durable oversight if they truly operate separate from Jensen Huang, as seen on other boards. [18:28](https://youtu.be/gjdHoFPtY5o?t=1108)  
+- Risk: Nvidia – export‑control legislation could limit sales to China and indirect customers, reshaping demand. [5:18](https://youtu.be/gjdHoFPtY5o?t=318)[26:37](https://youtu.be/gjdHoFPtY5o?t=1597)  
+- Risk: Nvidia – key‑man risk if Jensen Huang were incapacitated; no succession plan, contracts or compliance officer in place. [21:31](https://youtu.be/gjdHoFPtY5o?t=1291)  
+- Risk: Nvidia board – lack of independent chairman and succession process raises governance risk. [17:26](https://youtu.be/gjdHoFPtY5o?t=1046)  
+- Black swan: Potential SEC, DOJ, FBI investigations into alleged chip‑smuggling and espionage linked to Alice Huang could create sudden regulatory shocks. [9:21](https://youtu.be/gjdHoFPtY5o?t=561)  
+
+**Key insights:**  
+- Congressional scrutiny is intensifying; bipartisan condemnation and pending export‑control bills threaten Nvidia’s ability to sell chips abroad, especially to China. [4:17](https://youtu.be/gjdHoFPtY5o?t=257)[6:18](https://youtu.be/gjdHoFPtY5o?t=378)  
+- Financing for AI hardware is tightening as yields on data‑center‑linked bonds rise, causing some data‑center IPOs to stall and making chip purchases more costly. [3:16](https://youtu.be/gjdHoFPtY5o?t=196)  
+- AI adoption follows a historic pattern: early hype for time‑saving gives way to a background capability that requires deep organizational “muscle” to capture lasting value. [36:46](https://youtu.be/gjdHoFPtY5o?t=2206)  
+- Security concerns are becoming a “new norm” in AI deployments, pushing firms toward “resilient‑by‑design” models and increasing demand for cyber‑security consulting. [29:41](https://youtu.be/gjdHoFPtY5o?t=1781)[32:43](https://youtu.be/gjdHoFPtY5o?t=1963)  
+
+**Jump to:**  
+[2:16](https://youtu.be/gjdHoFPtY5o?t=136) OpenAI chip push · [4:17](https://youtu.be/gjdHoFPtY5o?t=257) Congressional export‑control risk · [28:40](https://youtu.be/gjdHoFPtY5o?t=1720) Coding & cyber‑security spending surge
+
+## Should Short-Seller Research Have Rules? | The Six Five Pod
+
+**Six Five Media** · 1:25 · Nov 25 · [watch](https://www.youtube.com/shorts/MKkUHbPLRz0)
+
+**Bottom line:**  
+Short‑seller research can trigger double‑digit moves in AI‑related stocks (e.g., an 11‑12% sell‑off) even when the underlying claim is unrelated, highlighting the need for clearer rules to prevent market manipulation.
+
+**AI & private markets:**  
+- Short‑seller research about a non‑AI issue caused an 11‑12% sell‑off in AMD shares as investors mistakenly linked it to AI‑compute competition with Nvidia [1:00](https://youtu.be/MKkUHbPLRz0?t=60)  
+
+**Moats, risks & black swans:**  
+- Risk: Unregulated short‑seller reports can create sudden, large price drops in AI‑related stocks by spreading misinformation, as seen with the 11‑12% AMD decline [1:00](https://youtu.be/MKkUHbPLRz0?t=60)  
+
+**Key insights:**  
+- Investors reacted to a short‑seller’s claim by selling AMD, despite the claim having nothing to do with GPU or AI compute issues [1:00](https://youtu.be/MKkUHbPLRz0?t=60)  
+- The episode shows how easily market sentiment can be swayed by a single piece of research, underscoring the potential for manipulation in the AI chip sector [1:00](https://youtu.be/MKkUHbPLRz0?t=60)  
+
+**Jump to:**  
+[1:00](https://youtu.be/MKkUHbPLRz0?t=60) short‑seller research triggers 11‑12% sell‑off · [0:45](https://youtu.be/MKkUHbPLRz0?t=45) market driven by fear of selling rather than buying reasons · [0:30](https://youtu.be/MKkUHbPLRz0?t=30) call for rules on short‑seller research usage
+
+## Skipped as off-topic
+
+- [Baked by Melissa Expanding Beyond the Bakery](https://www.youtube.com/watch?v=u1Din2UwPs8) — Bloomberg Podcasts
+- [Could AI solve the Riemann hypothesis this way? - Grant Sanderson](https://www.youtube.com/shorts/WNHac8LYzKQ) — Dwarkesh Patel
+- [Terry Tao on AI solving the Riemann hypothesis](https://www.youtube.com/shorts/ufvSPf329pA) — Dwarkesh Patel
+- [Billionaires vs. Pros: The Besties Take On Phil Hellmuth, Alan Keating & Jason Koon in Live Poker!](https://www.youtube.com/watch?v=APTd0tHbtuU) — All-In Podcast
+- [How Call Her Daddy blew up so fast 📈 #podcast #business](https://www.youtube.com/shorts/Z5n3T23oBhs) — The Wall Street Skinny
+- [The $125M Ownership Lesson From "Call Her Daddy" | Alex Cooper & Sofia Franklyn](https://www.youtube.com/watch?v=qlbg4JfuL30) — The Wall Street Skinny
+
+## No transcript available
+
+- [This Thanksgiving, we at SemiAnalysis are thankful for the gift of Bremsstrahlung radiation](https://www.youtube.com/watch?v=RvLfrZamvJU) — SemiAnalysis
+- [Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & Mailchimp Acquisitions](https://www.youtube.com/watch?v=UGSSg8vv8vg) — 20VC with Harry Stebbings
+
+_Summaries by openai/gpt-oss-120b (open-source models)._
