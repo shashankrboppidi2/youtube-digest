@@ -639,3 +639,309 @@ GPU stalls are now dominated by memory‑access latency, and photonic‑based me
 - [Six Five Media LIVE at HPE Discover Barcelona 2026](https://www.youtube.com/watch?v=3iuYurfULG4) — Six Five Media
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 20:29Z -->
+
+## TL;DR
+
+**Most bullish:**
+- NVIDIA — 4 videos — NVIDIA shares are rallying due to tighter export-control requirements for cloud providers, a six-week delay in Anthropic's pre-training, and positive news from Micron Technology and the Philadelphia Semiconductor Index.
+- Gold — 1 video — Gold is seen as the most overlooked investment opportunity for 2027, recommended by the speaker.
+
+**Most cautious:**
+- S&P 500 (overall index) — 2 videos — The speaker predicts a 10% and 20% market decline, citing "lower" outlook for both.
+- NVDA (NVIDIA) — 2 videos — Increased U.S. scrutiny of chip sales could divert training-compute demand away from Nvidia’s flagship GPUs, a risk to near-term revenue growth.
+
+**Trends:**
+- AI-related capex is unlikely to sustain 100% YoY growth, keeping the sector vulnerable to financing costs and a tougher Fed.
+- AI adoption is moving from infrastructure builders to broad consumer/entertainment applications.
+- The speaker believes inflation is less of a threat than slowing capex, implying corporate spending will drag earnings lower.
+
+**Risks & black swans:**
+- Risk: Consumer slowdown, described as the biggest risk Wall Street isn’t pricing in.
+- Black swan: AI productivity over-promise, the "most dangerous assumption investors are making about AI" that it will deliver meaningful productivity gains.
+
+**Private & pre-IPO watch:**
+- Perplexity — Valuation: Not specified, Revenue: Not specified, Growth: Not specified, Funding: Not specified (Sourcery)
+- Applied Optoelectronics (AAOI) — Valuation: Not specified, Revenue: 10% YoY growth, Growth: Not specified, Funding: Not specified (Chip Stock Investor)
+
+## Bloomberg News Now
+
+**Bloomberg Podcasts** · 4:14 · Nov 30 · [watch](https://www.youtube.com/watch?v=UrhqEv8k-Ps)
+
+**Bottom line:**  
+Regulatory scrutiny of Nvidia’s advanced chips and a six‑week pre‑training delay at Anthropic highlight near‑term headwinds for AI compute supply, while semiconductor stocks rallied on the news.
+
+**Signals:**  
+- 🟢 Bullish **NVIDIA** – shares up <1% after news of tighter export‑control reporting requirements for cloud providers, suggesting market confidence it can manage the risk [0:45](https://youtu.be/UrhqEv8k-Ps?t=45).  
+- 🟢 Bullish **Anthropic** – shares up 11% after CEO Dario Almeida announced a six‑week delay to pre‑train its next model to improve security, viewed as a responsible move that investors rewarded [2:04](https://youtu.be/UrhqEv8k-Ps?t=124).  
+- 🟢 Bullish **Micron Technology** – stock up ~8% as the Philadelphia Semiconductor Index rose >3.5% on the same day, reflecting broader semiconductor optimism [2:30](https://youtu.be/UrhqEv8k-Ps?t=150).  
+- 🟢 Bullish **Philadelphia Semiconductor Index** – up >3.5% on the news flow, indicating sector‑wide confidence [2:30](https://youtu.be/UrhqEv8k-Ps?t=150).  
+- 🔴 Cautious **NVIDIA** – Bloomberg Intelligence’s Mandeep Singh warned that increased U.S. scrutiny of chip sales could divert training‑compute demand away from Nvidia’s flagship GPUs, a risk to near‑term revenue growth [0:30](https://youtu.be/UrhqEv8k-Ps?t=30).
+
+**AI & private markets:**  
+- Nvidia will require cloud providers outside the U.S. to disclose product locations for U.S. government audits, tightening export‑control compliance and potentially limiting sales to China‑based training labs [0:45](https://youtu.be/UrhqEv8k-Ps?t=45).  
+- Mandeep Singh (Bloomberg Intelligence) said “training is where the bulk of the compute spend is… either in the US or in China,” and that heightened scrutiny could shift training demand elsewhere, affecting Nvidia’s addressable market [0:30](https://youtu.be/UrhqEv8k-Ps?t=30).  
+- Anthropic CEO Dario Almeida disclosed a six‑week delay to pre‑train its upcoming model to improve security, a move Bloomberg’s Ed Ludlow called “significant” in the AI race with China [2:04](https://youtu.be/UrhqEv8k-Ps?t=124).
+
+**Moats, risks & black swans:**  
+- **Risk:** Nvidia – possible diversion of global AI training spend away from its GPUs if export controls curb sales to China‑based labs [0:30](https://youtu.be/UrhqEv8k-Ps?t=30).  
+- **Risk:** Anthropic – a six‑week delay may let competitors gain a lead in the frontier AI race, potentially eroding market share [2:04](https://youtu.be/UrhqEv8k-Ps?t=124).  
+- **Moat:** Micron – benefiting from a 8% stock jump as the broader semiconductor sector gains on strong demand for AI‑related memory, underscoring its position in the AI hardware supply chain [2:30](https://youtu.be/UrhqEv8k-Ps?t=150).
+
+**Key insights:**  
+- Export‑control tightening means cloud providers must now supply detailed location data for Nvidia products, adding compliance overhead for U.S. customers [0:45](https://youtu.be/UrhqEv8k-Ps?t=45).  
+- Training‑compute spend remains concentrated in the U.S. and China; any regulatory shift could reshape the geography of AI model development [0:30](https://youtu.be/UrhqEv8k-Ps?t=30).  
+- A six‑week pre‑training delay at Anthropic is viewed by analysts as a “significant” setback in the global AI race, highlighting how security concerns can impact development timelines [2:04](https://youtu.be/UrhqEv8k-Ps?t=124).  
+- Semiconductor equities rallied broadly (Philadelphia Semiconductor Index +3.5%, Micron +8%) despite the regulatory chatter, indicating market belief in continued AI‑driven demand [2:30](https://youtu.be/UrhqEv8k-Ps?t=150).
+
+**Jump to:**  
+[0:30](https://youtu.be/UrhqEv8k-Ps?t=30) Nvidia export‑control scrutiny · [2:04](https://youtu.be/UrhqEv8k-Ps?t=124) Anthropic six‑week delay · [2:30](https://youtu.be/UrhqEv8k-Ps?t=150) Semiconductor sector rally
+
+## Current rally: Bounce or bottom? Santa Claus rally or new market lows? Recession or no recession?
+
+**TheStreet** · 1:41 · Nov 30 · [watch](https://www.youtube.com/shorts/cjitjNEMtx0)
+
+**Bottom line:** The speaker expects the market to keep falling, favors bonds over equities, and sees AI’s impact as limited, making fixed‑income the only attractive bet heading into 2027.  
+
+**Signals:**  
+- 🔴 Cautious **S&P 500** (overall index), speaker predicts a lower 10% and 20% move, citing “lower” outlook for both [0:00](https://youtu.be/cjitjNEMtx0?t=0).  
+- 🟢 Bullish **Bonds**, repeatedly chosen over stocks, cash, gold, and Bitcoin, and called the “most overlooked investment opportunity” for 2027 [1:01](https://youtu.be/cjitjNEMtx0?t=61).  
+
+**Moats, risks & black swans:**  
+- Risk: **Consumer slowdown**, described as “the biggest risk Wall Street isn’t pricing in” [1:01](https://youtu.be/cjitjNEMtx0?t=61).  
+- Black swan: **AI productivity over‑promise**, the “most dangerous assumption investors are making about AI” that it will deliver meaningful productivity gains [1:01](https://youtu.be/cjitjNEMtx0?t=61).  
+
+**Key insights:**  
+- The speaker believes **inflation is less of a threat than slowing capex**, implying corporate spending will drag earnings lower [0:00](https://youtu.be/cjitjNEMtx0?t=0).  
+- Forecasts **AI spending flat from 2026**, a “big disappointment,” and favors **semiconductors** over software for any upside [0:00](https://youtu.be/cjitjNEMtx0?t=0).  
+- Predicts **no recession in 2027**, but expects “zero” growth, indicating a stagnant macro environment [0:00](https://youtu.be/cjitjNEMtx0?t=0).  
+
+**Jump to:** [0:00](https://youtu.be/cjitjNEMtx0?t=0) market direction outlook · [1:01](https://youtu.be/cjitjNEMtx0?t=61) bond preference and risk framing.
+
+## Bloomberg Surveillance TV: November 30th, 2026 | Bloomberg Surveillance
+
+**Bloomberg Podcasts** · 24:17 · Nov 30 · [watch](https://www.youtube.com/watch?v=sb7GsJ1BQgI)
+
+**Bottom line:**  
+Bob Elliot warns that AI‑related capex is unlikely to sustain 100 % YoY growth, keeping the sector vulnerable to financing costs and a tougher Fed, while Nvidia faces heightened political and regulatory risk that could weigh on its stock.
+
+**Signals:**
+- 🔴 Cautious  AI‑related capex (sector), Bob Elliot – doubts 100 % YoY growth, cites rising financing spreads and falling stock prices as headwinds [1:01](https://youtu.be/sb7GsJ1BQgI?t=61)  
+- 🔴 Cautious  Tech earnings (sector), Bob Elliot – risk‑premium shift may blunt earnings despite unchanged expectations [3:04](https://youtu.be/sb7GsJ1BQgI?t=184)  
+- 🔴 Cautious  Equity market rally (SPX), Bob Elliot – poll expects S&P 500 to fall to ~5,500 before Fed pauses, current level too high [7:08](https://youtu.be/sb7GsJ1BQgI?t=428)  
+- 🟢 Bullish  Long‑end Treasury bonds (sector), Bob Elliot – yields 100 bps above a year ago, “attractive” pricing vs stocks [8:08](https://youtu.be/sb7GsJ1BQgI?t=488)  
+- 🟢 Bullish  Gold (commodity), Bob Elliot – “meaningfully oversold,” good hedge for equity portfolios [8:08](https://youtu.be/sb7GsJ1BQgI?t=488)  
+- 🔴 Cautious  Nvidia (NVDA), panelists & Kevin Hassid – bipartisan export‑control bills and congressional hearings create regulatory risk [12:10](https://youtu.be/sb7GsJ1BQgI?t=730)[14:12](https://youtu.be/sb7GsJ1BQgI?t=852)  
+
+**AI & private markets:**
+- 🔹 AI capex needs $3 trillion incremental annualized spend; companies would need 20‑25 % labor cuts to meet consensus, which is deemed impossible [3:04](https://youtu.be/sb7GsJ1BQgI?t=184)  
+- 🔹 AI adoption moving from infrastructure builders to broad consumer/enterprise users; “very strong” early‑stage adoption suggests continued spending despite market choppiness [17:15](https://youtu.be/sb7GsJ1BQgI?t=1035)  
+- 🔹 Cyber‑security AI spending could become a major demand driver as firms seek intelligent defenses against AI‑enabled attacks [19:18](https://youtu.be/sb7GsJ1BQgI?t=1158)  
+- 🔹 Market‑cap concentration in AI is high; as adoption spreads, new winners may emerge and profit pools could shift, adding volatility [18:17](https://youtu.be/sb7GsJ1BQgI?t=1097)  
+
+**Moats, risks & black swans:**
+- Moat: Nvidia – dominant position in high‑performance GPUs for AI workloads, but moat under pressure from regulatory scrutiny [10:08](https://youtu.be/sb7GsJ1BQgI?t=608)  
+- Risk: Nvidia – congressional hearings on chip smuggling and Chinese espionage could trigger export restrictions and board liability [10:08](https://youtu.be/sb7GsJ1BQgI?t=608)[13:11](https://youtu.be/sb7GsJ1BQgI?t=791)  
+- Black swan: Leak of Nvidia’s “Blackwell” chips to China – could provoke severe sanctions or export bans [10:08](https://youtu.be/sb7GsJ1BQgI?t=608)  
+
+**Key insights:**
+- AI‑related capex is unlikely to keep 100 % YoY growth; a “downside surprise” is possible if consumer spending weakens after an inventory‑driven GDP boost [1:01](https://youtu.be/sb7GsJ1BQgI?t=61)  
+- Financing costs for AI projects are rising, prompting companies to flat‑line AI spend rather than accelerate it [5:05](https://youtu.be/sb7GsJ1BQgI?t=305)  
+- The Fed is expected to continue tightening; a December hike (potentially 50 bp) is priced in, limiting any dovish shift despite equity sell‑offs [6:06](https://youtu.be/sb7GsJ1BQgI?t=366)  
+
+**Jump to:**  
+[1:01](https://youtu.be/sb7GsJ1BQgI?t=61) AI capex slowdown · [8:08](https://youtu.be/sb7GsJ1BQgI?t=488) Bullish long‑end bonds & gold · [12:10](https://youtu.be/sb7GsJ1BQgI?t=730) Nvidia regulatory risk
+
+## Nvidia Enhances National Security, Export Control Compliance | Bloomberg Intelligence
+
+**Bloomberg Podcasts** · 24:16 · Nov 30 · [watch](https://www.youtube.com/watch?v=FxX-4AvB8yE)
+
+**Bottom line:**  
+Bloomberg Intelligence warns that tighter export‑control scrutiny could curb Nvidia’s China sales, while a potential SpaceX‑Tesla tie‑up faces antitrust timing risk; autonomous‑vehicle rollouts (Waymo, Tesla) are seen as growth catalysts but hinge on regulatory clearance.
+
+**Signals:**  
+- 🔴 Cautious – **NVDA** – Mandy Singh (Bloomberg Intelligence) says “a lot more scrutiny” on Nvidia sales in Asia could hit China/Asia‑Pacific revenue despite the $700 bn 2027 guide. [1:04](https://youtu.be/FxX-4AvB8yE?t=64)  
+- 🔴 Cautious – **NVDA** – Mandy Singh notes new compliance hires may curb China sales and it’s unclear if demand will shift to other regions. [2:05](https://youtu.be/FxX-4AvB8yE?t=125)  
+- 🟡 Mixed – **NVDA** – Mandy Singh says the upcoming developer conference will focus on next‑gen architecture execution rather than ecosystem or China sales, indicating a shift to meet the $700 bn guide. [4:07](https://youtu.be/FxX-4AvB8yE?t=247)  
+- 🟢 Bullish – **SpaceX / TSLA** – George Ferguson (Bloomberg Intelligence) sees strategic rationale for a SpaceX‑Tesla tie‑up, with Elon gaining “golden shares” and capturing Starlink EBITDA synergies. [6:10](https://youtu.be/FxX-4AvB8yE?t=370)  
+- 🔴 Cautious – **SpaceX / TSLA** – George Ferguson warns the merger must close before a new Congress could raise antitrust scrutiny; deadline pressure (by end‑December) adds execution risk. [7:11](https://youtu.be/FxX-4AvB8yE?t=431)  
+- 🔴 Cautious – **SpaceX / TSLA** – George Ferguson adds “I can’t see it timing wise,” highlighting execution risk despite Elon’s capability. [8:13](https://youtu.be/FxX-4AvB8yE?t=493)  
+- 🟡 Mixed – **SpaceX / TSLA** – George Ferguson says a combined entity could be classified as industrials or semiconductor/tech, creating valuation uncertainty. [10:14](https://youtu.be/FxX-4AvB8yE?t=614)  
+- 🟢 Bullish – **Waymo (Alphabet)** – Walter (Bloomberg Intelligence) cites safety stats suggesting autonomous robots will be safer than human‑driven cars, supporting a fully driverless future. [16:20](https://youtu.be/FxX-4AvB8yE?t=980)  
+- 🟢 Bullish – **TSLA** – Walter says Tesla can mass‑produce steering‑wheel‑less cars once Texas regulatory hurdles clear. [17:20](https://youtu.be/FxX-4AvB8yE?t=1040)  
+- 🟢 Bullish – **Summit Therapeutics** – Sam Fiselli notes the stock jumped 85% after data beat Kitruda, though valuation remains uncertain. [19:23](https://youtu.be/FxX-4AvB8yE?t=1163)  
+
+**AI & private markets:**  
+- • Training compute spend is concentrated in the U.S. and China among frontier labs (Anthropic, OpenAI, Google, Meta); inference demand can be spread to Europe, but bulk training is unlikely to shift elsewhere. [3:07](https://youtu.be/FxX-4AvB8yE?t=187)  
+- • Frontier‑lab training demand (U.S., China) drives bulk compute spend; inference demand can be routed to Europe, but overall AI compute growth may be tempered by regulatory environment. [9:14](https://youtu.be/FxX-4AvB8yE?t=554)  
+- • Tesla’s Full‑Self‑Driving updates turn each car into a “software‑defined” vehicle, delivering new experiences via OTA updates. [13:16](https://youtu.be/FxX-4AvB8yE?t=796)  
+- • Waymo currently has ~5,000 autonomous cars on the road; expects ~15,000 by end‑2024 and “hundreds of thousands” in a few years. [17:20](https://youtu.be/FxX-4AvB8yE?t=1040)  
+
+**Moats, risks & black swans:**  
+- Moat: **NVDA** – dominant GPU architecture and ecosystem for AI training workloads, but export‑control risk could erode that advantage. [1:04](https://youtu.be/FxX-4AvB8yE?t=64)  
+- Risk: **NVDA** – compliance hires and board changes may reduce credibility and limit China sales. [5:09](https://youtu.be/FxX-4AvB8yE?t=309)  
+- Risk: **SpaceX‑Tesla tie‑up** – antitrust scrutiny from a new Congress could block the merger if not closed by end‑December. [7:11](https://youtu.be/FxX-4AvB8yE?t=431)  
+- Risk: **Autonomous vehicles** – state‑level regulatory or labor‑policy barriers could restrict driverless car deployment despite safety benefits. [16:20](https://youtu.be/FxX-4AvB8yE?t=980)  
+- Black swan: **Legacy automakers** – failure to adopt autonomy could lead to rapid loss of market share to software‑defined competitors. [14:17](https://youtu.be/FxX-4AvB8yE?t=857)  
+
+**Key insights:**  
+- • Nvidia’s $700 bn 2027 revenue guide hinges on execution of next‑gen architecture rather than expanding sales in China, reflecting a shift in strategic focus. [4:07](https://youtu.be/FxX-4AvB8yE?t=247)  
+- • A SpaceX‑Tesla combination could blur sector lines, potentially moving the merged entity into industrials or semiconductor/tech, complicating valuation benchmarks. [10:14](https://youtu.be/FxX-4AvB8yE?t=614)  
+- • Autonomous‑vehicle mileage share could jump from ~1% today to 30‑40% if fleets scale, dramatically reducing personal‑vehicle ownership. [15:18](https://youtu.be/FxX-4AvB8yE?t=918)  
+- • Summit Therapeutics’ dual‑action lung‑cancer drug shows efficacy comparable to Merck’s Kitruda but may have worse side‑effects, creating valuation uncertainty despite a strong stock rally. [20:24](https://youtu.be/FxX-4AvB8yE?t=1224)  
+
+**Jump to:** [1:04](https://youtu.be/FxX-4AvB8yE?t=64) Nvidia Asia scrutiny risk · [6:10](https://youtu.be/FxX-4AvB8yE?t=370) SpaceX‑Tesla strategic tie‑up rationale · [16:20](https://youtu.be/FxX-4AvB8yE?t=980) Autonomous‑vehicle safety advantage and regulatory risk
+
+## 20% Market Drop? Buy This “Cheap” Asset Now
+
+**TheStreet** · 28:19 · Nov 30 · [watch](https://www.youtube.com/watch?v=s3r6566ChWA)
+
+**Bottom line:**  
+Bob Elliot sees the current market rally as a short‑term bounce driven by AI hype, not fundamentals, and recommends positioning toward long‑duration U.S. Treasuries and avoiding growth‑heavy equities.
+
+**Signals:**
+- 🟢 Bullish **U.S. long‑end Treasury bonds** – host expects a 50‑100 bp rally as slower growth and disinflation are priced in. [13:13](https://youtu.be/s3r6566ChWA?t=793)  
+- 🟢 Bullish **Semiconductors vs. Software** – Bob Elliot picks semis as the better bet. [25:22](https://youtu.be/s3r6566ChWA?t=1522)  
+- 🟢 Bullish **International developed‑market equities** – Bob Elliot prefers international over U.S. stocks. [25:22](https://youtu.be/s3r6566ChWA?t=1522)  
+- 🟢 Bullish **Long‑term Treasuries** – Bob Elliot says long‑term Treasuries are the preferred Treasury horizon. [25:22](https://youtu.be/s3r6566ChWA?t=1522)  
+- 🔴 Cautious **Overall equity market** – Bob Elliot calls the rally a “bounce,” not a bottom, and sees limited upside. [0:00](https://youtu.be/s3r6566ChWA?t=0)  
+- 🔴 Cautious **AI‑related earnings** – cash‑flow fundamentals unchanged, hype outpacing reality. [2:01](https://youtu.be/s3r6566ChWA?t=121)  
+- 🔴 Cautious **AI financing / credit spreads** – spreads on AI debt at new highs, signaling skepticism. [5:03](https://youtu.be/s3r6566ChWA?t=303)  
+- 🔴 Cautious **Consumer‑staples equities** – high multiples (~40×) limit value despite defensive label. [23:21](https://youtu.be/s3r6566ChWA?t=1401)  
+- 🔴 Cautious **Risk‑seeking assets (high‑yield, leveraged bets)** – triple‑C credit widening, leveraged positions unwinding. [16:14](https://youtu.be/s3r6566ChWA?t=974)  
+- 🔴 Cautious **AI spending outlook to 2027** – flat from 2026, a “big disappointment.” [25:22](https://youtu.be/s3r6566ChWA?t=1522)  
+
+**AI & private markets:**
+- ❌ None (the video focuses on public‑market dynamics; no private‑company valuations or funding rounds were discussed).
+
+**Moats, risks & black swans:**
+- Risk: **AI sector cash‑flow gap** – Bob Elliot warns the gap between AI promises and reality remains large. [0:00](https://youtu.be/s3r6566ChWA?t=0)  
+- Risk: **Policy support limited** – Fed “handcuffed” by high inflation and low unemployment, limiting easing. [2:01](https://youtu.be/s3r6566ChWA?t=121)  
+- Risk: **Fed tightening** – possible 50‑bp hike, risk of overtightening from backward‑looking inflation view. [14:13](https://youtu.be/s3r6566ChWA?t=853)  
+- Risk: **Consumer spending slowdown** – real‑basis spending contracted in October, could drag broader economy. [7:06](https://youtu.be/s3r6566ChWA?t=426)  
+- Risk: **AI financing & demand** – both financing constraints and demand shortfall threaten the AI trade. [25:22](https://youtu.be/s3r6566ChWA?t=1522)  
+- Black swan: **Over‑reliance on AI productivity assumptions** – investors assuming AI will boost productivity may be blindsided. [25:22](https://youtu.be/s3r6566ChWA?t=1522)  
+
+**Key insights:**
+- AI‑related credit spreads have widened to historic highs, indicating bond markets doubt the sustainability of the AI‑driven equity rally. [5:03](https://youtu.be/s3r6566ChWA?t=303)  
+- AI capex has been “growing meaningfully” over the past 6‑8 weeks, but future spending hinges on whether credit conditions improve. [6:04](https://youtu.be/s3r6566ChWA?t=364)  
+- Long‑duration U.S. Treasuries are positioned to rally 50‑100 bp as growth slows and disinflation is priced in, making them the “most overlooked opportunity” into 2027. [13:13](https://youtu.be/s3r6566ChWA?t=793)  
+- Gold’s defensive profile and lower rate sensitivity make it attractive relative to equities after a joint sell‑off. [13:13](https://youtu.be/s3r6566ChWA?t=793)  
+
+**Jump to:**  
+[13:13](https://youtu.be/s3r6566ChWA?t=793) Long‑end Treasury rally · [5:03](https://youtu.be/s3r6566ChWA?t=303) AI credit spread widening · [25:22](https://youtu.be/s3r6566ChWA?t=1522) Bullish semis vs. software, international stocks, and bonds.
+
+## The Signal Roundtable: Healthcare’s AI Opportunity
+
+**Morgan Stanley** · 47:47 · Nov 30 · [watch](https://www.youtube.com/watch?v=zbelXJ0zqG0)
+
+**Bottom line:** Morgan Stanley highlights the significant potential for AI in healthcare, particularly in drug discovery and clinical trials, and the growing interest from both public and private markets in early-stage AI companies.
+
+**AI & private markets:**
+- AI: [unspecified] industry constituents are saving significant amounts of time, from pharmacy systems saving a million hours annually based on AI tools. [12:21](https://youtu.be/zbelXJ0zqG0?t=741)
+- AI: Companies are looking at genetic data to aid drug development and challenge their drugs against existing genetic data. [19:26](https://youtu.be/zbelXJ0zqG0?t=1166)
+- AI: Early-stage companies are attracting a lot of focus and interest, with a lot of capital from pharma companies and early-stage venture investors. [21:29](https://youtu.be/zbelXJ0zqG0?t=1289)
+- AI: Companies are moving more fully into direct-to-consumer models, with potential for subscription models for out-of-pocket drug spend. [23:30](https://youtu.be/zbelXJ0zqG0?t=1410)
+- AI: AI is being used to integrate genetic and blood test data to predict heart attack risk, with the potential for subscription models offering 150 biomarker tests. Companies with better data integration could become leaders in this space. [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+- AI: More companies are trying to be AI-specific or use data to impact drug development or clinical trials, indicating a growing trend in the private market. [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+
+**Moats, risks & black swans:**
+- Moat: [Private companies] — Data integration and proprietary data — Scale, data, efficiency, proprietary data [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+- Risk: Regulatory and reimbursement constraints — Rural health systems, regional hospitals and clinics — Access to AI tools, investment in AI, ROI expectations [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+- Black Swan: Regulatory changes that significantly impact healthcare costs — Government policies, tax regulations — Healthcare systems, payer efficiency [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+- Fact: Morgan Stanley estimates that only 10% of drugs reach the market, highlighting the challenges in biology research and development. [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+
+**Key insights:**
+- AI is already being used in clinical trial enrollment and recruitment, and regulatory submissions, but the big picture opportunity is in novel drug discovery and development. [18:26](https://youtu.be/zbelXJ0zqG0?t=1106)
+- Investors are willing to give early-stage companies credit for moving along the path, even without seeing revenue, as they start to see them move along that path. [20:28](https://youtu.be/zbelXJ0zqG0?t=1228)
+- Companies are moving more fully into direct-to-consumer models, with potential for subscription models for out-of-pocket drug spend. [23:30](https://youtu.be/zbelXJ0zqG0?t=1410)
+- AI is being used to integrate genetic and blood test data to predict heart attack risk, with the potential for subscription models offering 150 biomarker tests. Companies with better data integration could become leaders in this space. [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+- More companies are trying to be AI-specific or use data to impact drug development or clinical trials, indicating a growing trend in the private market. [12:34](https://youtu.be/zbelXJ0zqG0?t=754)
+
+**Jump to:** [12:34](https://youtu.be/zbelXJ0zqG0?t=754) AI, [18:26](https://youtu.be/zbelXJ0zqG0?t=1106) AI, [20:28](https://youtu.be/zbelXJ0zqG0?t=1228) AI
+
+## Remote Cloud Access to Chips Was Legal. Why That Matters for NVIDIA
+
+**Six Five Media** · 10:00 · Nov 30 · [watch](https://www.youtube.com/watch?v=Bsrbe9j1d-s)
+
+**Bottom line:** The video discusses the legal aspects of remote cloud access to chips and how it relates to NVIDIA's CEO, Jensen Huang, returning to the board, highlighting the complex governance issues in tech companies and the potential for future investigations.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA's competitive ecosystem and market share [3:00](https://youtu.be/Bsrbe9j1d-s?t=180)
+- Risk: Future investigations and governance issues [3:00](https://youtu.be/Bsrbe9j1d-s?t=180)
+- Black swan: Another catastrophic event impacting demand and earnings [7:00](https://youtu.be/Bsrbe9j1d-s?t=420)
+
+**Key insights:**
+- Jensen Huang's return was likely a strategic move by the Trump administration to weaken the administration [1:00](https://youtu.be/Bsrbe9j1d-s?t=60)
+- Remote cloud access to chips is legal and beneficial for NVIDIA [1:00](https://youtu.be/Bsrbe9j1d-s?t=60)
+- The AI industry is facing governance challenges and potential regulatory changes [1:00](https://youtu.be/Bsrbe9j1d-s?t=60)
+
+**Jump to:** 1:00 · 3:00 · 7:00
+
+## CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta
+
+**Bloomberg Podcasts** · 5:00 · Nov 30 · [watch](https://www.youtube.com/watch?v=YCO3DdmEK_o)
+
+**Bottom line:** The video discusses a $4.3 billion loan deal for a B-rated company, CoreWeave, which allows it to access investment-grade credit despite its low credit rating, highlighting the increasing demand for investment-grade debt from high-growth companies like Nvidia and Alphabet.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia, risk: regulatory and political pushback, black swan: significant slowdown in CapEx spending
+- Moat: Alphabet, risk: regulatory and political pushback, black swan: significant slowdown in CapEx spending
+
+**Key insights:**
+- Nvidia's CapEx spending is expected to be substantially larger in 2027, potentially leading to increased investment-grade issuance.
+- The bond market is expected to remain supportive, with issuance levels similar to 2026, despite potential regulatory and political headwinds.
+- Covenants on high-yield deals are tightening, reflecting the move to investment-grade ratings.
+
+**Jump to:** [1:03](https://youtu.be/YCO3DdmEK_o?t=63) Nvidia, [3:07](https://youtu.be/YCO3DdmEK_o?t=187) 2027 CapEx, [4:07](https://youtu.be/YCO3DdmEK_o?t=247) issuance levels
+
+## Perplexity CEO Aravind Srinivas: Why Agents Need Search, a Browser, and Multiple Models
+
+**Sourcery with Molly O'Shea** · 1:45 · Nov 30 · [watch](https://www.youtube.com/shorts/J29l2h8jZ2Y)
+
+**Bottom line:** The video highlights the importance of search and browser access for agents, positioning Perplexity to benefit from the rise of AI agents in understanding and synthesizing web data.
+
+**Moats, risks & black swans:**
+- Moat: Perplexity (PE) - Multi-model orchestration and infrastructure for search and browser access, [1:01](https://youtu.be/J29l2h8jZ2Y?t=61)
+- Risk: Overreliance on search and browser technology could limit future growth if new technologies emerge, [1:01](https://youtu.be/J29l2h8jZ2Y?t=61)
+- Black swan: A major technological breakthrough that renders search and browser access obsolete, [1:01](https://youtu.be/J29l2h8jZ2Y?t=61)
+
+**Key insights:**
+- Agents need access to the internet and search capabilities to perform work, [0:28](https://youtu.be/J29l2h8jZ2Y?t=28)
+- Multi-model orchestration is crucial for agents to handle diverse tasks, [0:45](https://youtu.be/J29l2h8jZ2Y?t=45)
+- Perplexity's position as a search and browser provider makes it well-positioned for the rise of AI agents, [1:01](https://youtu.be/J29l2h8jZ2Y?t=61)
+
+**Jump to:** [1:01](https://youtu.be/J29l2h8jZ2Y?t=61) Multi-model orchestration, [1:01](https://youtu.be/J29l2h8jZ2Y?t=61) Overreliance on search and browser technology, [1:01](https://youtu.be/J29l2h8jZ2Y?t=61) Black swan scenario
+
+## Applied Optoelectronics (AAOI) Stock Down 80%: Is It Finally a Buy?
+
+**Chip Stock Investor** · 17:24 · Nov 25 · [watch](https://www.youtube.com/watch?v=WCS3tPgQZU4)
+
+**Bottom line:** The video analyzes Applied Optoelectronics (AAOI) stock, which has fallen 80% from its highs, and discusses the company's financials, industry trends, and valuation, suggesting it might be a buy given its strong revenue growth and potential for future profitability.
+
+**Moats, risks & black swans:**
+- Moat: Applied Optoelectronics (AAOI) has a strong position in the data center market, particularly in optical transceivers, but faces competition from other players in the industry.
+- Risk: The company is heavily reliant on two major customers, Amazon and Microsoft, for its revenue growth, which could be disrupted if these customers reduce their orders or switch to competitors.
+- Black swan: A significant shift in customer demand or a major technological disruption in the data center industry could severely impact AOI's revenue and profitability.
+
+**Key insights:**
+- AOI's revenue growth is primarily driven by the data center market, with cable TV still accounting for a significant portion of its business.
+- The company is facing challenges in maintaining gross margins due to the shift from 800G to 1.6T transceivers.
+- AOI has a significant capital expenditure plan to expand its manufacturing capacity, which is funded through the issuance of additional shares via its ATM program.
+
+**Jump to:** [7:19](https://youtu.be/WCS3tPgQZU4?t=439) topic · [10:26](https://youtu.be/WCS3tPgQZU4?t=626) topic · [13:35](https://youtu.be/WCS3tPgQZU4?t=815) topic
+
+## Skipped as off-topic
+
+- [Huang's Comeback Tour Takes Him to Hostile Congress](https://www.youtube.com/watch?v=PUTCy50sRHU) — Bloomberg Podcasts
+- [Manufacturing Association Head Urges Permitting Bill Passage](https://www.youtube.com/watch?v=sTYsMlZYXeE) — Bloomberg Podcasts
+- [Still Unclear 'Who Dropped The Ball' On Nvidia Chips, Says Rep. Issa](https://www.youtube.com/watch?v=Qbjy94FrKgs) — Bloomberg Podcasts
+
+## No transcript available
+
+- [SILICON SUPPLY SHOP, NOW OPEN](https://www.youtube.com/shorts/mm2OwNnZEKQ) — SemiAnalysis
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
