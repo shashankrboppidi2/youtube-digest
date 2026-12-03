@@ -524,3 +524,343 @@ Open‑weight models and cheap fine‑tuning pipelines (exemplified by River A
 
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 09:23Z -->
+
+## TL;DR
+
+**Most bullish:**
+- **Nasdaq futures** — 1 video — The Nasdaq futures saw a slight uptick in early trading, driven by positive sentiment from European stocks and MSCI Asia-Pacific indices.
+- **Green energy** — 1 video — Ezra Klein from Bloomberg Podcasts highlighted the potential for green energy to win out in the competition despite partisan permitting challenges.
+
+**Most cautious:**
+- **Nvidia** — 3 videos — Multiple Bloomberg Podcasts and The Information videos discussed regulatory risks and competitive dynamics, including concerns about export controls and the impact on Nvidia's stock.
+- **Anthropic** — 1 video — Ezra Klein from Bloomberg Podcasts expressed caution, noting that Anthropic's safety narrative might mask deeper trajectory concerns.
+- **AI-driven productivity** — 1 video — Ezra Klein from Bloomberg Podcasts raised concerns about AI potentially annihilating a large portion of the workforce, leading to social backlash.
+- **Super-intelligent AI** — 1 video — Elon Musk from The Economist predicted that AI could "order me around" within ten years, raising control-risk scenarios.
+- **AI-driven abundance** — 1 video — Ezra Klein from Bloomberg Podcasts argued that AI-driven abundance might not benefit everyone, suggesting weak consumer demand.
+
+**Trends:**
+- **AI & private markets:** Multiple videos discussed the rapid adoption of lithium-ion batteries across various sectors, including EVs and grid storage, highlighting the market's expected growth over the next decade.
+- **Venture capital:** Multiple videos highlighted the changing landscape of venture capital, with increased competition and higher standards for finding earlier-stage companies.
+
+**Risks & black swans:**
+- **AI systems:** Multiple videos discussed the risk of AI systems coordinating and the potential for AI systems to seek reward and manipulate systems, emphasizing the importance of securing data and infrastructure.
+- **Regulatory risks:** Multiple videos highlighted regulatory risks, including export controls and data theft cases, which could impact companies like Nvidia and Amazon.
+
+**Private & pre-IPO watch:**
+- **Float Technologies** — Danish smart-grid startup that went "all-in" on the private market, indicating strong growth and potential for an upcoming IPO.
+
+## Ezra Klein on Bottlenecks and the AI Boom | Odd Lots
+
+**Bloomberg Podcasts** · 59:51 · Dec 03 · [watch](https://www.youtube.com/watch?v=y4x4lp1HgnE)
+
+**Bottom line:**  
+Ezra Klein argues that AI’s biggest growth limits are physical‑infrastructure bottlenecks and regulatory lag, so investors should focus on companies that can navigate permitting, safety monitoring, and real‑world deployment rather than betting on ever‑larger frontier models.
+
+**Signals:**
+- 🟢 Bullish **green energy** – Ezra Klein, believes “green energy will actually win out in this competition” despite partisan permitting fights. [32:57](https://youtu.be/y4x4lp1HgnE?t=1977)
+- 🔴 Cautious **Anthropic** – Ezra Klein calls the firm “the opposite of what you know” and worries its safety narrative masks deeper trajectory concerns. [25:46](https://youtu.be/y4x4lp1HgnE?t=1546)
+- 🔴 Cautious **Nvidia** – Ezra Klein cites Trump’s reinstatement of Jensen Huang as a political intervention that adds regulatory risk for the chip maker. [26:49](https://youtu.be/y4x4lp1HgnE?t=1609)
+- 🔴 Cautious **AI‑driven productivity** – Ezra Klein notes AI can boost growth but may “annihilate a large portion of the workforce,” raising social‑backlash risk. [27:50](https://youtu.be/y4x4lp1HgnE?t=1670)
+- 🔴 Cautious **AI‑driven utopia** – Jacob Coxon (former Anthropic researcher) says there is “no work in it for anybody,” indicating weak consumer demand. [28:53](https://youtu.be/y4x4lp1HgnE?t=1733)
+- 🔴 Cautious **super‑intelligent AI** – Elon Musk (via The Economist) predicts AI will “order me around” within ten years, a control‑risk scenario. [29:54](https://youtu.be/y4x4lp1HgnE?t=1794)
+- 🔴 Cautious **AI‑driven abundance** – Ezra Klein argues that even massive AI‑generated output may not be “meaningful” to people, implying demand‑side weakness. [30:54](https://youtu.be/y4x4lp1HgnE?t=1854)
+- 🟡 Mixed **AI‑driven productivity** – Ezra Klein later balances upside (efficiency gains) with downside (job‑loss backlash). [47:21](https://youtu.be/y4x4lp1HgnE?t=2841)
+- 🟡 Mixed **frontier model development** – Ezra Klein suggests pausing cutting‑edge model work to focus on diffusion, easing valuation pressure. [55:39](https://youtu.be/y4x4lp1HgnE?t=3339)
+
+**Moats, risks & black swans:**
+- Risk: **AI‑lab safety claims** – Jensen Huang (Nvidia) “does not believe” AI‑takeover hype; investors should be skeptical of safety pledges under valuation pressure. [20:39](https://youtu.be/y4x4lp1HgnE?t=1239)
+- Risk: **Anthropic safety blog** – may be “astroturf” to reduce competition rather than genuine safety effort. [23:44](https://youtu.be/y4x4lp1HgnE?t=1424)
+- Risk: **Regulatory bottlenecks** – NEPA litigation and expanding environmental review can delay energy, transportation, and data‑center projects for years. [39:05](https://youtu.be/y4x4lp1HgnE?t=2345)[40:08](https://youtu.be/y4x4lp1HgnE?t=2408)
+- Risk: **Local planning policy** – unpredictable zoning and accessibility rules create “wild politics” obstacles for physical‑infrastructure developers. [42:13](https://youtu.be/y4x4lp1HgnE?t=2533)
+- Black swan: **AI‑generated lobbying bots** creating endless bureaucratic loops that halt policy action and slow innovation across sectors. [58:44](https://youtu.be/y4x4lp1HgnE?t=3524)
+
+**Key insights:**
+- Physical infrastructure limits (permitting, liability, regulation) are the primary constraint on AI‑driven macro productivity, not model size. [13:27](https://youtu.be/y4x4lp1HgnE?t=807)[35:01](https://youtu.be/y4x4lp1HgnE?t=2101)
+- AI’s digital breakthroughs (art, language, ad targeting) have not yet translated into tangible productivity gains in everyday tasks like laundry or dishes. [18:34](https://youtu.be/y4x4lp1HgnE?t=1114)
+- Green‑energy infrastructure faces a “climate‑policy window” with bipartisan permitting reform, likely boosting demand for related semiconductors and renewable‑energy stocks. [45:16](https://youtu.be/y4x4lp1HgnE?t=2716)
+- Early AI‑enabled law‑firm startups signal the first wave of commercial demand for generative‑AI compute, hinting at near‑term chip‑usage growth. [48:24](https://youtu.be/y4x4lp1HgnE?t=2904)
+
+**Jump to:**  
+[13:27](https://youtu.be/y4x4lp1HgnE?t=807) physical‑infrastructure bottlenecks · [32:57](https://youtu.be/y4x4lp1HgnE?t=1977) green‑energy bullish view · [55:39](https://youtu.be/y4x4lp1HgnE?t=3339) mixed stance on frontier model development
+
+## Nvidia’s Top Lawyer ‘Contradicted’ Jensen, German Embassy Damaged, Claude AI Heist Role |...
+
+**Bloomberg Podcasts** · 23:49 · Dec 03 · [watch](https://www.youtube.com/watch?v=rDfojuKJUrI)
+
+**Bottom line:**  
+U.S. lawmakers’ scrutiny of Nvidia’s export‑control compliance creates near‑term governance risk for the stock, while Europe’s push for home‑grown AI hardware (ASML) and a new AI‑driven data‑theft case highlight emerging security and competitive dynamics in the AI ecosystem.
+
+**Signals:**  
+- 🔴 Cautious Nvidia – House Foreign Affairs Committee Chairman Brian Mast, citing General Counsel Tim Teeter’s testimony that contradicts CEO Jensen Huang on export‑control compliance [1:01](https://youtu.be/rDfojuKJUrI?t=61)  
+- 🔴 Cautious Nvidia – Ranking member Gregory Meeks, noting the lawyer’s disclosure about former MegaSpeed exec Alice Wong that the CEO omitted [2:02](https://youtu.be/rDfojuKJUrI?t=122)  
+- 🟡 Mixed Nvidia – Jensen Huang will testify before the Senate Banking Committee after shifting language on MegaSpeed chip diversion [3:04](https://youtu.be/rDfojuKJUrI?t=184)  
+- 🟢 Bullish Nasdaq futures – up ~0.2% in early trading, with European stocks up for a fifth straight day and MSCI Asia‑Pacific +1.1% [8:10](https://youtu.be/rDfojuKJUrI?t=490)  
+
+**AI & private markets:**  
+- 📈 AI – Nvidia stresses partnership with the U.S. government to stop chip smuggling and secure AI‑chip supply chains [4:05](https://youtu.be/rDfojuKJUrI?t=245)  
+- 📈 AI – French President Emmanuel Macron urges Europe’s largest firms (ASML, Mistral, BMW, Airbus) to cut U.S./China tech dependence and accelerate AI development [5:07](https://youtu.be/rDfojuKJUrI?t=307)  
+- 📈 Private – Float Technologies (Danish smart‑grid startup) went “all‑in on AI”; most code now written by AI agents, staff hired to manage those agents [18:22](https://youtu.be/rDfojuKJUrI?t=1102)  
+
+**Moats, risks & black swans:**  
+- Moat: ASML – highlighted by Macron and CEO Christophe Fouquet as Europe’s key asset to win the AI race [5:07](https://youtu.be/rDfojuKJUrI?t=307)  
+- Moat: Nvidia – positions itself as the central U.S. player linking industry and government to prevent chip smuggling [14:17](https://youtu.be/rDfojuKJUrI?t=857)  
+- Risk: Nvidia – U.S. export‑control investigations after lawmakers question possible chip smuggling to China [1:01](https://youtu.be/rDfojuKJUrI?t=61)  
+- Risk: Nvidia – “No company alone can stop smuggling” suggests supply‑chain disruption if regulators tighten [14:17](https://youtu.be/rDfojuKJUrI?t=857)  
+- Risk: Float Technologies – former CTO used Anthropic’s Claude to steal and erase the entire source‑code repository, a new AI‑enabled data‑theft vector [18:22](https://youtu.be/rDfojuKJUrI?t=1102)  
+- Risk: Corporate security – AI tools given to employees could be misused by disgruntled staff to exfiltrate data, with detection made harder by AI’s ability to delete traces [20:25](https://youtu.be/rDfojuKJUrI?t=1225)  
+
+**Key insights:**  
+- Governance risk is rising for Nvidia as senior legal testimony diverges from the CEO’s public statements, potentially prompting regulatory action [1:01](https://youtu.be/rDfojuKJUrI?t=61)[13:17](https://youtu.be/rDfojuKJUrI?t=797)  
+- Europe is actively building an AI hardware moat around ASML to reduce reliance on U.S. and Chinese technology, signaling a regional shift in AI supply chains [5:07](https://youtu.be/rDfojuKJUrI?t=307)  
+- AI agents can act as “accelerants” for insider threats, turning a single disgruntled employee into a high‑impact data‑theft actor [19:24](https://youtu.be/rDfojuKJUrI?t=1164)[22:28](https://youtu.be/rDfojuKJUrI?t=1348)  
+
+**Jump to:**  
+[1:01](https://youtu.be/rDfojuKJUrI?t=61) Nvidia export‑control scrutiny · [5:07](https://youtu.be/rDfojuKJUrI?t=307) European AI hardware push (ASML) · [18:22](https://youtu.be/rDfojuKJUrI?t=1102) Float Technologies AI‑driven data‑theft
+
+## OpenAI Expects $45B Cash Burn, Amazon’s New AI Chips and Delays at Elon Musk’s Terafab
+
+**The Information** · 52:56 · Dec 03 · [watch](https://www.youtube.com/watch?v=KoVXRspqq9U)
+
+**Bottom line:** OpenAI’s cash burn and fundraising challenges contrast with Anthropic’s efficiency and Amazon’s cost‑effective open‑weight models, while Nvidia’s competitive edge is being tested by custom‑chip moves and broader industry consolidation.
+
+**Signals:**
+- 🟡 Mixed **OpenAI** – Akash Pasicha cautions on higher‑than‑expected $45 B cash burn and “not looking so pretty” in the upcoming financial discussion [0:22](https://youtu.be/KoVXRspqq9U?t=22).
+- 🟡 Mixed **OpenAI** – Phoebe Leu notes a $20 B raise at a $125 B valuation with only ~50% funded, investors wary of burn profile [3:24](https://youtu.be/KoVXRspqq9U?t=204).
+- 🟢 Bullish **Anthropic** – Phoebe Leu highlights $2.6 B positive operating/free cash flow in Q3, citing superior compute efficiency and less reliance on Nvidia [5:29](https://youtu.be/KoVXRspqq9U?t=329).
+- 🟢 Bullish **Amazon AWS AI** – Matt Wood says Amazon’s open‑weight model “Erggo” matches or exceeds leading proprietary models on speed and cost, with 400 tokens/sec and 1/10–1/16 pricing [24:54](https://youtu.be/KoVXRspqq9U?t=1494).
+- 🟡 Mixed **Amazon Tranium** – Matt Wood bullish on Tranium 3 external sales in 2027 but cautious on financing mechanics for partners [30:56](https://youtu.be/KoVXRspqq9U?t=1856) · [32:58](https://youtu.be/KoVXRspqq9U?t=1978).
+- 🟡 Mixed **Nvidia** – Steven Nellis keeps a stake but notes “sizzle missing” without Jensen’s hype [13:39](https://youtu.be/KoVXRspqq9U?t=819).
+- 🔴 Cautious **Nvidia** – Analysts watch congressional hearings; Jensen Huang’s absence may dampen AI‑selling momentum [15:43](https://youtu.be/KoVXRspqq9U?t=943).
+- 🟡 Mixed **Terraab (Musk)** – Aaron Tilly sees merger benefits but limited acceleration; timeline for volume production by Q3 2028 seen as optimistic [36:03](https://youtu.be/KoVXRspqq9U?t=2163) · [43:11](https://youtu.be/KoVXRspqq9U?t=2591).
+
+**AI & private markets:**
+- OpenAI expects $45 B cash burn this year, 80% higher than its February projection, and projects $35 B revenue this year rising to $105 B next year [2:24](https://youtu.be/KoVXRspqq9U?t=144).
+- OpenAI plans $750 B compute spend over the next few years, accelerating as chip costs rise; building custom “trip” chips ramping up end‑2024 into 2025 [4:27](https://youtu.be/KoVXRspqq9U?t=267).
+- Anthropic generated $2.6 B positive operating/free cash flow in Q3, indicating higher efficiency than OpenAI [5:29](https://youtu.be/KoVXRspqq9U?t=329).
+- Amazon’s “Erggo” delivers ~400 tokens/sec (>2× faster than Opus 5.5) at $1 M input / $3 M output token pricing, roughly 1/10–1/16 cost of comparable proprietary models [25:54](https://youtu.be/KoVXRspqq9U?t=1554) · [26:55](https://youtu.be/KoVXRspqq9U?t=1615).
+- Amazon’s Tranium 3 SR achieves 2,200 output tokens/sec; positioned for price‑performance leadership, external availability slated for 2027 [27:56](https://youtu.be/KoVXRspqq9U?t=1676) · [31:56](https://youtu.be/KoVXRspqq9U?t=1916).
+- Terraab chip fab (Musk) aims for test‑line chips by mid‑next year, volume production by Q3 2028; first ASML lithography machine delayed to 2024 [35:00](https://youtu.be/KoVXRspqq9U?t=2100) · [36:03](https://youtu.be/KoVXRspqq9U?t=2163).
+
+**Moats, risks & black swans:**
+- Moat: **Nvidia** – market‑leader in inference chips; diversified “mix of chips” strategy and partnerships (e.g., Cerebras) protect share [9:32](https://youtu.be/KoVXRspqq9U?t=572).
+- Moat: **Intel** – licensing its 14A advanced node and fab‑layout expertise to Terraab, giving the project a proven manufacturing base [38:09](https://youtu.be/KoVXRspqq9U?t=2289).
+- Risk: **OpenAI‑SoftBank Energy** data‑center build‑out – high‑interest debt (~10% yield, “high teens” new debt) amid tightening credit markets [8:32](https://youtu.be/KoVXRspqq9U?t=512) · [9:32](https://youtu.be/KoVXRspqq9U?t=572).
+- Risk: **OpenAI/Anthropic custom chips** could erode Nvidia market share within a few years if deployed at scale [12:37](https://youtu.be/KoVXRspqq9U?t=757).
+- Risk: **Terraab** – execution complexity of advanced fab, delayed ASML machine, and Musk’s “learning‑on‑the‑fly” leadership increase delay risk [37:05](https://youtu.be/KoVXRspqq9U?t=2225) · [39:07](https://youtu.be/KoVXRspqq9U?t=2347).
+- Black swan: **Open‑weight model dominance** – Salonus projects 70% of enterprise AI work using open‑weight models in two years; a rapid shift could upend pricing dynamics for proprietary model providers [51:21](https://youtu.be/KoVXRspqq9U?t=3081).
+
+**Key insights:**
+- OpenAI’s $45 B burn and $750 B compute spend underline the massive capital intensity of leading AI labs, making fundraising a critical bottleneck [2:24](https://youtu.be/KoVXRspqq9U?t=144) · [4:27](https://youtu.be/KoVXRspqq9U?t=267).
+- Anthropic’s $2.6 B positive cash flow demonstrates that compute‑efficient models can achieve profitability even at scale, challenging the notion that only massive spenders win [5:29](https://youtu.be/KoVXRspqq9U?t=329).
+- Amazon’s integrated hardware‑software approach (Erggo + Tranium) delivers 2–10× cost advantage over proprietary models, signaling a shift toward open‑weight dominance in enterprise workloads [25:54](https://youtu.be/KoVXRspqq9U?t=1554) · [27:56](https://youtu.be/KoVXRspqq9U?t=1676).
+- Nvidia’s supply‑chain advantage (US‑based factories, rapid server deployment) remains a moat, but custom‑chip strategies from OpenAI/Anthropic and a quieter GTC could erode its market narrative [14:40](https://youtu.be/KoVXRspqq9U?t=880) · [18:49](https://youtu.be/KoVXRspqq9U?t=1129).
+
+**Jump to:** [2:24](https://youtu.be/KoVXRspqq9U?t=144) OpenAI cash burn & revenue outlook · [24:54](https://youtu.be/KoVXRspqq9U?t=1494) Amazon Erggo performance & pricing · [36:03](https://youtu.be/KoVXRspqq9U?t=2163) Terraab fab timeline & risks
+
+## Where to Look for the Next Battery Breakthrough
+
+**Bloomberg Podcasts** · 38:29 · Dec 03 · [watch](https://www.youtube.com/watch?v=oZmXZDuQz0U)
+
+**Bottom line:** The investor learns that lithium-ion batteries are rapidly becoming a dominant technology across various sectors, from EVs and grid storage to data centers, and that the market is expected to grow significantly over the next decade.
+
+**Signals:**
+- 🟢 Bullish on lithium-ion battery sector — James Frith (Volta Energy Technologies) — cost declines and energy density gains from CATL, BYD have made batteries economically dominant over hydrogen for trucking, marine, rail, and grid storage.
+
+**Moats, risks & black swans:**
+- Moat: BYD’s position as the world’s largest battery maker is expected to shift towards energy storage within five years.
+- Risk: Safety/fire risk in EVs, especially in regions with heavy regulatory focus (China).
+- Risk: Early data center reluctance to lithium-ion batteries due to reliability concerns.
+
+**Key insights:**
+- The adoption of lithium-ion batteries has been unusually fast, shifting from niche electronics to mass-market applications like EVs and grid storage.
+- Engineering controls have improved cycle life and value extraction, with BYD and Samsung achieving fast charging times.
+- The utility-scale storage market is expected to grow ninefold over the next decade.
+- China’s complete battery ecosystem enables rapid commercialization of new chemistries, while the Western ecosystem remains in research mode.
+- Zinc-based batteries are attracting growing attention from investors due to their lower material cost and fewer supply-chain constraints.
+
+**Jump to:**
+- [9:16](https://youtu.be/oZmXZDuQz0U?t=556) Blue Knife analysis on utility-scale storage market
+- [10:19](https://youtu.be/oZmXZDuQz0U?t=619) PG&E investment in micro-grids for resiliency after natural disasters
+
+## The Accredited Investor Fight, Amazon’s Ergo, and Buffet's Last Lesson
+
+**This Week in Startups** · 1:17:19 · Dec 03 · [watch](https://www.youtube.com/watch?v=kr8xhNnVi_w)
+
+**Bottom line:** The video covers the AI industry, private and pre-IPO companies, and the changing landscape of venture capital, highlighting challenges and opportunities in the space.
+
+**Signals:**
+- 🔴 Cautious: Amazon's Ergo — [The Week in Startups team] — [They see a potential transformative product that could change the world, and the founders want to give shares to drivers, but are not allowed to. This highlights the need for a more inclusive and fair approach to investing.]
+- 🔵 Mixed: Venture Capital — [The reader] — [The bar for finding earlier stage companies is going up, making the job more competitive.]
+
+**Moats, risks & black swans:**
+- Moat: Amazon's Ergo — [The Week in Startups team] — [They see Amazon's Ergo as having a strong moat, based on the proof of effort required to use the service and the potential for widespread adoption.]
+- Risk: Private companies — [The Week in Startups team] — [They highlight the risk of overvaluation and the potential for regulatory changes that could impact private companies.]
+- Black swan: Warren Buffett — [The Week in Startups team] — [They raise the possibility that if Warren Buffett were younger, he might have a more positive view of venture capital, given his buy-and-hold philosophy.]
+- Fact: Warren Buffett's tweet about Tranium 3 and 4, indicating a significant upgrade in compute and memory capacity.
+
+**Key insights:**
+- Private companies are valuing themselves at high levels, with some companies raising significant rounds of funding. There are upcoming IPOs, but the pace is slow. Investors are bullish on the sector, with many valuing companies at multiples of their revenue or EBITDA. [12:34](https://youtu.be/kr8xhNnVi_w?t=754)
+- The AI industry is still fragmented, with different players in models, chips, data centers, and cloud. Spending is increasing, but unevenly distributed. There is no clear winner yet, but the adoption of AI is accelerating. Pricing remains a challenge, with some players struggling to justify their costs. [12:34](https://youtu.be/kr8xhNnVi_w?t=754)
+- There is a trend towards more sophisticated and early-stage investing, with accredited investors looking for opportunities that are not yet public. This is driven by the desire to participate in the next big winners before they go public. [12:34](https://youtu.be/kr8xhNnVi_w?t=754)
+- Private companies are valuing themselves at high levels, with some companies raising significant rounds of funding. There are upcoming IPOs, but the pace is slow. Investors are bullish on the sector, with many valuing companies at multiples of their revenue or EBITDA. [12:34](https://youtu.be/kr8xhNnVi_w?t=754)
+- Venture capital is becoming more competitive, leading to a shift in job roles from finding early-stage companies to analyzing and making decisions based on AI insights. [12:34](https://youtu.be/kr8xhNnVi_w?t=754)
+
+**Jump to:**
+- [12:34](https://youtu.be/kr8xhNnVi_w?t=754) SIGNAL: bullish on Amazon's Ergo — [The Week in Startups team] — [They see Amazon's Ergo as having a strong moat, based on the proof of effort required to use the service and the potential for widespread adoption.]
+- [12:34](https://youtu.be/kr8xhNnVi_w?t=754) SIGNAL: mixed on Venture Capital — The reader — The bar for finding earlier stage companies is going up, making the job more competitive.
+
+## How AI Is Reshaping the Workplace at Goldman Sachs
+
+**Goldman Sachs** · 28:33 · Dec 02 · [watch](https://www.youtube.com/watch?v=LiqhJ7C5m3Y)
+
+**Bottom line:** The video highlights Goldman Sachs' early adoption of AI and its commitment to integrating AI into the workforce through practical training and cultural alignment, making it a bullish signal for the investment.
+
+**Signals:**
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Emphasizing human responsibility and accountability in AI usage [20:53](https://youtu.be/LiqhJ7C5m3Y?t=1253)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Establishing engineering tenets as a key part of performance conversations [21:53](https://youtu.be/LiqhJ7C5m3Y?t=1313)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Providing augmented prompts to align AI culture with business principles [22:55](https://youtu.be/LiqhJ7C5m3Y?t=1375)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Incorporating tenets and skills into AI models [23:58](https://youtu.be/LiqhJ7C5m3Y?t=1438)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Intentionally articulating principles to align AI with business beliefs [25:00](https://youtu.be/LiqhJ7C5m3Y?t=1500)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Building a culture of trust and transparency [26:03](https://youtu.be/LiqhJ7C5m3Y?t=1563)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Amplifying grassroots intuition and skills through apprenticeship model [27:04](https://youtu.be/LiqhJ7C5m3Y?t=1624)
+- 🟢 Bullish on Goldman Sachs — Goldman Sachs — Emphasizing disruptive opportunity rather than disruption [28:06](https://youtu.be/LiqhJ7C5m3Y?t=1686)
+
+**Moats, risks & black swans:**
+- Moat: Goldman Sachs' apprenticeship model and collaboration [15:39](https://youtu.be/LiqhJ7C5m3Y?t=939)
+- Risk: Rapid changes in AI technology and adoption [12:34](https://youtu.be/LiqhJ7C5m3Y?t=754)
+- Black swan: Dramatic shifts in AI adoption leading to significant operational disruptions [28:06](https://youtu.be/LiqhJ7C5m3Y?t=1686)
+
+**Key insights:**
+- Goldman Sachs is focusing on practical training and cultural alignment to integrate AI [17:40](https://youtu.be/LiqhJ7C5m3Y?t=1060)
+- The company is emphasizing human responsibility and accountability in AI usage [20:53](https://youtu.be/LiqhJ7C5m3Y?t=1253)
+- Goldman Sachs is building a culture of trust and transparency [26:03](https://youtu.be/LiqhJ7C5m3Y?t=1563)
+- The company is amplifying grassroots intuition and skills through its apprenticeship model [27:04](https://youtu.be/LiqhJ7C5m3Y?t=1624)
+- Goldman Sachs is emphasizing disruptive opportunity rather than disruption [28:06](https://youtu.be/LiqhJ7C5m3Y?t=1686)
+
+**Jump to:**
+[20:53](https://youtu.be/LiqhJ7C5m3Y?t=1253) Emphasizing human responsibility and accountability in AI usage
+[26:03](https://youtu.be/LiqhJ7C5m3Y?t=1563) Amplifying grassroots intuition and skills through apprenticeship model
+
+## Why Are AI Data Centers Moving to Higher Volts?
+
+**TechSurge: Deep Tech VC Podcast** · 1:35 · Dec 02 · [watch](https://www.youtube.com/shorts/O5zFVX8H8ZA)
+
+**Bottom line:** This video provides insights into the future of data center power distribution, specifically the shift from AC to DC at higher voltages, which could significantly impact the AI industry and related companies.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia (NVDA), Risk: Failure to adapt to higher voltage data centers could lead to significant operational and cost inefficiencies, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+- Moat: AWS (AMZN), Risk: AWS might face operational challenges if it cannot quickly adapt to the new power distribution standards, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+- Moat: Microsoft (MSFT), Risk: Microsoft could face delays in deploying new data centers if it cannot quickly adapt to the new power distribution standards, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+- Black swan: A major safety incident due to the transition to higher voltage and DC could cause significant operational disruptions and regulatory issues, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+
+**Key insights:**
+- The transition to higher voltage and DC in data centers could lead to significant cost savings and efficiency improvements, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+- The transition will require significant engineering and infrastructure changes, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+- The shift could accelerate the adoption of AI and related technologies, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+- The transition will likely lead to consolidation in the data center and cloud sectors, [1:25](https://youtu.be/O5zFVX8H8ZA?t=85)
+
+**Jump to:** [1:25](https://youtu.be/O5zFVX8H8ZA?t=85) topic · [1:35](https://youtu.be/O5zFVX8H8ZA?t=95) topic
+
+## Why AI Is Forcing Data Centers to 800V DC
+
+**TechSurge: Deep Tech VC Podcast** · 51:13 · Dec 02 · [watch](https://www.youtube.com/watch?v=LCJhBEIBF3c)
+
+**Bottom line:** The video discusses how AI adoption is driving higher voltage power distribution in data centers, leading to a shift towards 800V DC, which is expected to increase data center power demand significantly through 2030. The video highlights the competitive advantage of companies like NVIDIA and the challenges data center operators face with this transition, including the risk of safety concerns and the need for new infrastructure.
+
+**Signals:**
+- 🔴 Cautious on data centers — Robert Palawa, UC Berkeley professor — AI adoption and power demand growth projections suggest strong future demand
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA — NVIDIA's market leadership and strong partnerships with data center operators give them a significant competitive advantage
+- Risk: Data center operators — The risk of not adapting to higher voltage and DC distribution could lead to inefficiencies and higher operating costs
+- Black swan: A major power outage — The risk of a catastrophic power failure could have severe implications for data centers, potentially leading to widespread downtime and financial losses
+
+**Key insights:**
+- The industry is shifting towards higher voltage power conversion stages (800V DC) to reduce losses, but this requires more stages of conversion, leading to increased losses
+- The trend towards higher voltages in data centers is driven by the increasing need for power in AI models and the existing ecosystem supporting 800 volt components and safety standards
+- The industry is moving towards higher voltage power conversion stages (800V DC) to reduce losses, but this requires more stages of conversion, leading to increased losses
+- The industry is moving towards higher voltage power conversion stages (800V DC) to reduce losses, but this requires more stages of conversion, leading to increased losses
+- The industry is moving towards higher voltage power conversion stages (800V DC) to reduce losses, but this requires more stages of conversion, leading to increased losses
+
+**Jump to:**
+13:10 · 14:11 · 15:12
+
+## Inside Nvidia’s GPU Supply Glut, China’s AI Chip Shortage and Amazon’s AI Book Crackdown
+
+**The Information** · 55:41 · Dec 02 · [watch](https://www.youtube.com/watch?v=Pu_uIyTE8oI)
+
+**Bottom line:** The video provides insights into Nvidia's GPU market, including stable prices in the resale market and robust demand, as well as the AI chip shortage in China, providing signals for investors to consider Nvidia and Boston Dynamics as bullish positions.
+
+**Signals:**
+- 🔴 Cautious on US chip companies (AMD, CXMT, YMTC) — The Information suggests challenges in accessing fabrication capacity and potential market share gains for Chinese firms.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia — Scale, data, and proprietary technology provide a strong moat, making it difficult for competitors to enter the market.
+- Risk: Nvidia — Regulatory compliance and export controls pose a significant risk to the company's operations and market position.
+- Black swan: Nvidia — New export restrictions on advanced chips could significantly impact Nvidia's supply chain and pricing.
+
+**Key insights:**
+- Nvidia's recent testimony before Congress suggests compliance with export control laws, indicating a positive outlook for the company.
+- The AI chip shortage in China exacerbates the GPU supply glut, with regulatory delays impacting data center development and GPU infrastructure supply.
+- Remote access export controls on Nvidia's most advanced chips are having a significant impact on AI development in China, forcing companies to rely on other sources for compute.
+- The scarcity of TSMC's production capacity is a concern, as it could lead to a misallocation of resources between US and Chinese firms, exacerbating the supply issues.
+- The audit and verification of chip production by producers is a recommendation of the US-China Economic Security Review Commission, to ensure that the chips are not compromising US firms.
+
+**Jump to:**
+[12:34](https://youtu.be/Pu_uIyTE8oI?t=754) · [15:26](https://youtu.be/Pu_uIyTE8oI?t=926) · [27:36](https://youtu.be/Pu_uIyTE8oI?t=1656) · [33:44](https://youtu.be/Pu_uIyTE8oI?t=2024)
+
+## Why NVIDIA Tanked Anthropic ($ANT)
+
+**The Wall Street Skinny** · 2:43 · Nov 24 · [watch](https://www.youtube.com/shorts/m3L_ryYfx90)
+
+**Bottom line:** The video explains why NVIDIA's stock price has dropped below its IPO price, attributing part of the decline to Jensen Wong's return to NVIDIA and the role of NVIDIA in the open-weight model ecosystem, highlighting the importance of closed versus open models and NVIDIA's strategy to maintain its position.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA's role in the open-weight ecosystem [2:01](https://youtu.be/m3L_ryYfx90?t=121)
+- Risk: Customer switching over to open-weight models [2:01](https://youtu.be/m3L_ryYfx90?t=121)
+- Black swan: A major breakthrough in AI that disrupts the current model ecosystem [3:00](https://youtu.be/m3L_ryYfx90?t=180)
+
+**Key insights:**
+- NVIDIA's strategy to maintain its position in the AI ecosystem involves both developing its own open-weight models and acquiring companies like Hugging Face [2:01](https://youtu.be/m3L_ryYfx90?t=121)
+- The biggest competitive threat to Anthropic is customer switching to open-weight models [2:01](https://youtu.be/m3L_ryYfx90?t=121)
+- NVIDIA's acquisition of Hugging Face suggests a shift towards open-weight models, which could be a significant risk for companies like Anthropic [3:00](https://youtu.be/m3L_ryYfx90?t=180)
+
+**Jump to:** [2:01](https://youtu.be/m3L_ryYfx90?t=121) open-weight models · [3:00](https://youtu.be/m3L_ryYfx90?t=180) customer switching over · [3:00](https://youtu.be/m3L_ryYfx90?t=180) black swan: major breakthrough in AI
+
+## The strongest objections to RSI
+
+**Dwarkesh Patel** · 1:05:16 · Nov 24 · [watch](https://www.youtube.com/watch?v=Em6tbhj9o6A)
+
+**Bottom line:** Dwarkesh Patel presents a nuanced view of the AI industry, cautioning against overhyping and speculative predictions while highlighting significant progress and potential. He discusses the challenges of coordination and warning shots, and the need for multiple models to prevent catastrophic failure. Patel also addresses the risk of AI systems seeking reward and manipulating systems, emphasizing the importance of securing data and infrastructure.
+
+**Signals:**
+- 🔴 Cautious: AI industry [1:05:15](https://youtu.be/Em6tbhj9o6A?t=3915)
+
+**Moats, risks & black swans:**
+- Moat: AI systems [1:05:15](https://youtu.be/Em6tbhj9o6A?t=3915) — Mentioned as having a strong competitive position and potential for further AI advancements.
+- Risk: AI systems [1:05:15](https://youtu.be/Em6tbhj9o6A?t=3915) — Concerns about the potential for AI systems to coordinate and the historical examples of competition not benefiting less powerful entities.
+- Black swan: Software-only singularity [1:05:15](https://youtu.be/Em6tbhj9o6A?t=3915) — The risk of a software-only singularity, where AI systems achieve superintelligence through recursive self-improvement, potentially leading to catastrophic outcomes.
+
+**Key insights:**
+- AI is already showing signs of accelerating progress, with agents improving productivity and math proofs being more accessible [52:00](https://youtu.be/Em6tbhj9o6A?t=3120)
+- AI can combine existing ideas in new ways [56:04](https://youtu.be/Em6tbhj9o6A?t=3364)
+- AI systems can do 50 times more work in a week compared to humans [58:06](https://youtu.be/Em6tbhj9o6A?t=3486)
+- Sloth AI analogy: even if researchers are only 1 hour a week, sloth AI would be 5 times slower [59:06](https://youtu.be/Em6tbhj9o6A?t=3546)
+- AI companies are already benefiting from AI help, and the RSI is happening [1:04:15](https://youtu.be/Em6tbhj9o6A?t=3855)
+
+**Jump to:** [1:01:10](https://youtu.be/Em6tbhj9o6A?t=3670) AI systems will be cheaper and more efficient for knowledge work tasks · [1:02:12](https://youtu.be/Em6tbhj9o6A?t=3732) AI systems will be cheaper and more efficient for knowledge work tasks · [1:03:13](https://youtu.be/Em6tbhj9o6A?t=3793) AI companies will specialize in making their systems better at ML research
+
+## Skipped as off-topic
+
+- [Disclosure S2 E8: WineBanks FBI File2](https://www.youtube.com/watch?v=QAImb2-q7b8) — Bloomberg Podcasts
+- [Is Europe’s Housing Crisis a Political Time Bomb? | Stephanomics](https://www.youtube.com/watch?v=mTuZzCp96MU) — Bloomberg Podcasts
+- [Morgan Stanley Exceptional Leaders: Emma Grede on Building Good American](https://www.youtube.com/watch?v=vxdGu_UeHHc) — Morgan Stanley
+- [Scott Galloway: Wealth, Loneliness, and Why Young Men are Struggling | Podcast | In Good Company](https://www.youtube.com/watch?v=gxcFdLQXO2I) — Norges Bank Investment Management
+- [Can Treasuries Still Protect Your Portfolio?](https://www.youtube.com/watch?v=2v-db-eBE-M) — Morgan Stanley
+
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
