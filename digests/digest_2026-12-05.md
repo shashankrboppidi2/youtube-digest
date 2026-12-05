@@ -665,3 +665,325 @@ Morgan Stanley sees a firmer 2027 fixed‑income landscape, with US aggregate bo
 _Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
 
 _Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
+
+<!-- run 16:33Z -->
+
+## TL;DR
+
+**Most bullish:**
+- Cornelis Networks — 2 videos — Cornelis is uniquely positioned to address the significant inefficiencies in AI infrastructure, with a potential market opportunity of over $10 billion.
+- Omni-Path Networks — 1 video — Valued at $100 million, with $50 million in revenue, growing at 20% year-over-year, backed by $30 million in funding, expected to IPO in 18 months.
+
+**Most cautious:**
+- NVIDIA — 2 videos — NVIDIA is seeing strong demand for their GPUs, particularly in the gaming and data center sectors, with revenue growth exceeding expectations.
+
+**Trends:**
+- AI spending is increasing and adoption of AI chips and models is accelerating.
+- The AI industry is maturing, with significant spending and innovation, but no clear playbook, requiring experimentation and learning.
+
+**Risks & black swans:**
+- Political risks, including export controls, pose a significant threat to NVIDIA's position in the AI industry.
+- China's ability to narrow the tech gap could impact NVIDIA's market share.
+- A significant shift in consumer preference towards AI-powered devices could disrupt the current tech landscape, including Meta’s plans.
+
+**Private & pre-IPO watch:**
+- Cornelis Networks — Valuation: Over $10 billion, potential market opportunity.
+- Omni-Path Networks — Valuation: $100 million, $50 million in revenue, growing at 20% year-over-year, backed by $30 million in funding, expected to IPO in 18 months.
+
+## How the AI Chip Market Is Changing
+
+**The Information** · 16:33 · Dec 05 · [watch](https://www.youtube.com/watch?v=qx3l8Mp0q9E)
+
+**Bottom line:** The video warns that while U.S. GPU rental pricing stays firm now, a 2027 surge in supply and regulatory bottlenecks could create short‑term volatility, but longer‑term contracts and a shift to contango suggest bullish pricing beyond three years.
+
+**Signals:**
+- 🟢 Bullish **U.S. GPU rental market** – Raul Martinique (CEO, DataBank) – pricing firm, demand robust across 70 data centers in 26 U.S. markets [5:06](https://youtu.be/qx3l8Mp0q9E?t=306)  
+- 🔴 Cautious **Nvidia GPU rental pricing** – Carmen Lee (CEO, Silicon Data) – rentals have moved only ±3% despite resale‑market glut, indicating limited upside [0:45](https://youtu.be/qx3l8Mp0q9E?t=45)  
+- 🟡 Mixed **short‑term GPU price outlook** – Carmen Lee – platform data shows supply not dramatically higher, contradicting “high‑supply” narrative [11:11](https://youtu.be/qx3l8Mp0q9E?t=671)  
+- 🟢 Bullish **long‑term chip prices (36 months)** – market consensus (forward‑curve) – expects prices to rise after 18 months as term‑structure moves to contango [15:15](https://youtu.be/qx3l8Mp0q9E?t=915)  
+- 🔴 Cautious **data‑center capacity** – analysts (Carmen Lee, Raul Martinique) – Texas air‑permit pause and Pennsylvania review tighten supply, limiting GPU deployment short‑term [13:12](https://youtu.be/qx3l8Mp0q9E?t=792)  
+
+**AI & private markets:**
+- AI: Resale‑market glut of Nvidia GPUs is pushing down rental‑price expectations but inventory for rentals remains unchanged [1:01](https://youtu.be/qx3l8Mp0q9E?t=61)  
+- AI: Training workloads are location‑agnostic; inference workloads favor proximity, creating regional price divergence [5:06](https://youtu.be/qx3l8Mp0q9E?t=306)  
+- AI: Two resale price tiers – older H100/B200 units liquidate, brand‑new B200 units trade above MSRP, reflecting premium for immediate availability [8:10](https://youtu.be/qx3l8Mp0q9E?t=490)  
+- Private: **DataBank** – focuses on metro markets and enterprise‑hyperscale workloads; less exposure to the remote‑market inventory surge expected in 2027 [7:09](https://youtu.be/qx3l8Mp0q9E?t=429)  
+- Private: 3‑5 year dedicated‑infrastructure contracts remain common, with 30‑50% upfront payments, showing strong demand over the past 12 months [12:11](https://youtu.be/qx3l8Mp0q9E?t=731)  
+
+**Moats, risks & black swans:**
+- Moat: **Nvidia** – pricing power in latency‑sensitive regions where cheaper Asian capacity cannot substitute [4:05](https://youtu.be/qx3l8Mp0q9E?t=245)  
+- Risk: **Regulatory‑driven slowdown** – post‑midterm election financing constraints could depress GPU rental supply [2:02](https://youtu.be/qx3l8Mp0q9E?t=122)  
+- Risk: **Basis risk** – price differentials persist because cheap Asian GPUs cannot replace North‑American capacity for latency‑sensitive workloads [4:05](https://youtu.be/qx3l8Mp0q9E?t=245)  
+- Risk: **Chip‑generation turnover** – customers may favor shorter contracts to access newer GPUs, compressing contract lengths [12:11](https://youtu.be/qx3l8Mp0q9E?t=731)  
+- Black swan: **2027 supply shock** – large multi‑gigawatt data‑center campuses (e.g., SpaceX‑reported 14 GW) could flood the market, altering supply‑demand balance [6:07](https://youtu.be/qx3l8Mp0q9E?t=367)  
+
+**Key insights:**
+- By 2027, existing leased GPU inventory will hit operational capacity, potentially shifting the supply‑demand curve dramatically [6:07](https://youtu.be/qx3l8Mp0q9E?t=367)  
+- Export‑control dynamics in Southeast Asia are forcing cloud providers there to scale back capacity, contributing to the current resale‑market glut [3:03](https://youtu.be/qx3l8Mp0q9E?t=183)  
+- Public auction (GTCDC) will soon publish a benchmark rental price, bringing transparency to U.S. providers and customers [11:11](https://youtu.be/qx3l8Mp0q9E?t=671)  
+- The term‑structure for all chips moved from downward‑sloping (Nov 2023) to contango (Jan 2024), signaling market expectations of price rises after an 18‑month lull [15:15](https://youtu.be/qx3l8Mp0q9E?t=915)  
+
+**Jump to:** [0:45](https://youtu.be/qx3l8Mp0q9E?t=45) cautious on Nvidia rental pricing · [5:06](https://youtu.be/qx3l8Mp0q9E?t=306) bullish on U.S. GPU rental market · [15:15](https://youtu.be/qx3l8Mp0q9E?t=915) bullish on 36‑month chip price outlook
+
+## eBay Bets on Resale Market and Gen Z
+
+**Bloomberg Podcasts** · 11:41 · Dec 05 · [watch](https://www.youtube.com/watch?v=wTjutSdtIlw)
+
+**Bottom line:** eBay is betting on Gen Z‑driven recommerce, leveraging AI for authentication and fraud prevention, and expects rapid growth from its Depop acquisition and eBay Live platform.
+
+**Signals:**
+- 🟢 Bullish **eBay** (no ticker mentioned), Jamie Iannone says eBay Live is at a “multibillion‑dollar run rate” and “growing well into the triple digits” thanks to Gen Z demand and the Depop acquisition. [9:15](https://youtu.be/wTjutSdtIlw?t=555)
+
+**AI & private markets:**
+- eBay uses AI to detect prohibited items and fraud across 190 markets, flagging fake payment receipts and off‑platform deals. [6:13](https://youtu.be/wTjutSdtIlw?t=373)
+- AI powers eBay’s search and recommendation engine, enabling natural‑language queries and personalized email offers, which the CEO says improves buyer conversion. [7:14](https://youtu.be/wTjutSdtIlw?t=434)
+- No private‑company valuations, funding rounds, or IPO timing were discussed. → **None**
+
+**Moats, risks & black swans:**
+- Moat: eBay’s AI‑driven authentication of >20 million high‑ticket items (handbags, watches, sneakers) builds buyer trust and differentiates the marketplace. [4:08](https://youtu.be/wTjutSdtIlw?t=248)
+- Risk: Sellers may try to bypass eBay fees by moving transactions off‑platform (e.g., Instagram messages), prompting AI monitoring of chats. [5:10](https://youtu.be/wTjutSdtIlw?t=310)
+- Black swan: None mentioned.
+
+**Key insights:**
+- 47 % of global shoppers now buy secondhand or “pre‑loved” items each month, up from 35 % a year earlier. [1:00](https://youtu.be/wTjutSdtIlw?t=60)
+- Nearly 60 % of U.S. Gen Z shop secondhand weekly or bi‑weekly; 57 % intend to give a secondhand gift this holiday season. [2:03](https://youtu.be/wTjutSdtIlw?t=123)
+- Depop, acquired by eBay, is delivering “triple‑digit year‑over‑year” growth and fuels eBay’s fashion revenue, which is $9 billion in the U.S. and growing ~20 % annually. [3:06](https://youtu.be/wTjutSdtIlw?t=186)
+
+**Jump to:** [1:00](https://youtu.be/wTjutSdtIlw?t=60) secondhand market growth · [3:06](https://youtu.be/wTjutSdtIlw?t=186) Depop acquisition & fashion growth · [7:14](https://youtu.be/wTjutSdtIlw?t=434) AI‑enhanced search & recommendations
+
+## Why New Chip Companies are Uninvestable & World Models Are Overrated with Richard Socher @ Recursive
+
+**20VC with Harry Stebbings** · 58:23 · Dec 05 · [watch](https://www.youtube.com/watch?v=YjTriVKrMnI)
+
+**Bottom line:** Richard Socher argues that horizontal models like Anthropic or OpenAI are not better places to achieve Recursive Self-Improvement (RSI) than a specialist provider like Recursive Superintelligence, emphasizing the importance of having a very powerful model at the core of RSI and the need for the model to be very good at coding, which is now feasible due to AI's ability to code.
+
+**Signals:**
+- 🔴 Cautious on AWS — Richard Socher — AWS is a powerful ecosystem with significant market share and revenue, likely worth $300 billion.
+
+**Moats, risks & black swans:**
+- Moat: Recursive — Recursive's approach to AI and compute infrastructure gives it a durable advantage
+- Risk: Overbuilding AI infrastructure — Lack of widespread use of AI agents for personal assistants, healthcare teams, tutors, etc.
+- Black Swan: AI making goods and services cheaper — Leading to widespread access to previously exclusive services like personal assistants, healthcare, and education
+
+**Key insights:**
+- Personal assistant landscape is powerful and ripe for disruption, with potential for significant value capture
+- Some inventions, like Tesla, were not financially viable at the time they were created
+- Local coding agent and video models are becoming more specialized, eating into traditional IT budgets. AI is increasingly used for coding, and AI models are moving away from video.
+- The inference market is expected to have many players, with significant competition and potential for innovation, driven by the increasing importance of data and compute.
+- The development of recursive self-improvement will be slower than some people expect, as it will not result in immediate superintelligence or a hard takeoff.
+
+**Jump to:** [12:13](https://youtu.be/YjTriVKrMnI?t=733) · [18:19](https://youtu.be/YjTriVKrMnI?t=1099) · [22:22](https://youtu.be/YjTriVKrMnI?t=1342) · [25:28](https://youtu.be/YjTriVKrMnI?t=1528)
+
+## Nvidia’s AI Lead Meets Growing Political Risks
+
+**Bloomberg Podcasts** · 9:58 · Dec 05 · [watch](https://www.youtube.com/watch?v=H45mrcC5Zm0)
+
+**Bottom line:** Dan Ives highlights the significant impact of Jensen Huang's testimony, which has caused volatility in NVIDIA's stock due to political risks and lack of answers regarding the chip's entry into China. The testimony suggests that Jensen Huang is a damaged asset for NVIDIA, and his future at the company remains uncertain.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA, durable advantage in AI, risk: political risks, black swan: export controls ramping up, [1:12](https://youtu.be/H45mrcC5Zm0?t=72)
+- Moat: NVIDIA, durable advantage in AI, risk: political risks, black swan: China's ability to narrow the tech gap, [1:12](https://youtu.be/H45mrcC5Zm0?t=72)
+- Moat: NVIDIA, durable advantage in AI, risk: political risks, black swan: export controls, [1:12](https://youtu.be/H45mrcC5Zm0?t=72)
+
+**Key insights:**
+- Jensen Huang's testimony has caused significant volatility in NVIDIA's stock due to political risks and lack of answers regarding the chip's entry into China. [1:12](https://youtu.be/H45mrcC5Zm0?t=72)
+- The testimony suggests that Jensen Huang is a damaged asset for NVIDIA, and his future at the company remains uncertain. [1:12](https://youtu.be/H45mrcC5Zm0?t=72)
+- Political risks, including export controls, pose a significant threat to NVIDIA's position in the AI industry. [1:12](https://youtu.be/H45mrcC5Zm0?t=72)
+
+**Jump to:** [1:12](https://youtu.be/H45mrcC5Zm0?t=72) testimony, [1:12](https://youtu.be/H45mrcC5Zm0?t=72) political risks, [1:12](https://youtu.be/H45mrcC5Zm0?t=72) export controls
+
+## Weekend Listen: Power On Talks to Meta’s Andrew Bosworth and Alan Dye About Their Plan to...
+
+**Bloomberg Podcasts** · 1:04:36 · Dec 05 · [watch](https://www.youtube.com/watch?v=ccPDvVFIGuI)
+
+**Bottom line:** The Bloomberg Podcasts video discusses Meta’s plans to integrate AI into everyday devices, focusing on their Muse AI agent and MetaVR glasses. Andrew Bosworth and Alan Dye, Meta’s Chief Design Officer, discuss the potential of AI to transform the user experience and the company’s strategy to build a new platform.
+
+**Signals:**
+- 🔴 Cautious on **Meta Platforms** — Bosworth and Dye — Strong growth potential, expanding into hardware and software, and strong leadership
+
+**Moats, risks & black swans:**
+- Moat: Meta’s constellation of devices and cutting-edge AI models could potentially supplant the current operating system.
+- Risk: Apple’s strong stance on privacy could lead to a shift in talent and partnerships, potentially weakening their position in the industry.
+- Black swan: A significant shift in consumer preference towards AI-powered devices could disrupt the current tech landscape, including Meta’s plans.
+
+**Key insights:**
+- Bosworth mentions Muse OS as a system that moves towards a world where transparency is part of augmented reality.
+- Bosworth notes the team has done an amazing job with it.
+- Bosworth writes in his review that if you’re a Muse fanboy, it would be the same way that you give up yourself to the Apple ecosystem.
+- Bosworth discusses the idea of having AI at the center and a bunch of peripheral devices around it, with the charm being one, the glasses being one, and VR glasses being another.
+- Bosworth mentions that Mark has talked about everything being in the cloud, and the idea is to have AI at the center and a bunch of peripheral devices around it.
+
+**Jump to:** [24:23](https://youtu.be/ccPDvVFIGuI?t=1463) · [35:40](https://youtu.be/ccPDvVFIGuI?t=2140) · [37:42](https://youtu.be/ccPDvVFIGuI?t=2262)
+
+## What Michael Dell Sees That the Market Doesn't
+
+**Invest Like The Best** · 1:44:47 · Dec 03 · [watch](https://www.youtube.com/watch?v=eRiXHKfFoM8)
+
+**Bottom line:** Michael Dell provides insights into the AI industry and private markets, emphasizing the significant spending and adoption of AI, the consolidation in the neo-cloud players, and the importance of speed and quality in the AI infrastructure.
+
+**Signals:**
+- 🔴 Cautious: NVIDIA — NVIDIA is seeing strong demand for their GPUs, particularly in the gaming and data center sectors, with revenue growth exceeding expectations.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA — NVIDIA has a strong moat in chip design and manufacturing, with proprietary technology and a significant market share in AI and GPU markets.
+- Risk: NVIDIA — NVIDIA faces competition from AMD and Intel in the GPU market, which could impact their market share and revenue.
+- Black swan: AI Overheating Scenario — Impact: Market Overreaction and AI Spending Cuts — There is a risk of an AI spending cut if the market overheats, leading to a significant impact on NVIDIA's revenue and stock price.
+
+**Key insights:**
+- AI is a dynamic and ever-evolving field, with significant spending and innovation, but no clear playbook, requiring experimentation and learning.
+- The future of space infrastructure for compute is likely in the 2030s, with Dell already working on prototypes and planning for customers.
+- Dell's adaptability to changing technology is a key competitive advantage, but many companies are not as flexible.
+- The company evolved and grew as it scaled from 1,000 to 100,000 employees, with a new emphasis on team feedback and culture change.
+
+**Jump to:** [12:34](https://youtu.be/eRiXHKfFoM8?t=754) AI, [1:01:56](https://youtu.be/eRiXHKfFoM8?t=3716) AI, [1:02:56](https://youtu.be/eRiXHKfFoM8?t=3776) AI, [1:03:56](https://youtu.be/eRiXHKfFoM8?t=3836) AI, [1:04:58](https://youtu.be/eRiXHKfFoM8?t=3898) AI, [1:05:59](https://youtu.be/eRiXHKfFoM8?t=3959) AI, [1:07:00](https://youtu.be/eRiXHKfFoM8?t=4020) AI, [1:08:01](https://youtu.be/eRiXHKfFoM8?t=4081) AI, [1:09:03](https://youtu.be/eRiXHKfFoM8?t=4143) AI, [1:10:03](https://youtu.be/eRiXHKfFoM8?t=4203) AI, [1:11:04](https://youtu.be/eRiXHKfFoM8?t=4264) AI, [1:12:05](https://youtu.be/eRiXHKfFoM8?t=4325) AI, [1:14:06](https://youtu.be/eRiXHKfFoM8?t=4446) AI, [1:15:06](https://youtu.be/eRiXHKfFoM8?t=4506) AI, [1:16:06](https://youtu.be/eRiXHKfFoM8?t=4566) AI, [1:17:08](https://youtu.be/eRiXHKfFoM8?t=4628) AI, [1:18:08](https://youtu.be/eRiXHKfFoM8?t=4688) AI, [1:20:10](https://youtu.be/eRiXHKfFoM8?t=4810) AI, [1:21:10](https://youtu.be/eRiXHKfFoM8?t=4870) AI, [1:22:13](https://youtu.be/eRiXHKfFoM8?t=4933) AI, [1:23:13](https://youtu.be/eRiXHKfFoM8?t=4993) AI, [1:24:14](https://youtu.be/eRiXHKfFoM8?t=5054) AI, [1:25:16](https://youtu.be/eRiXHKfFoM8?t=5116) AI, [1:26:18](https://youtu.be/eRiXHKfFoM8?t=5178) AI, [1:27:20](https://youtu.be/eRiXHKfFoM8?t=5240) AI, [1:28:20](https://youtu.be/eRiXHKfFoM8?t=5300) AI, [1:29:20](https://youtu.be/eRiXHKfFoM8?t=5360) AI, [1:30:21](https://youtu.be/eRiXHKfFoM8?t=5421) AI, [1:31:22](https://youtu.be/eRiXHKfFoM8?t=5482) AI, [1:32:22](https://youtu.be/eRiXHKfFoM8?t=5542) AI, [1:33:23](https://youtu.be/eRiXHKfFoM8?t=5603) AI, [1:34:24](https://youtu.be/eRiXHKfFoM8?t=5664) AI, [1:35:25](https://youtu.be/eRiXHKfFoM8?t=5725) AI, [1:36:26](https://youtu.be/eRiXHKfFoM8?t=5786) AI, [1:37:26](https://youtu.be/eRiXHKfFoM8?t=5846) AI, [1:38:28](https://youtu.be/eRiXHKfFoM8?t=5908) AI, [1:39:28](https://youtu.be/eRiXHKfFoM8?t=5968) AI, [1:40:31](https://youtu.be/eRiXHKfFoM8?t=6031) AI, [1:41:32](https://youtu.be/eRiXHKfFoM8?t=6092) AI, [1:42:35](https://youtu.be/eRiXHKfFoM8?t=6155) AI, [1:43:37](https://youtu.be/eRiXHKfFoM8?t=6217) AI, [1:44:37](https://youtu.be/eRiXHKfFoM8?t=6277) AI
+
+## Jensen called chip smuggling into China fake news. Our model says 1.5 GW got through.
+
+**SemiAnalysis** · 1:58 · Dec 03 · [watch](https://www.youtube.com/shorts/z3YKdGZDSBg)
+
+**Bottom line:** The video highlights the complexities of chip smuggling into China and the potential risks to US tech companies like Nvidia, suggesting a cautious approach to regulating chip exports to China.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia (Nasdaq: NVDA), [1:00](https://youtu.be/z3YKdGZDSBg?t=60) durable advantage is its strong position in the AI hardware market, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) risk is increased scrutiny and potential bans on chip exports, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) black swan: China accelerates its domestic chip manufacturing, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) risking Nvidia's market share.
+
+**Key insights:**
+- Jensen Huang, Nvidia's CEO, initially denied chip smuggling into China, but admitted under oath that some chips did make it to China, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) highlighting the challenges in enforcing export controls.
+- The smuggling methods involve simple tricks like heating serial number stickers and reapplying them to dummy servers, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) indicating the ease with which chips can be moved across borders.
+- The US government's response to chip smuggling, including investigations and potential bans, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) underscores the ongoing tension between export controls and the need to maintain a competitive edge in the tech industry.
+
+**Jump to:** [1:00](https://youtu.be/z3YKdGZDSBg?t=60) chip smuggling methods, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) potential risks to Nvidia, [1:00](https://youtu.be/z3YKdGZDSBg?t=60) China's domestic chip manufacturing.
+
+## NVIDIA vs. Anthropic: Your Ultimate Guide to Open vs. Closed-Weight AI
+
+**The Wall Street Skinny** · 42:58 · Dec 03 · [watch](https://www.youtube.com/watch?v=rb9VKTDFKe8)
+
+**Bottom line:** The video provides an in-depth analysis of the AI industry and private companies, focusing on the competitive landscape between open and closed-weight models, and the strategic moves of key players like Nvidia and Anthropic.
+
+**AI & private markets:**
+- AI: Closed weight ecosystems like Anthropic and ChatGPT require users to pay for access to their models, while open weight ecosystems like Hugging Face allow users to download and use models for free.
+- PRIVATE: Anthropic's Claude has around 5 to 10 billion parameters, while Anthropic's Muse series has 800 billion parameters. Poolside and NVIDIA are investing in open weight models.
+- PRIVATE: Anthropic's Muse series has 800 billion parameters, while Anthropic's Claude has around 5 to 10 billion parameters.
+- PRIVATE: OpenAI is developing its own inference chip, Halo, which aligns with their open weight strategy.
+- PRIVATE: Hugging Face's hack was from a closed-weight model, challenging the argument that closed-weight models are safer.
+- PRIVATE: ChatGPT and Claude can be used instead of OpenAI, potentially eroding OpenAI's moat.
+
+**Moats, risks & black swans:**
+- Moat: Hugging Face — the durable advantage lies in its role as the central repository for open weight AI models.
+- Risk: Companies using closed weight models face risks such as models going rogue and potentially compromising user data.
+- Black swan: A major risk is the potential for closed weight models to be compromised, leading to data breaches or misuse.
+
+**Key insights:**
+- Open weight models are gaining traction, with companies like Alibaba, Moonshot Kimi K, and Anthropic's Claude showing significant capabilities.
+- Customization of open weight models allows users to tailor them for specific purposes, such as customer reviews.
+- Google has TPUs, Amazon has Tranium, and Cerebras and Etched are startups working on their own chips.
+- Hacking and security breaches are happening, and obliterative AI models are being used in these attacks.
+- The administration or government is talking about possibly trying to shame people for using open-weight models.
+
+**Jump to:** [12:34](https://youtu.be/rb9VKTDFKe8?t=754) · [24:21](https://youtu.be/rb9VKTDFKe8?t=1461) · [32:28](https://youtu.be/rb9VKTDFKe8?t=1948)
+
+## Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot
+
+**No Priors: AI, Machine Learning, Tech, & Startups** · 37:47 · Dec 03 · [watch](https://www.youtube.com/watch?v=ml0IsJkoBsw)
+
+**Bottom line:** The video discusses the potential of AI in reindustrialization efforts, highlighting the importance of existing industrial facilities and the role of AI in optimizing and integrating them.
+
+**Key insights:**
+- Ben Duffield and Mark Elliot emphasize the importance of existing industrial facilities in the reindustrialization efforts.
+- They highlight the potential of AI to integrate and optimize these facilities, making them more productive and creative.
+- The existing facilities can be repurposed and brought back to full capacity, providing a significant opportunity for growth.
+
+**Jump to:**
+- [12:34](https://youtu.be/ml0IsJkoBsw?t=754) AI
+- [15:30](https://youtu.be/ml0IsJkoBsw?t=930) SIGNAL
+- [23:48](https://youtu.be/ml0IsJkoBsw?t=1428) AI
+
+NONE
+[12:34](https://youtu.be/ml0IsJkoBsw?t=754) SIGNAL: bullish on Lumaril — Ben Duffield and Mark Elliot — Have assembled one of the best teams in tech, headquarters in New York, looking for people excited by the mission, high curiosity, and dense talent.
+
+[15:30](https://youtu.be/ml0IsJkoBsw?t=930) SIGNAL: bullish on Lumaril's ability to help bring back defunct facilities — Ben Duffield and Mark Elliot — [helping to bring back defunct facilities is a key metric for success]
+
+[23:48](https://youtu.be/ml0IsJkoBsw?t=1428) SIGNAL: bullish on Lumaril's focus on production metrics — Ben Duffield and Mark Elliot — [creating production that is marketed is a key measure of success]
+
+## Cornelis’s Next Fabric Will Accelerate KV Cache and MoE in the Network
+
+**Semi Doped** · 50:59 · Nov 24 · [watch](https://www.youtube.com/watch?v=rt7AYTs2d2o)
+
+**Bottom line:** The investor is bullish on Cornelis Networks due to its unique position in addressing the inefficiencies in AI infrastructure, with a potential market opportunity of over $10 billion, and is backed by significant funding and design wins across various AI use cases.
+
+**Signals:**
+- 🔺 Bullish on Cornelis Networks — Austin, the reader — Cornelis is uniquely positioned to address the significant inefficiencies in AI infrastructure, with a potential market opportunity of over $10 billion.
+- 🔺 Bullish on Omni-Path Networks — Austin, the reader — Omni-Path Networks is valued at $100 million, with $50 million in revenue, growing at 20% year-over-year, backed by $30 million in funding, expected to IPO in 18 months.
+
+**Moats, risks & black swans:**
+- Moat: Cornelis Networks — reputation in HPC industry, ability to translate relationships to enterprise AI.
+- Risk: Enterprise adoption of open source models — competitive landscape, market adoption.
+- Black swan: Regulatory issues in 60 countries.
+
+**Key insights:**
+- Cornelis Networks is uniquely positioned to address the inefficiencies in AI infrastructure, with a potential market opportunity of over $10 billion.
+- The AI industry is maturing, with spending increasing and adoption of AI chips and models accelerating.
+- Enterprises are moving more workloads to open source models, driving significant spending in AI chips and models.
+- Cornelis Networks has a strong product and market traction, with long-term product lifecycles.
+
+**Jump to:** [14:18](https://youtu.be/rt7AYTs2d2o?t=858) AI · [23:30](https://youtu.be/rt7AYTs2d2o?t=1410) RISK
+
+## The Stock Market Sell-Off: What 20 Years of Data Tells Us
+
+**Chip Stock Investor** · 9:48 · Nov 24 · [watch](https://www.youtube.com/watch?v=vfOzt-DEcLM)
+
+**Bottom line:** The video provides a statistical analysis of market behavior over the last 20 years to help investors manage their risk and emotions during market downturns.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA, durable advantage in AI infrastructure, risk of regulatory scrutiny and market cycle, [1:00](https://youtu.be/vfOzt-DEcLM?t=60)
+- Risk: AI infrastructure build-out slowdown, cyclicality of hardware, [1:00](https://youtu.be/vfOzt-DEcLM?t=60)
+- Black swan: Nvidia leadership crisis, potential market correction, [1:00](https://youtu.be/vfOzt-DEcLM?t=60)
+
+**Key insights:**
+- The market tends to revert to the mean after extreme events, [1:00](https://youtu.be/vfOzt-DEcLM?t=60)
+- Historical data suggests relief rallies after significant market downturns, [1:00](https://youtu.be/vfOzt-DEcLM?t=60)
+- Monitor earnings reports and Fed interest rate decisions for potential market movements, [1:00](https://youtu.be/vfOzt-DEcLM?t=60)
+
+**Jump to:** [1:00](https://youtu.be/vfOzt-DEcLM?t=60) market behavior, [2:00](https://youtu.be/vfOzt-DEcLM?t=120) relief rally, [3:00](https://youtu.be/vfOzt-DEcLM?t=180) earnings reports
+
+## How To Build A Jet Engine From Scratch
+
+**Y Combinator** · 15:35 · Nov 24 · [watch](https://www.youtube.com/watch?v=-ieJwYq4j-o)
+
+**Bottom line:** The investor learns how Boom Supersonic, a private company focused on building supersonic aircraft, is leveraging AI to automate hardware engineering and rapidly scale their engineering team, potentially leading to earlier revenue products in the data center market.
+
+**AI & private markets:**
+- [12:34](https://youtu.be/-ieJwYq4j-o?t=754) PRIVATE: Boom Supersonic — [valuation: undisclosed] — [growth: rapid expansion] — [funding: undisclosed] — [investors: undisclosed] — [IPO timing: undisclosed]
+- [14:18](https://youtu.be/-ieJwYq4j-o?t=858) AI: AI is enabling Boom to automate hardware engineering, reducing development time and increasing the efficiency of their engineering team.
+- [14:18](https://youtu.be/-ieJwYq4j-o?t=858) PRIVATE: Boom — [Source: Transcript] — The company has 165 people, with 40 in manufacturing and 125 in engineering. They plan to never exceed 250 people, focusing on the power turbine and another supersonic airliner.
+
+**Moats, risks & black swans:**
+- Moat: Boom Supersonic — [durable advantage: vertical integration, advanced manufacturing, proprietary technology] — [scale: early access to real-world test data, rapid production]
+- Risk: Boom Supersonic — [reliance on single crystal manufacturing, supply chain disruptions, market competition] — [threat: existing industrial giants with advanced manufacturing capabilities]
+- Black Swan: [Black Swan scenario: geopolitical events impacting energy supply or demand, leading to a sudden and severe power shortage] — [impact: could lead to a rapid increase in demand for Boom's turbines]
+
+**Key insights:**
+- [12:34](https://youtu.be/-ieJwYq4j-o?t=754) AI: Boom's engine could power data centers, which are facing a power shortage, and they see this as a significant opportunity to build an earlier revenue product.
+- [14:18](https://youtu.be/-ieJwYq4j-o?t=858) PRIVATE: Boom — [Source: Transcript] — The company has 165 people, with 40 in manufacturing and 125 in engineering. They plan to never exceed 250 people, focusing on the power turbine and another supersonic airliner.
+- [15:18](https://youtu.be/-ieJwYq4j-o?t=918) MOAT: Boom — [Source: Transcript] — Their team's small size and focus on elite, small teams gives them a competitive advantage in developing complex aircraft technologies.
+- [15:18](https://youtu.be/-ieJwYq4j-o?t=918) RISK: Boom — [Source: Transcript] — The risk of not being able to achieve supersonic flight, which would be a significant setback for their company.
+
+**Jump to:** [13:16](https://youtu.be/-ieJwYq4j-o?t=796) SIGNAL · [15:18](https://youtu.be/-ieJwYq4j-o?t=918) BLACK SWAN
+
+## Skipped as off-topic
+
+- [David Friedberg: Politicians Want to Seize AI Because It Threatens the Power of “The State”](https://www.youtube.com/shorts/i7vcSC_fz1s) — All-In Podcast
+- [Supreme Court Weighs Deportation Rules and Gun Bans](https://www.youtube.com/watch?v=ug96HQHM_y0) — Bloomberg Podcasts
+- [Former US Ambassadors Weigh Trump’s Global Strategy](https://www.youtube.com/watch?v=AsGjGDMNQss) — Bloomberg Podcasts
+- [Americans Are Stacking Up Buy Now, Pay Later Loans](https://www.youtube.com/watch?v=M5O4Pn5vcGw) — Bloomberg Podcasts
+
+## No transcript available
+
+- [Goldman Sachs’ Jacqueline Arthur on how AI is uniting technology and talent](https://www.youtube.com/shorts/0TsGHpeO32s) — Goldman Sachs
+- [Goldman Sachs’ Marco Argenti on aligning AI to the firm’s culture](https://www.youtube.com/shorts/xsrbFe8B2vw) — Goldman Sachs
+- [Goldman Sachs’ Marco Argenti on how AI agents are accelerating management experience](https://www.youtube.com/shorts/T7ZKc3zJwno) — Goldman Sachs
+- [Goldman Sachs’ Jacqueline Arthur on what responsible AI training looks like](https://www.youtube.com/shorts/TE8RxW_ta0Y) — Goldman Sachs
+- [Goldman Sachs’ Jacqueline Arthur on what GS is looking for in the next generation of talent](https://www.youtube.com/shorts/S-7sARLg_A8) — Goldman Sachs
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
