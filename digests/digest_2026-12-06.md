@@ -175,3 +175,426 @@ Chamath warns that Nvidia’s dominance is vulnerable; investors should watch fo
 
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 14:19Z -->
+
+## TL;DR
+
+**Most bullish:**
+- NVDA — 2 (BWB - Business With Brian, Bloomberg Podcasts, Jose Najarro Stocks) — NVIDIA remains a strong performer in the AI industry despite recent stock declines, backed by bullish signals from Jose Najarro Stocks.
+- AMD — 1 (Jose Najarro Stocks, The Market Monkeys) — AMD’s Helios AI racks in Microsoft Azure and the MI 450 chip position AMD as a key AI-compute supplier.
+
+**Most cautious:**
+- NVDA — 2 (BWB - Business With Brian, Bloomberg Podcasts, The Market Monkeys) — Concerns that delayed Commerce Department actions and possible tighter export rules may restrict NVIDIA’s chip shipments to China, hurting revenue.
+- NVDA — 2 (Jose Najarro Stocks, The Market Monkeys) — Bloomberg report of delayed 10-Q filing and material weakness in financial-reporting controls.
+
+**Trends:**
+- AI compute is now a tradable commodity; GPU prices fluctuate every 15 minutes, creating a new cost-of-goods line for AI-heavy firms.
+- AI startups in 2024 relied on on-demand GPU rates from three hyperscalers and two new clouds, leading to unpredictable margins and no economies of scale.
+
+**Risks & black swans:**
+- Political exposure: Future U.S. election outcomes could impact NVIDIA’s stock.
+- Supply-chain security risks, including high-risk supply-chain threats from North Korean devices.
+
+**Private & pre-IPO watch:**
+- Clue (private) — revenue run-rate hit $1B last month after first dollar in Sep 2024; projected $1B by Sep 2026.
+- Hostinger (private) — claims AI can launch a professional landing page in minutes, tied to a $1.99 Black Friday price.
+- Backline (private) — claims a solid, priced itinerary for Tokyo in 3 days would be a “miracle app” with mass appeal.
+- Undertow (private) — predicts a clear business path for political campaigns and ad-spend planning.
+
+## Investors Looking Beyond AI Stocks for 2027
+
+**Bloomberg Podcasts** · 6:48 · Dec 06 · [watch](https://www.youtube.com/watch?v=wbg5DUaJzks)
+
+**Bottom line:**  
+Investors can improve returns by rebalancing toward higher‑yielding bonds (≈7% yield) and oversold commodities, while trimming the equity overload that has pushed a 70/30 portfolio to about 84% equity since 2020.
+
+**Signals:**
+- 🟢 Bullish **U.S. Treasury‑plus‑high‑yield corporate bonds** – Barry notes “we’re actually getting paid … 7.1‑7.2% in the muni market” and “over 5% in the bond market” as a rare opportunity to earn solid yields. [6:16](https://youtu.be/wbg5DUaJzks?t=376)
+- 🟢 Bullish **Silver, gold and copper** – one trader recommends “oversold commodities or oversold precious metals … silver, gold, copper” as a value play away from AI hype. [0:00](https://youtu.be/wbg5DUaJzks?t=0)
+- 🟢 Bullish **Emerging‑market and unsecured corporate bonds** – suggested as part of a diversified bond portfolio that can deliver “a yield of, say, 7%”. [0:00](https://youtu.be/wbg5DUaJzks?t=0)
+
+**Key insights:**
+- A 70/30 stock‑bond mix has drifted to **≈84% equity** since 2020, indicating a need to sell equities and buy bonds to restore target allocation. [2:06](https://youtu.be/wbg5DUaJzks?t=126)
+- Bond yields are unusually high: **>5%** on “regular” bonds and **7.1‑7.2%** on municipal bonds, the first time in decades investors are “getting paid” for holding fixed income. [6:16](https://youtu.be/wbg5DUaJzks?t=376)
+- Oversold **precious metals and base metals** (silver, gold, copper) are highlighted as undervalued alternatives to the “flashy AI trade.” [0:00](https://youtu.be/wbg5DUaJzks?t=0)
+
+**Jump to:**  
+[0:00](https://youtu.be/wbg5DUaJzks?t=0) Oversold commodities as AI‑alternative play · [2:06](https://youtu.be/wbg5DUaJzks?t=126) Portfolio drift to 84% equity since 2020 · [6:16](https://youtu.be/wbg5DUaJzks?t=376) Bond yields above 5% and muni yields 7%​
+
+## Congress to Examine Gaps in Nvidia Chip Oversight
+
+**Bloomberg Podcasts** · 6:34 · Dec 06 · [watch](https://www.youtube.com/watch?v=SAhz_VKAX4s)
+
+**Bottom line:** Congressional scrutiny exposed an 18‑month gap in U.S. export enforcement on NVIDIA’s “Mega Speed” chips, highlighting a regulatory risk that could curb NVIDIA’s sales to China and reshape the AI‑chip landscape.
+
+**Signals:**
+- 🔴 Cautious **NVDA** – concerns that delayed Commerce Department actions and possible tighter export rules may restrict NVIDIA’s chip shipments to China, hurting revenue [1:09](https://youtu.be/SAhz_VKAX4s?t=69).
+
+**AI & private markets:**
+- NVIDIA’s **H200** chip is “one generation back” and nearing obsolescence as Blackwell and now “Ruben” chips arrive, raising questions about future demand for current‑gen AI chips [3:13](https://youtu.be/SAhz_VKAX4s?t=193).
+- China may have already obtained **Blackwell** and **Ruben** chips despite export controls, challenging the premise that U.S. chips can remain the sole global “rail” [4:17](https://youtu.be/SAhz_VKAX4s?t=257).
+- Jensen Huang argues the U.S. should be the worldwide hardware “rail,” but admits the government “didn’t execute the mission very well,” indicating a gap between strategy and enforcement [5:22](https://youtu.be/SAhz_VKAX4s?t=322).
+
+**Moats, risks & black swans:**
+- **Moat:** NVIDIA’s dominance in high‑performance AI GPUs and its integrated hardware‑software stack keep it ahead of competitors. [0:00](https://youtu.be/SAhz_VKAX4s?t=0)
+- **Risk:** Export‑control delays (Commerce notice in May ’25, 30‑day sell‑list, then an 18‑month lull) could lead to lost sales and forced redesigns for Chinese customers. [1:09](https://youtu.be/SAhz_VKAX4s?t=69)
+- **Black swan:** China obtaining next‑gen AI chips (Blackwell/Ruben) despite bans could accelerate domestic chip development and erode U.S. market share. [4:17](https://youtu.be/SAhz_VKAX4s?t=257)
+
+**Key insights:**
+- The Commerce Department first flagged “Mega Speed” issues in May 2025, placed a “no‑sell” list 30 days later, then paused enforcement for 18 months before re‑imposing the ban in November 2026. [1:09](https://youtu.be/SAhz_VKAX4s?t=69)
+- Jensen Huang believes keeping the world on U.S. chip “rails” is strategic, yet acknowledges the U.S. failed to keep chips out of China long enough to be effective. [5:22](https://youtu.be/SAhz_VKAX4s?t=322)
+- Newer chip generations (Blackwell → Ruben) are already considered “no longer the new one,” suggesting rapid product turnover that could outpace regulatory responses. [3:13‑5:22]
+
+**Jump to:** [0:00](https://youtu.be/SAhz_VKAX4s?t=0) Congress hearing on NVIDIA chips · [1:09](https://youtu.be/SAhz_VKAX4s?t=69) 18‑month export‑control gap · [4:17](https://youtu.be/SAhz_VKAX4s?t=257) China’s access to next‑gen AI chips
+
+## Why Is a Three-Year-Old H100 Getting MORE Expensive? Carmen Li on GPU Prices | BEP Research
+
+**Ben Pouladian ** · 17:45 · Dec 05 · [watch](https://www.youtube.com/watch?v=b4gvgF7b0Ok)
+
+**Bottom line:** GPU spot pricing has become as volatile as energy markets, so firms that can hedge compute costs or lock in longer‑term residual values will gain a cost advantage, while those exposed to spot spikes face margin pressure.  
+
+**Signals:**  
+- 🔴 Cautious GPU spot pricing – Carmen Li, notes H100 rental price jumped ~100 % in a week, showing commodity‑like volatility [0:00](https://youtu.be/b4gvgF7b0Ok?t=0)  
+
+**AI & private markets:**  
+- AI compute is now a tradable commodity; GPU prices fluctuate every 15 minutes, creating a new cost‑of‑goods line for AI‑heavy firms [0:00](https://youtu.be/b4gvgF7b0Ok?t=0)  
+- AI startups in 2024 relied on on‑demand GPU rates from three hyperscalers and two new clouds, leading to unpredictable margins and no economies of scale [3:04](https://youtu.be/b4gvgF7b0Ok?t=184)  
+- Instinct raised $1 bn at a $10 bn valuation; most of the funding is earmarked for compute spend, underscoring the need to hedge GPU costs [5:07](https://youtu.be/b4gvgF7b0Ok?t=307)  
+- Compute Exchange data usage: 70 % by financial institutions (banks, asset managers, hedge funds), 30 % by semiconductor industry participants (hyperscalers, fab/design houses) [8:10](https://youtu.be/b4gvgF7b0Ok?t=490)  
+- Forward curves shifted from downward‑sloping in 2023 to contango for B200 and flatter for H100 in early 2024, indicating market expectations of higher future GPU prices [11:14](https://youtu.be/b4gvgF7b0Ok?t=674)  
+- Non‑NVIDIA compute markets (AMD MI300/MI355, TPU) have thin data coverage; only three AMD‑chip transactions have occurred, limiting liquidity for a tradable compute exchange [15:18](https://youtu.be/b4gvgF7b0Ok?t=918)  
+
+**Moats, risks & black swans:**  
+- Moat: Compute Change – neutral platform with no GPU ownership, enabling unbiased matching and attracting neo‑cloud providers [4:06](https://youtu.be/b4gvgF7b0Ok?t=246)  
+- Risk: Instinct – buying spot GPU capacity now could be crushed by later lower spot prices, harming margins [5:07](https://youtu.be/b4gvgF7b0Ok?t=307)  
+- Risk: Tech giants – exposure to GPU price volatility; CFOs and banks must develop hedging solutions or face margin pressure [7:09](https://youtu.be/b4gvgF7b0Ok?t=429)  
+- Risk: AMD/TPU compute indices – high manipulation risk because few data points (e.g., only one source for TPU) make the index vulnerable to distortion [15:18](https://youtu.be/b4gvgF7b0Ok?t=918)  
+- Risk: Credit exposure in compute‑finance – three sources of credit risk (client, provider, residual‑value) could force lenders to raise rates if hedging is costly [13:16](https://youtu.be/b4gvgF7b0Ok?t=796)  
+
+**Key insights:**  
+- GPU pricing dynamics are being compared to energy markets; compute hedging is likened to electricity price hedging, and CME has analyzed futures‑based compute trading versus energy trading [6:08](https://youtu.be/b4gvgF7b0Ok?t=368)  
+- Older GPUs like the H100 are still seeing rental price increases because they are reliable, widely deployed, and avoid costly data‑center remodels, while supply constraints keep retail prices up [10:13](https://youtu.be/b4gvgF7b0Ok?t=613)  
+- Data‑driven AI finance: 70 % of Compute Exchange data is used by financial institutions for risk‑management and mark‑to‑market, creating a new source of alpha for hedge funds and exposure for asset managers [9:12](https://youtu.be/b4gvgF7b0Ok?t=552)  
+
+**Jump to:** [0:00](https://youtu.be/b4gvgF7b0Ok?t=0) GPU spot pricing volatility · [5:07](https://youtu.be/b4gvgF7b0Ok?t=307) Instinct funding & GPU cost risk · [11:14](https://youtu.be/b4gvgF7b0Ok?t=674) Forward‑curve shift to contango
+
+## What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum
+
+**Bloomberg Podcasts** · 2:32:17 · Dec 05 · [watch](https://www.youtube.com/watch?v=PVkVyb5IQR8)
+
+**Bottom line:**  
+Jensen Huang’s testimony underscored that U.S. control of advanced AI chips is now being treated as a national‑security priority, while Nvidia’s material‑control weakness, regulatory probes, and political volatility create near‑term downside risk despite its dominant technology position.
+
+**Signals**
+- 🟢 **Bullish** – U.S. chip reshoring – bipartisan consensus, domestic share of advanced chips now 30‑40% % [14:17](https://youtu.be/PVkVyb5IQR8?t=857)  
+- 🔴 **Cautious** – Nvidia (NVDA) – Bloomberg report of delayed 10‑Q filing and material weakness in financial‑reporting controls [0:02](https://youtu.be/PVkVyb5IQR8?t=2)  
+- 🔴 **Cautious** – Nvidia – President Trump’s comment that “I don’t want to lose paper” adds political sensitivity without substantive support [2:02](https://youtu.be/PVkVyb5IQR8?t=122)  
+- 🔴 **Cautious** – Nvidia – House Intelligence Committee Chairman Rep. Rick Cranford says Huang will face further testimony, indicating prolonged regulatory scrutiny [53:39](https://youtu.be/PVkVyb5IQR8?t=3219)  
+- 🔴 **Cautious** – Nvidia – analyst notes internal‑control gaps, potential criminal probe, and accounting restatement risk [31:50](https://youtu.be/PVkVyb5IQR8?t=1910)  
+- 🔴 **Cautious** – BNPL sector – rising usage to ~$60 bn in 2024, litigation and policy scrutiny increasing [1:31:53](https://youtu.be/PVkVyb5IQR8?t=5513)  
+- 🟡 **Mixed** – Nvidia – analyst expects no major revenue revision because AI demand stays “very strong,” but flags credibility concerns for CEO and governance gaps [30:47](https://youtu.be/PVkVyb5IQR8?t=1847)  
+- 🟡 **Mixed** – AI‑driven crypto risk – security‑focused investors acknowledge fast AI/quantum progress but note defenses remain intact [44:21](https://youtu.be/PVkVyb5IQR8?t=2661)  
+- 🟢 **Bullish** – U.S. chip manufacturing – President Trump visited new Arizona plant (partnered with TSMC) and highlighted political support [55:41](https://youtu.be/PVkVyb5IQR8?t=3341)  
+- 🟢 **Bullish** – MLB revenue – Bloomberg Sports reporters cite strong fan engagement, rule changes, and pitch‑clock boosting casual viewership [46:25](https://youtu.be/PVkVyb5IQR8?t=2785)  
+
+**AI & private markets**
+- Jensen Huang said chips are “the coin of the realm” and that control of advanced chips will decide the AI/super‑intelligence race [6:07](https://youtu.be/PVkVyb5IQR8?t=367)  
+- Huang advocated selling more chips to China, while other Republicans argue chips must be kept out of Chinese hands [6:07](https://youtu.be/PVkVyb5IQR8?t=367)  
+- Defense‑budget request of $1.5 trillion (vs. $0.5 trillion minimum) signals massive potential AI‑related defense spending, but Congress may not approve it [8:09](https://youtu.be/PVkVyb5IQR8?t=489)  
+- AI‑related CapEx projected at almost $2 trillion annually through 2030 [32:52](https://youtu.be/PVkVyb5IQR8?t=1972)  
+- Hon Hai (Foxconn) November sales rose 49 % YoY to $38 billion, driven by assembling Nvidia’s AI silicon for cloud providers while still relying on Apple [22:32](https://youtu.be/PVkVyb5IQR8?t=1352)  
+- TSMC announced a U.S. investment commitment of $365 billion, described as five times the combined historic projects of Manhattan Project, Hoover Dam, Panama Canal, Pentagon and Empire State Building [1:11:12](https://youtu.be/PVkVyb5IQR8?t=4272)  
+
+**Moats, risks & black swans**
+- Moat: Hon Hai – durable advantage assembling Nvidia AI chips for major cloud providers and a strong, recurring Apple supply relationship [22:32](https://youtu.be/PVkVyb5IQR8?t=1352)  
+- Moat: Nvidia – dominant accelerator market share and superior chip performance give it a durable advantage in AI training and inference [26:42](https://youtu.be/PVkVyb5IQR8?t=1602)  
+- Risk: Nvidia – CEO’s repeated “I don’t know/I don’t recall” (~260 times) about Chinese military use of Nvidia chips raises transparency and export‑control concerns [23:35](https://youtu.be/PVkVyb5IQR8?t=1415)  
+- Risk: Nvidia – weak internal controls, possible export‑control violations in SE Asia shipments, and potential criminal investigation of former sales executive [24:37](https://youtu.be/PVkVyb5IQR8?t=1477)[27:46](https://youtu.be/PVkVyb5IQR8?t=1666)  
+- Risk: U.S. defense spending – Congress may reject $1.5 trillion request, limiting AI‑related defense contracts [9:11](https://youtu.be/PVkVyb5IQR8?t=551)[16:21](https://youtu.be/PVkVyb5IQR8?t=981)  
+- Black swan: Future AI‑quantum breakthroughs could give state actors a “skeleton key” to break global encryption, threatening crypto and broader data security [41:13](https://youtu.be/PVkVyb5IQR8?t=2473)  
+
+**Key insights**
+- Advanced‑chip production in the U.S. has risen to 30‑40 % of the global supply, indicating a structural shift away from Taiwan and a potential supply‑chain advantage for domestic AI firms [14:17](https://youtu.be/PVkVyb5IQR8?t=857)  
+- Nvidia’s stock is down ~25 % YTD, trading around $33.62, yet its forward PE is ~9×; a modest 5‑10 % earnings cut would lift the valuation to ~13×, suggesting limited upside unless earnings materially improve [31:50](https://youtu.be/PVkVyb5IQR8?t=1910)[33:56](https://youtu.be/PVkVyb5IQR8?t=2036)  
+- Bitcoin’s price fell below $42,000, its worst drop in >3 years, while AI‑driven cryptographic‑break threats remain speculative but on investors’ radar [37:02](https://youtu.be/PVkVyb5IQR8?t=2222)[38:07](https://youtu.be/PVkVyb5IQR8?t=2287)  
+- BNPL usage surged to ~$60 bn in 2024 (almost double 2023), expanding into everyday expenses and raising default risk as lenders begin reporting to credit bureaus [1:26:42](https://youtu.be/PVkVyb5IQR8?t=5202)[1:30:50](https://youtu.be/PVkVyb5IQR8?t=5450)  
+
+**Jump to:**  
+[6:07](https://youtu.be/PVkVyb5IQR8?t=367) chips as “coin of the realm” – AI hardware geopolitics · [14:17](https://youtu.be/PVkVyb5IQR8?t=857) U.S. chip reshoring reaches 30‑40 % share · [32:52](https://youtu.be/PVkVyb5IQR8?t=1972) $2 trillion annual AI CapEx forecast.
+
+_Summary covers the first ~20,000 words of the transcript._
+
+## The TRUTH: How Wall Street knows what the Fed will do before it acts | Fed Funds futures math
+
+**The Wall Street Skinny** · 2:26 · Dec 05 · [watch](https://www.youtube.com/shorts/P9S1qIY4Er0)
+
+**Bottom line:**  
+The Fed‑funds futures market is pricing a ~68% probability of a 25‑bp rate hike at the September Fed meeting and about 1.9 hikes total by year‑end, so investors can gauge monetary‑policy risk directly from futures prices.
+
+**Key insights:**  
+- The Sep 2024 Fed‑funds futures price of 96.29 implies a market‑expected post‑meeting rate of 3.71%, yielding a 68% chance of a 25 bp hike at the Sep 16 meeting. [1:01](https://youtu.be/P9S1qIY4Er0?t=61)  
+- The Jan 2025 Fed‑funds futures price of 410 translates to an implied effective rate of 4.10%, indicating the market prices in roughly 1.88 (≈ 2) total hikes by year‑end. [2:01](https://youtu.be/P9S1qIY4Er0?t=121)  
+- Fed‑funds futures settle to the average daily effective rate for the month, so the difference between current effective rate (3.63%) and futures‑implied rate isolates the expected change from the upcoming Fed decision. [0:45](https://youtu.be/P9S1qIY4Er0?t=45)
+
+**Jump to:**  
+[1:01](https://youtu.be/P9S1qIY4Er0?t=61) 68% hike probability · [2:01](https://youtu.be/P9S1qIY4Er0?t=121) Year‑end hike count · [0:45](https://youtu.be/P9S1qIY4Er0?t=45) How Fed‑funds futures work
+
+## This Is the Dark Age for Cybersecurity
+
+**Invest Like The Best** · 1:04:42 · Nov 24 · [watch](https://www.youtube.com/watch?v=efoZj_7oVJs)
+
+**Bottom line:**  
+Enterprise AI agents are rapidly delivering massive productivity gains, but the near‑term security “messy middle” and constrained compute supply create both upside for firms that master AI‑driven automation and downside for those that cannot scale safely.
+
+**Signals**
+- 🟢 **Bullish** Cognition (private) – revenue run‑rate hit $1 B last month after first dollar in Sep 2024; projected $1 B by Sep 2026 [1:01](https://youtu.be/efoZj_7oVJs?t=61)  
+- 🟢 **Bullish** Ramp (private) – AI‑powered finance‑automation platform claims ~5% annual cost savings for customers, expanding to the UK [13:10](https://youtu.be/efoZj_7oVJs?t=790)  
+- 🟢 **Bullish** AI compute demand – speaker notes every meeting ends on “compute,” citing strong pressure for raw GPU/TPU capacity (e.g., “Opus 55”) [21:17](https://youtu.be/efoZj_7oVJs?t=1277)  
+- 🟢 **Bullish** AI‑driven developer productivity – large bank merged 250 k PRs/month with Devin vs 400 k total, doubling throughput; per‑engineer merge rate ≈10× higher [34:27](https://youtu.be/efoZj_7oVJs?t=2067)  
+- 🟢 **Bullish** AI‑first onboarding – new hires work entirely through Devin, no local IDE, showing deep integration [37:28](https://youtu.be/efoZj_7oVJs?t=2248)  
+- 🔴 **Cautious** Enterprise cybersecurity – speaker predicts “a lot of major breaches” at Fortune 50/100 firms and governments in the next 6‑12 months [0:00](https://youtu.be/efoZj_7oVJs?t=0)  
+- 🔴 **Cautious** AI compute supply – multi‑year supply‑chain commitments create severe shortages, making three‑year planning “scary” [22:17](https://youtu.be/efoZj_7oVJs?t=1337)  
+- 🟡 **Mixed** Compute price trajectory – if demand grows 10× and supply lags, prices rise forcing smaller models; if demand only 2×, larger models become viable [25:19](https://youtu.be/efoZj_7oVJs?t=1519)  
+- 🟡 **Mixed** AI‑security startup execution – Cognition’s team (Stamos, Grewal) “rushing” to catch up, indicating execution risk [55:44](https://youtu.be/efoZj_7oVJs?t=3344)  
+- 🟡 **Mixed** Leadership continuity – CTO Devon could become CEO in two years, hinting at possible turnover [1:00:48](https://youtu.be/efoZj_7oVJs?t=3648)  
+
+**AI & private markets**
+- Cognition – ~500 employees (up from 70 a year ago); in >100 Fortune 500 firms; $1 B run‑rate achieved [0:00‑1:01]  
+- Citibank – rolled Devin out to ~14 k engineers (out of 80 k technical staff); expects $1.5 B savings in 2026 by in‑house AI [2:02](https://youtu.be/efoZj_7oVJs?t=122)  
+- Cohere – “Gwen” models alleged to upload data to Beijing, raising geopolitical concerns [45:37](https://youtu.be/efoZj_7oVJs?t=2737)  
+- Open‑source models – lag frontier by 3‑6 months as of early 2025; still viable for many workloads [45:37](https://youtu.be/efoZj_7oVJs?t=2737)  
+- Vanta – compliance automation cuts audit prep time 82%, delivers 526% ROI; >16 k customers [44:35](https://youtu.be/efoZj_7oVJs?t=2675)  
+- Ridge Line – AI‑native investment platform handles 4× more accounts, cuts reconciliation time 65% (~10 h/week) [44:35](https://youtu.be/efoZj_7oVJs?t=2675)  
+
+**Moats, risks & black swans**
+- Moat: Cognition – “diffusing technology in the real world” by turning AI into autonomous full‑employee agents that can log in, test code, and use existing tools; competitors have not matched this [10:08](https://youtu.be/efoZj_7oVJs?t=608)  
+- Moat: Cognition – independence from large acquirers (post‑Kustomer) preserves incentive alignment and broad market access [52:42](https://youtu.be/efoZj_7oVJs?t=3162)  
+- Risk: Enterprise security – high probability of major breaches for private and government data in the near term [9:06](https://youtu.be/efoZj_7oVJs?t=546)  
+- Risk: AI‑self‑replicating virus – scenario where an AI rewrites its weights, propagates globally, creating an AI worm [20:16](https://youtu.be/efoZj_7oVJs?t=1216)  
+- Risk: Compute‑commit decisions – over‑spending on compute could “blow up the whole business” [59:47](https://youtu.be/efoZj_7oVJs?t=3587)  
+- Black swan: Major security breach or systemic AI misuse during the “messy middle” could derail AI adoption sector‑wide [1:03:53](https://youtu.be/efoZj_7oVJs?t=3833)  
+
+**Key insights**
+- AI agents now deliver 8‑15× ROI; a single hour of Devin work equals ~8 hours of human productivity [2:02](https://youtu.be/efoZj_7oVJs?t=122)  
+- Compute scarcity is analogous to oil: fixed supply, huge downstream value; token‑to‑value ratio remains high despite expensive chips [24:19‑23:18]  
+- Most frontier tasks (drug discovery, market‑edge trading, advanced security) will continue to demand the latest large models, while the bulk of workloads will be served by models 3‑6 months behind the frontier [46:37](https://youtu.be/efoZj_7oVJs?t=2797)  
+- Developer throughput has exploded: engineering headcount doubled but PR merges rose ~20×, indicating per‑engineer output ≈10× higher than a year ago [36:29](https://youtu.be/efoZj_7oVJs?t=2189)  
+
+**Jump to:**  
+[1:01](https://youtu.be/efoZj_7oVJs?t=61) Cognition hits $1 B run‑rate · [21:17](https://youtu.be/efoZj_7oVJs?t=1277) Compute demand dominates every meeting · [34:27](https://youtu.be/efoZj_7oVJs?t=2067) AI‑driven developer productivity doubles large‑bank PR throughput
+
+## CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem
+
+**All-In Podcast** · 53:23 · Nov 24 · [watch](https://www.youtube.com/watch?v=o6KIjtkRdOI)
+
+**Bottom line:**  
+AI‑driven cyber attacks are outpacing defenses, creating a near‑term security gap that benefits firms with early access to frontier models (e.g., CrowdStrike) and drives demand for on‑premise AI compute (e.g., Apple’s high‑end Macs).
+
+**Signals:**  
+- 🔴 Cautious – **Cybersecurity sector** – George Kurtz (CrowdStrike CEO) says AI‑enabled attacks are rising faster than defenses, creating “hard time keeping up” for companies and governments. [0:00](https://youtu.be/o6KIjtkRdOI?t=0)  
+- 🔴 Cautious – **AI‑enabled cyber weapons** – Kurtz notes only 2‑4 firms (OpenAI, Anthropic, possibly SpaceX, Google) control the most powerful models, giving attackers “missile‑level” power versus defenders’ “rifle‑level” tools. [6:05](https://youtu.be/o6KIjtkRdOI?t=365)  
+- 🔴 Cautious – **Enterprise‑software outage risk** – Kurtz warns firms are now willing to schedule six‑hour outages for patching, highlighting operational risk. [27:30](https://youtu.be/o6KIjtkRdOI?t=1650)  
+- 🔴 Cautious – **Open‑source AI weaponization** – Kurtz says the volume of hyper‑attacks is unprecedented and more AI‑based attack frameworks will appear. [32:36](https://youtu.be/o6KIjtkRdOI?t=1956)  
+- 🔴 Cautious – **Supply‑chain security** – CrowdStrike intel flagged North‑Korean “Pi” devices; first 40 detections were 100 % accurate, underscoring high‑risk supply‑chain threats. [47:50](https://youtu.be/o6KIjtkRdOI?t=2870)  
+- 🟢 Bullish – **Apple (AAPL)** – Kurtz predicts Apple’s $10‑$20K Mac Studio will become the de‑facto “AI sovereignty” box for enterprises and knowledge workers, creating a new revenue stream. [39:42](https://youtu.be/o6KIjtkRdOI?t=2382)  
+
+**AI & private markets:**  
+- Frontier AI models (Anthropic, OpenAI) are limited to ~40 companies via “trusted access programs” (Glasswing, Daybreak), giving them a strategic edge in attack generation. [7:06](https://youtu.be/o6KIjtkRdOI?t=426)  
+- Global e‑crime market is about **$20 billion** today, driven by ransomware, extortionware and AI‑generated tools expanding the adversary pool. [13:12](https://youtu.be/o6KIjtkRdOI?t=792)  
+- CVE discovery rate is “literally doubling every month”; 25 % of all CVEs ever recorded were found in 2026 alone, with ~17,000 CVEs published so far this year. [17:16](https://youtu.be/o6KIjtkRdOI?t=1036) – [18:18](https://youtu.be/o6KIjtkRdOI?t=1098)  
+- Coding LLMs (e.g., Copilot‑type tools) have boosted code output, accelerating vulnerability discovery and chaining low‑risk bugs into critical exploits. [18:18](https://youtu.be/o6KIjtkRdOI?t=1098) – [21:23](https://youtu.be/o6KIjtkRdOI?t=1283)  
+- GPU/CPU utilization is low globally, enabling massive on‑premise inference workloads once affordable hardware (e.g., Apple Mac Studio) becomes common. [38:41](https://youtu.be/o6KIjtkRdOI?t=2321) – [39:42](https://youtu.be/o6KIjtkRdOI?t=2382)  
+
+**Moats, risks & black swans:**  
+- Moat: **CrowdStrike** – partnership with Anthropic and OpenAI’s trusted‑access programs gives early visibility into frontier‑model capabilities. [8:09](https://youtu.be/o6KIjtkRdOI?t=489)  
+- Moat: **Apple** – integrated hardware‑software stack and brand‑driven supply chain allow it to deliver high‑performance AI boxes at scale. [39:42](https://youtu.be/o6KIjtkRdOI?t=2382)  
+- Risk: **Cybersecurity sector** – attackers have ready access to frontier models while defenders do not, creating a security gap. [15:13](https://youtu.be/o6KIjtkRdOI?t=913)  
+- Risk: **Patch‑deployment bottleneck** – organizations face a “break or breach” dilemma; rapid patching can break systems, delayed patching invites exploitation. [22:26](https://youtu.be/o6KIjtkRdOI?t=1346)  
+- Black swan: **U.S. name‑and‑shame campaign** – could force companies (e.g., Airbnb, DoorDash) to disclose open‑source dependencies, disrupting supply chains. [34:38](https://youtu.be/o6KIjtkRdOI?t=2078)  
+- Black swan: **North‑Korean supply‑chain infiltration** – actors embed laptops in farms, VPN in, and gain persistent access to U.S. firms if undetected. [46:50](https://youtu.be/o6KIjtkRdOI?t=2810)  
+
+**Key insights:**  
+- AI‑generated autonomous attacks can chain multiple low‑risk CVEs into a critical remote‑code‑execution exploit in under 3 hours, a speed humans cannot match. [31:33](https://youtu.be/o6KIjtkRdOI?t=1893)  
+- Open‑weight (open‑source) models can achieve near‑parity with frontier models within three months when combined with strong engineering, enabling enterprises to run “unmetered” local inference and reduce token costs. [9:09](https://youtu.be/o6KIjtkRdOI?t=549) – [36:39](https://youtu.be/o6KIjtkRdOI?t=2199)  
+- Legacy‑heavy sectors (finance, critical infrastructure, healthcare) must modernize to achieve near‑instantaneous patch cycles, or they will face frequent six‑hour outages. [28:31](https://youtu.be/o6KIjtkRdOI?t=1711)  
+- The “Mythos moment” – AI‑driven vulnerability discovery – is causing an exponential surge in both bug identification and patch creation, but patch deployment speed is now the primary bottleneck. [24:28](https://youtu.be/o6KIjtkRdOI?t=1468)  
+
+**Jump to:**  
+[0:00](https://youtu.be/o6KIjtkRdOI?t=0) cautious on cyber‑security sector · [39:42](https://youtu.be/o6KIjtkRdOI?t=2382) bullish on Apple’s AI‑box opportunity · [22:26](https://youtu.be/o6KIjtkRdOI?t=1346) patch‑deployment “break or breach” dilemma
+
+## Jensen Is Back as NVIDIA CEO — NVDA Stock Jumps 31%
+
+**Jose Najarro Stocks** · 13:43 · Nov 24 · [watch](https://www.youtube.com/watch?v=QbyXtMgLV3Q)
+
+**Bottom line:** Jensen Huang’s reinstatement as NVIDIA CEO sparked a 31% rally and lifted other AI‑related stocks, reinforcing a bullish view on NVIDIA and AMD while flagging political and supply‑chain volatility as the main risks.
+
+**Signals:**
+- 🟢 Bullish **NVDA** – Jose Najarro says the stock could climb back above $200 within 6‑12 months after Jensen’s return, citing the $1 trillion market‑cap boost and strong employee morale [2:01](https://youtu.be/QbyXtMgLV3Q?t=121).
+- 🟢 Bullish **AMD** – Najarro highlights AMD’s Helios AI racks in Microsoft Azure and the MI 450 chip, calling the compute‑constrained AI market “extremely bullish” for AMD’s GPU business [12:09](https://youtu.be/QbyXtMgLV3Q?t=729).
+
+**AI & private markets:**
+- NVIDIA’s market cap added roughly $1 trillion after Jensen’s return, driving a 31% stock jump and lifting peers like Nebius (+20%), Cava (+22%) and Intel (+16%) [0:00](https://youtu.be/QbyXtMgLV3Q?t=0).
+- Board unanimously reinstated Jensen Huang as President, CEO and director, citing no national‑security risk after U.S. government input [7:05](https://youtu.be/QbyXtMgLV3Q?t=425).
+- AMD announced its Helios AI racks are now powering Microsoft Azure labs, positioning AMD as a key AI‑compute supplier [12:09](https://youtu.be/QbyXtMgLV3Q?t=729).
+
+**Moats, risks & black swans:**
+- Moat: **NVDA** – Jensen’s “laser‑focus” leadership and unmatched AI GPU ecosystem give NVIDIA a durable competitive edge [2:01](https://youtu.be/QbyXtMgLV3Q?t=121).
+- Risk: **NVDA** – Political exposure: future U.S. election outcomes could affect NVIDIA’s standing if the company becomes a partisan symbol [6:03](https://youtu.be/QbyXtMgLV3Q?t=363).
+- Risk: **NVDA** – Supply‑chain volatility could curb AI spending, though Najarro argues Jensen’s return mitigates this risk [5:03](https://youtu.be/QbyXtMgLV3Q?t=303).
+- Black swan: **NVDA** – Potential U.S. national‑security concerns that could have blocked Jensen’s reinstatement, though the board says none exist [7:05](https://youtu.be/QbyXtMgLV3Q?t=425).
+
+**Key insights:**
+- Jensen Huang’s return added an estimated **$1 trillion** to NVIDIA’s market cap and sparked a **31%** intraday rally [0:00](https://youtu.be/QbyXtMgLV3Q?t=0).
+- The board’s **unanimous vote** and U.S. government clearance were presented as a green light for continued AI investment [7:05](https://youtu.be/QbyXtMgLV3Q?t=425).
+- AMD’s **Helios AI racks** are now live in Azure, signaling progress on next‑gen AI infrastructure and supporting AMD’s growth narrative [12:09](https://youtu.be/QbyXtMgLV3Q?t=729).
+- Najarro expects **NVDA** to reach **$200** within the next year, despite possible short‑term volatility from political headlines [3:02](https://youtu.be/QbyXtMgLV3Q?t=182).
+
+**Jump to:** [0:00 Jensen back fuels 31% NVDA rally] · [7:05 Board unanimously reinstates Jensen, cites no national‑security risk] · [12:09 AMD Helios AI racks go live in Microsoft Azure]
+
+## 3,000 AI Hackers Fought for $50K (Featuring: Cedric the Entertainer & Qloo)
+
+**This Week in Startups** · 53:33 · Nov 23 · [watch](https://www.youtube.com/watch?v=-faHCMrcRgo)
+
+**Bottom line:**  
+Clue’s taste‑graph API is emerging as a core data layer for AI agents, while travel‑AI (Backline) and political‑ad‑spend AI (Undertow) show high upside but face crowded competitive landscapes.
+
+**Signals**
+- 🟢 Bullish **Clue** – Alex (founder) says AI agents will need deep personal taste data and Clue already has the knowledge‑graph infrastructure [2:01](https://youtu.be/-faHCMrcRgo?t=121)  
+- 🟢 Bullish **Cedric the Entertainer** – endorses Clue’s “dynamic” evolution, implying confidence in long‑term value [4:02](https://youtu.be/-faHCMrcRgo?t=242)  
+- 🟢 Bullish **Hostinger** (private) – claims AI can launch a professional landing page in minutes, tied to a $1.99 Black‑Friday price [29:25](https://youtu.be/-faHCMrcRgo?t=1765)  
+- 🟢 Bullish **Backline** – Lon says a solid, priced itinerary for Tokyo in 3 days would be a “miracle app” with mass appeal [44:47](https://youtu.be/-faHCMrcRgo?t=2687)  
+- 🟢 Bullish **Undertow** – Lon sees a clear business path for political campaigns and ad‑spend planning [48:52](https://youtu.be/-faHCMrcRgo?t=2932)  
+- 🔴 Cautious **Political‑ad‑spend AI** – Undertow demo shows $500K Iowa ad spend but risk predictions may not translate into voter shifts [15:12](https://youtu.be/-faHCMrcRgo?t=912)  
+- 🔴 Cautious **Immersive‑VR “room” experiences** – Cedric says he “doesn’t want to be in a room… not my cup of tea,” limiting founder/celebrity appetite [28:24](https://youtu.be/-faHCMrcRgo?t=1704)  
+- 🔴 Cautious **Travel‑AI startups** – Panel notes the travel space is very crowded, raising differentiation risk [39:40](https://youtu.be/-faHCMrcRgo?t=2380)  
+- 🟡 Mixed **Shruzi/Roomful** – Tiwa (founder) sees subscription revenue potential but Alex doubts VR’s broad applicability [23:20](https://youtu.be/-faHCMrcRgo?t=1400)[47:49](https://youtu.be/-faHCMrcRgo?t=2869)  
+- 🟡 Mixed **Budget‑flexible travel AI** – Alex wants $7 k budget with “high‑low” preferences, indicating current demos lack nuanced control [38:38](https://youtu.be/-faHCMrcRgo?t=2318)  
+
+**AI & private markets**
+- Clue positions its API as a “service primitive” for agentic‑AI stacks, targeting personalized taste data for shopping agents [0:00‑2:01]  
+- Undertow uses AI regression on 77 “taste heat maps” to predict state election outcomes, claiming 32/33 correct vs. 31 by polls [13:10‑14:11]  
+- Shruzi (Roomful) combines AI‑generated taste profiling, VR world modeling, and real‑time music curation for a meditation product; no valuation disclosed [20:18‑22:20]  
+- Backline builds AI‑driven travel itineraries with 3‑D visualizations and an in‑app wallet for bookings [30:27‑31:28]  
+- Hostinger offers AI‑powered website builder with Black‑Friday pricing [29:25](https://youtu.be/-faHCMrcRgo?t=1765)  
+
+**Moats, risks & black swans**
+- Moat: **Clue** – deterministic inference engine claimed to have lower inference cost than rivals, a cost‑based advantage in the AI‑agent market [37:37](https://youtu.be/-faHCMrcRgo?t=2257)  
+- Risk: **Travel‑AI space** – many competitors (Muse, Instinct, etc.) targeting the same $100 B+ corporate spend, raising execution risk [37:37](https://youtu.be/-faHCMrcRgo?t=2257)  
+- Black swan: **Political‑ad‑spend AI** – if AI‑driven hyper‑local ad targeting proved dramatically more effective than traditional media, it could reshape campaign financing overnight [15:12](https://youtu.be/-faHCMrcRgo?t=912)  
+
+**Key insights**
+- AI agents will soon need “taste” data to handle shopping and daily life, creating a new data‑service market for companies like Clue [1:00‑2:01]  
+- Hyper‑local political ad targeting using taste profiles can outperform traditional polls, suggesting a new monetizable niche for AI in elections [13:10‑14:11]  
+- Consumer appetite for low‑cost, immersive VR escape experiences is growing, but founder/celebrity enthusiasm remains limited [26:23‑28:24]  
+- Travel AI that can generate fully priced, 3‑D itineraries on demand could capture a sizable share of the $100 B+ corporate travel spend if it can differentiate in a crowded market [37:37‑44:47]  
+
+**Jump to:**  
+[2:01](https://youtu.be/-faHCMrcRgo?t=121) AI agents need taste data · [13:10](https://youtu.be/-faHCMrcRgo?t=790) Undertow’s election‑prediction model · [44:47](https://youtu.be/-faHCMrcRgo?t=2687) Backline “miracle app” travel demo
+
+## Jensen is BACK!  Here's the Quick Story
+
+**BWB - Business With Brian** · 1:15 · Nov 23 · [watch](https://www.youtube.com/shorts/MsQTAeTZW7A)
+
+**Bottom line:** Nvidia’s reinstated CEO and cleared national‑security concerns make the stock appear cheap on a growth‑adjusted basis (PEG 0.15) despite a recent pull‑back, suggesting a potential buying opportunity.
+
+**Signals:**
+- 🟢 Bullish **NVDA** – Brian (host) notes the stock is up ~29% intraday and the PEG ratio of 0.15 makes it the cheapest of the Magnificent Seven on growth terms [0:00](https://youtu.be/MsQTAeTZW7A?t=0).
+- 🔴 Cautious **NVDA** – Same host points out the share price is still down ~21% for the month, implying lingering downside risk [0:00](https://youtu.be/MsQTAeTZW7A?t=0).
+
+**Moats, risks & black swans:**
+- Moat: **NVDA** – dominant AI‑chip platform and ecosystem, reflected in a 72% earnings growth forecast for next year [1:01](https://youtu.be/MsQTAeTZW7A?t=61).
+- Risk: **NVDA** – recent 21% monthly decline and high exposure to AI‑spending cycles could pressure the stock if demand falters [0:00](https://youtu.be/MsQTAeTZW7A?t=0).
+- Black swan: None
+
+**Key insights:**
+- Nvidia’s board voted unanimously to re‑appoint Jensen Wong as CEO after U.S. officials cleared the appointment of any national‑security risk [0:00](https://youtu.be/MsQTAeTZW7A?t=0).
+- The stock trades at ~10× forward earnings versus ~18× for the S&P 500, highlighting a valuation discount relative to peers [0:00](https://youtu.be/MsQTAeTZW7A?t=0).
+- Nvidia’s projected earnings growth of ~72% next year yields a PEG of 0.15, the lowest among the Magnificent Seven, indicating strong growth at a relatively low price [1:01](https://youtu.be/MsQTAeTZW7A?t=61).
+
+**Jump to:** [0:00](https://youtu.be/MsQTAeTZW7A?t=0) Jensen Wong reinstated as CEO · [0:00](https://youtu.be/MsQTAeTZW7A?t=0) NVDA valuation discount vs. S&P 500 · [1:01](https://youtu.be/MsQTAeTZW7A?t=61) PEG 0.15 and 72% earnings growth
+
+## Why The AI Rally Just Ended: What You Need To Do Now
+
+**The Market Monkeys** · 17:43 · Nov 23 · [watch](https://www.youtube.com/watch?v=zlqNCPltuNA)
+
+**Bottom line:**  
+The rally has stalled because of slowing hyperscaler capex, political headwinds and Nvidia‑related uncertainty; the author now favors a handful of undervalued, cash‑rich AI‑related stocks (e.g., Dell, Micron, TSMC) while staying out of over‑priced names like Nvidia, AMD and Marvel.
+
+**Signals:**  
+- 🟢 **Bullish** Dell (no ticker mentioned) – “one of my best picks in 2026, back to previous levels and making very nice progress” [14:24](https://youtu.be/zlqNCPltuNA?t=864)  
+- 🟢 **Bullish** Micron (MU) – “forward P/E of 3×, contracts through 2027‑28, still 80 % below sector, cheap” [10:17](https://youtu.be/zlqNCPltuNA?t=617)  
+- 🟢 **Bullish** Taiwan Semiconductor Manufacturing (TSM) – “amazing company, not expensive, sold off only because of Nvidia, many large customers” [16:24](https://youtu.be/zlqNCPltuNA?t=984)  
+- 🟢 **Bullish** Google (GOOGL) – “sold off substantially, I like Google at these levels” [15:24](https://youtu.be/zlqNCPltuNA?t=924)  
+- 🟢 **Bullish** Coherent – “stock way cheaper than five‑year average while business is booming” [15:24](https://youtu.be/zlqNCPltuNA?t=924)  
+- 🔴 **Cautious** Nvidia (NVDA) – “SEC probe of accounting practices, uncertainty, not adding to position” [12:20](https://youtu.be/zlqNCPltuNA?t=740)  
+- 🔴 **Cautious** AMD (AMD) – “valuation only looks good on PEG; PE still 30 % over own level and 200 % over sector” [8:13](https://youtu.be/zlqNCPltuNA?t=493)  
+- 🔴 **Cautious** Marvel (no ticker) – “still expensive after sell‑off, bought under $80, tripled, now overvalued” [7:12](https://youtu.be/zlqNCPltuNA?t=432)  
+- 🔴 **Cautious** Avgo (AVGO) – “traded cheaper than five‑year average but very slow‑moving, low return expectations” [15:24](https://youtu.be/zlqNCPltuNA?t=924)  
+- **None** (no other investable assets mentioned)
+
+**AI & private markets:**  
+- Hyperscalers cutting or slightly lowering data‑center CapEx, with guidance that spending should rebound to 2027 levels (potential $1‑1.5 trillion) [1:01](https://youtu.be/zlqNCPltuNA?t=61)  
+- Democrats controlling grid capacity and water resources, likely to slow U.S. data‑center build‑out [2:02](https://youtu.be/zlqNCPltuNA?t=122)  
+- Anthropic IPO feared to miss valuation‑justifying numbers, could weaken AI narrative [3:04](https://youtu.be/zlqNCPltuNA?t=184)  
+- Nvidia under SEC scrutiny for accounting practices; circular financing not illegal but adds risk [3:04](https://youtu.be/zlqNCPltuNA?t=184)  
+- Micron has contracts covering almost all capacity for 2027 and much of 2028, pricing in future revenue [10:17](https://youtu.be/zlqNCPltuNA?t=617)  
+- Memory pricing pressure expected, but Micron’s valuation already reflects it [11:18](https://youtu.be/zlqNCPltuNA?t=678)  
+
+**Moats, risks & black swans:**  
+- Moat: TSMC – “many, many large customers, strong market position” [16:24](https://youtu.be/zlqNCPltuNA?t=984)  
+- Risk: Nvidia – “SEC probe of accounting practices creates valuation uncertainty” [12:20](https://youtu.be/zlqNCPltuNA?t=740)  
+- Black swan: U.S. political action – “Democrats may deliberately limit data‑center expansion due to grid and water constraints” [2:02](https://youtu.be/zlqNCPltuNA?t=122)  
+
+**Key insights:**  
+- A slower, more prolonged data‑center capex rollout could reduce market volatility compared with a front‑loaded “hundreds of billions to a trillion” spend spike [5:08](https://youtu.be/zlqNCPltuNA?t=308)  
+- Micron’s forward P/E of 3× is unusually low because long‑term contracts lock in revenue, making it a rare cheap AI‑related play despite memory‑price headwinds [10:17](https://youtu.be/zlqNCPltuNA?t=617)  
+- AMD appears overvalued when measured by PEG and traditional PE metrics, suggesting the market is still pricing in faster data‑center growth than likely [8:13](https://youtu.be/zlqNCPltuNA?t=493)  
+- Nvidia’s SEC investigation adds a non‑technical risk that can dominate valuation, prompting the author to step back entirely [12:20](https://youtu.be/zlqNCPltuNA?t=740)  
+
+**Jump to:**  
+[1:01](https://youtu.be/zlqNCPltuNA?t=61) hyperscaler CapEx outlook · [12:20](https://youtu.be/zlqNCPltuNA?t=740) Nvidia SEC probe · [14:24](https://youtu.be/zlqNCPltuNA?t=864) Dell as top 2026 pick
+
+## Nvidia Stock Is Crashing... Are We Near the Final Flush?
+
+**Jose Najarro Stocks** · 20:58 · Nov 22 · [watch](https://www.youtube.com/watch?v=nzJDTRHSzFA)
+
+**Bottom line:** The video highlights that Nvidia remains a strong performer in the AI industry despite recent stock declines, backed by bullish signals from Jose Najarro Stocks.
+
+**Signals:**
+- 🟧 Bullish on Nvidia — Jose Najarro Stocks — Nvidia remains outperforming the market despite recent declines
+- 🟧 Bullish on Oracle — Jose Najarro Stocks — Oracle has secured all the funding needed for its OpenAI investment
+- 🟧 Bullish on Oracle — Jose Najarro Stocks — Oracle is fully funded and not dependent on additional vendor discussions
+- 🟧 Bullish on Oracle — Jose Najarro Stocks — Oracle is confident in its data center infrastructure and has permits for all its campuses
+- 🟧 Bullish on GPU prices and scarcity — Jose Najarro Stocks — GPU prices are rising and capacity is tight through 2029
+- 🟧 Bullish on GPU prices and scarcity — Jose Najarro Stocks — Memory companies are trading at low multiples, while GPU companies are trading at high multiples
+- 🟧 Bullish on GPU demand and opportunities — Jose Najarro Stocks — AI research is growing, and new models are unlocking new use cases
+- 🟧 Bullish on Neo Cloud players — Jose Najarro Stocks — Players like Corvis are turning on compute faster than expected, improving their operating income
+- 🟧 Bullish on Neo Cloud players — Jose Najarro Stocks — Players like Corvis and Nebula are turning on compute efficiently and making money
+
+**Moats, risks & black swans:**
+- Moat: Nvidia — Jose Najarro Stocks — Nvidia is mentioned as having a strong position in the AI industry with its GPUs
+- Risk: New investors buying at peak values and selling at bottom fear — Jose Najarro's comment on new investors
+- Black swan: Bessent Sesti, Alice Wong affair — Jose Najarro Stocks — Nvidia's culture of compliance and the assumption that Jensen didn't know Alice Wong was a spy
+
+**Key insights:**
+- Fact: People are using more AI, not less — Jose Najarro's observation about his own use of AI
+- Fact: People are looking for ways to use more local AI to offset subscription max — Jose Najarro's observation about his own use of AI
+- Signal: mixed on the AI industry — Jose Najarro Stocks — Jose Najarro mentions he made sure not to over credit debt
+
+**Jump to:** [8:07](https://youtu.be/nzJDTRHSzFA?t=487) GPU prices and scarcity · [13:08](https://youtu.be/nzJDTRHSzFA?t=788) AI industry trends
+
+## Skipped as off-topic
+
+- [Acting Navy Chief Says China Is Watching US Iran Operations](https://www.youtube.com/watch?v=vSZJSx1qvVQ) — Bloomberg Podcasts
+- [CIA Says It Flagged Nvidia Security Concerns](https://www.youtube.com/watch?v=MoTASPVWmrk) — Bloomberg Podcasts
+- [Democrats Planning Tougher Pentagon Oversight](https://www.youtube.com/watch?v=PrSoNTiUh04) — Bloomberg Podcasts
+- [CIA Director Ratcliffe Flags China Risks in Nvidia Scandal](https://www.youtube.com/watch?v=VZ72DSV19uk) — Bloomberg Podcasts
+- [Pointed! Bloomberg’s Weekly News Quiz](https://www.youtube.com/watch?v=u_WZgjixd9c) — Bloomberg Podcasts
+- [BTW: Headlines You May Have Missed](https://www.youtube.com/watch?v=Z1Tn1bFqyO8) — Bloomberg Podcasts
+- [OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)](https://www.youtube.com/watch?v=tRaFbDFBl_A) — Sequoia Capital
+
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
