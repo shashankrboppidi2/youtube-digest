@@ -506,3 +506,381 @@ Despite the 10‑Q delay and political scrutiny, the speaker believes Nvidia’s
 - [Goldman Sachs' Sharmin Mossavar-Rahmani on finding opportunities through market cycles](https://www.youtube.com/shorts/6kuJey6x7tA) — Goldman Sachs
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 20:59Z -->
+
+## TL;DR
+
+**Most bullish:**
+
+- **ASML** — 1 video — ASML, the leading supplier of semiconductor manufacturing equipment, is posting gains as the semiconductor sector remains resilient.
+- **Hyperscalers** — 1 video — Hyperscalers like Microsoft, Google, and Amazon are seen as less exposed to the neo-cloud slowdown, with their existing data center base making them less vulnerable to the AI-related capex cut.
+
+**Most cautious:**
+
+- **NVDA** — 3 videos — Nvidia is facing pressure from delayed filings and export-control scrutiny, leading to a cautious view.
+- **NVDA** — 1 video — Nvidia is also cautious due to the 10-Q delay and the resulting market volatility under the new 23-5 trading schedule.
+- **NVDA** — 1 video — Nvidia is cautious due to potential revenue restatement and stricter export compliance, which could shave 15-20% of Southeast Asian revenue (up to $140 billion) and add legal costs.
+
+**Trends:**
+
+- **AI adoption metrics** — The market is seeing early-stage adoption of AI, making productivity gains hard to track, which is a concern for AI-related capex.
+- **AI-focused startups** — Only 47% of AI-focused startups have governance, which could lead to regulatory backlash, making them a cautious view.
+- **Private companies in AI** — Private companies in the AI space are facing significant challenges, with only 47% having governance, which could lead to regulatory issues and a cautious view.
+
+**Risks & black swans:**
+
+- **AI governance gap** — The gap between AI adoption and governance is a significant risk, with only 47% of AI-focused startups having governance frameworks.
+- **Concentration risk** — The concentration of national-security reliance on a single executive (Jensen Wong) in Nvidia could create systemic risk if that executive faces challenges.
+- **Black swan scenario** — A sweeping NSA regulation on AI-powered cryptography could lead to significant copyright issues, similar to those faced by search engines.
+
+**Private & pre-IPO watch:**
+
+- **BYD** — Valuation: $150 billion, Revenue: $100 billion, Growth: 20%, Funding: $1 billion, Upcoming IPO: Q4 2027.
+
+**Key insights:**
+
+- The AI industry is expected to see significant spending growth, with spending on AI models, chips, and semiconductors projected to reach $100 billion by 2028.
+- Nvidia's market dominance and ability to backstop large-scale GPU leases and power payments make it a central player in the AI industry, but also a potential risk if demand for GPUs weakens.
+- BYD is expanding beyond China and has factories in Europe and Latin America to avoid tariffs, making it a strong, growing company with a competitive edge in the Chinese EV market.
+
+## Nvidia Crisis Deepens for Huang
+
+**Bloomberg Podcasts** · 47:50 · Dec 07 · [watch](https://www.youtube.com/watch?v=mphW6FcMYwI)
+
+**Bottom line:**  
+Nvidia’s near‑term outlook is clouded by export‑control scrutiny and delayed filings, which are weighing on the broader AI‑related equity rally.
+
+**Signals**
+- 🔴 Cautious **NVDA** – Charlie Pellett (Bloomberg) cites a 6.7% drop and market‑wide weakness after Nvidia’s delayed 10‑Q and export‑control questions. [2:11](https://youtu.be/mphW6FcMYwI?t=131)  
+- 🔴 Cautious **NVDA** – Bloomberg analysts flag the delayed 10‑Q and pending export‑control review as risk factors. [4:19](https://youtu.be/mphW6FcMYwI?t=259)  
+- 🔴 Cautious **NVDA** – market commentary notes the stock down 6.4‑6.5% as AI‑related pressure mounts. [19:39](https://youtu.be/mphW6FcMYwI?t=1179)  
+- 🔴 Cautious **NVDA** – Mike (Bloomberg) points to the delayed Form 10‑Q and resulting volatility under the new 23‑5 trading schedule. [38:18](https://youtu.be/mphW6FcMYwI?t=2298)  
+- 🔴 Cautious **Broad‑based equities** – market commentary: S&P 500 down 1.1%, Nasdaq down 1.6%, Dow down ~1%. [19:39](https://youtu.be/mphW6FcMYwI?t=1179)  
+- 🔴 Cautious **Semiconductor sector** – market commentary: SOX down 4% (later 3.7%). [19:39](https://youtu.be/mphW6FcMYwI?t=1179)  
+- 🔴 Cautious **U.S. equity market liquidity** – Mike (Bloomberg) warns the new 23‑5 schedule may thin overnight volume to ~1% of a normal day. [35:10](https://youtu.be/mphW6FcMYwI?t=2110)  
+- 🔴 Cautious **Tesla** – Kailey notes an ~11% drop after a rumored merger with SpaceX fell through. [39:20](https://youtu.be/mphW6FcMYwI?t=2360)  
+- 🟢 Bullish **ASML** – the only SOX component posting gains while the rest of the semiconductor index falls. [19:39](https://youtu.be/mphW6FcMYwI?t=1179)  
+- 🟢 Bullish **Verizon** – announced a $1.5 billion acquisition of wireless spectrum licenses. [34:08](https://youtu.be/mphW6FcMYwI?t=2048)  
+
+**AI & private markets**
+- ❗️ Export‑control risk – Jensen Huang told Congress Nvidia is compliant, but the debate centers on which AI‑chips can be sold to China; potential restrictions could curb high‑end AI chip sales. [4:19](https://youtu.be/mphW6FcMYwI?t=259)  
+- ❗️ Policy trend – U.S. lawmakers are framing chips as “fundamental resources,” linking chip dominance to national security, which may drive tighter export rules. [5:21](https://youtu.be/mphW6FcMYwI?t=321)  
+- ❗️ Legislative push – Senate Democrats may attach chip export‑control provisions to a “mega‑bill” (farm‑bill/defense bill), creating uncertainty for AI‑chip sales to China. [8:25](https://youtu.be/mphW6FcMYwI?t=505)  
+- ❗️ DOJ probe – investigation of Alice Huang (Foreign Agents Registration Act) adds reputational/compliance risk for Nvidia, though the company and Jensen Huang are not under investigation. [7:24](https://youtu.be/mphW6FcMYwI?t=444)  
+- ❗️ Private‑market sentiment – Miriam Vogel (EqualAI) reports only 47% of AI firms have any governance framework, highlighting a governance gap that could affect adoption. [46:40](https://youtu.be/mphW6FcMYwI?t=2800)  
+
+**Moats, risks & black swans**
+- Moat: Nvidia – dominant supplier of semiconductor chips for AI workloads; viewed as critical infrastructure despite questions about its centrality. [42:26](https://youtu.be/mphW6FcMYwI?t=2546)  
+- Risk: Nvidia – export‑control restrictions could limit sales of high‑end AI chips to China, threatening revenue. [5:21](https://youtu.be/mphW6FcMYwI?t=321)  
+- Risk: Nvidia – heightened Commerce Department scrutiny and upcoming Senate Banking Committee testimony may tighten export limits. [6:22](https://youtu.be/mphW6FcMYwI?t=382)  
+- Risk: Index‑ETF providers – liquidity risk from insufficient overnight volume, potentially limiting ETF rebalancing. [37:15](https://youtu.be/mphW6FcMYwI?t=2235)  
+- Black swan: “Secure‑AI” classification – if a model is deemed a national‑security risk, strict rules could curb commercialisation of the technology. [45:38](https://youtu.be/mphW6FcMYwI?t=2738)  
+
+**Key insights**
+- The “mega‑bill” combining farm, defense and funding authorizations is moving fast; its export‑control provisions could be the next catalyst for AI‑chip policy. [0:06](https://youtu.be/mphW6FcMYwI?t=6)  
+- The White House’s incoming Commerce Secretary Mike Waltz will remain in the administration, limiting his ability to shape export policy from a Senate role. [12:30](https://youtu.be/mphW6FcMYwI?t=750)  
+- Asian day‑traders are expected to account for 4‑5% of U.S. equity volume within five years, potentially boosting liquidity but also creating new overnight‑volume pressures. [36:13](https://youtu.be/mphW6FcMYwI?t=2173)  
+
+**Jump to:**  
+[2:11](https://youtu.be/mphW6FcMYwI?t=131) cautious on Nvidia – market dip  
+[5:21](https://youtu.be/mphW6FcMYwI?t=321) export‑control risk to AI chips  
+[36:13](https://youtu.be/mphW6FcMYwI?t=2173) Asian day‑trader demand for U.S. stocks
+
+## Data Center Fears Spur Cut to Neocloud Spending Outlook
+
+**Bloomberg Podcasts** · 8:04 · Dec 07 · [watch](https://www.youtube.com/watch?v=yiOe3ou5K_c)
+
+**Bottom line:**  
+A 37% cut to neo‑cloud CapEx to $750 bn through 2030 and mounting compliance risks for Nvidia could slow AI‑infrastructure spending and pressure chip makers.
+
+**Signals:**
+- 🔴 Cautious **NVDA** – 10‑Q delay, possible revenue restatement and stricter export compliance could shave 15‑20% of Southeast Asian revenue (up to $140 bn) and add legal costs [4:11](https://youtu.be/yiOe3ou5K_c?t=251).
+- 🟢 Bullish **Hyperscalers** (Microsoft, Google, Amazon) – their existing data‑center base makes them less exposed to the neo‑cloud slowdown; they can retrofit older chips and keep spending resilient [1:03](https://youtu.be/yiOe3ou5K_c?t=63).
+
+**AI & private markets:**
+- Neo‑cloud CapEx cut from $1.2 trillion to about $750 billion through 2030, a 37% reduction, driven by higher financing costs and slower permitting [0:45](https://youtu.be/yiOe3ou5K_c?t=45).
+- Nvidia’s China revenue fell from ~20% to near zero; remaining Asia‑Pacific exposure (Singapore, Indonesia, Malaysia) is estimated at 15‑20% of total revenue [5:13](https://youtu.be/yiOe3ou5K_c?t=313).
+- Some neo‑cloud operators may shift to Google TPUs if Nvidia compliance tightening limits chip supply [6:15](https://youtu.be/yiOe3ou5K_c?t=375).
+
+**Moats, risks & black swans:**
+- Moat: **NVDA** – dominant AI‑chip ecosystem and massive free‑cash‑flow potential (~$200 bn) give it pricing power despite short‑term headwinds [7:16](https://youtu.be/yiOe3ou5K_c?t=436).
+- Risk: **NVDA** – compliance scrutiny on Taiwan shipments could force stricter customer vetting and reduce revenue from Southeast Asia [5:13](https://youtu.be/yiOe3ou5K_c?t=313).
+- Black swan: DOJ investigation of former Mega Speed International exec could generate unexpected fines or regulatory actions for Nvidia [7:16](https://youtu.be/yiOe3ou5K_c?t=436).
+
+**Key insights:**
+- Neo‑cloud spending slowdown is tied to “blue wave” permitting delays and higher financing costs, pushing the rollout beyond the 2030 forecast horizon [2:08](https://youtu.be/yiOe3ou5K_c?t=128).
+- Hyperscalers can mitigate the slowdown by retrofitting existing data centers with newer accelerators, preserving their growth trajectory [1:03](https://youtu.be/yiOe3ou5K_c?t=63).
+- Nvidia’s potential revenue loss in Southeast Asia (15‑20%) is comparable to its pre‑restriction China share, highlighting geographic concentration risk [5:13](https://youtu.be/yiOe3ou5K_c?t=313).
+
+**Jump to:** [0:45](https://youtu.be/yiOe3ou5K_c?t=45) Neo‑cloud CapEx cut · [4:11](https://youtu.be/yiOe3ou5K_c?t=251) Nvidia 10‑Q delay & compliance risk · [5:13](https://youtu.be/yiOe3ou5K_c?t=313) Southeast Asia revenue impact on Nvidia
+
+## Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens | Bloomberg Tech
+
+**Bloomberg Podcasts** · 41:52 · Dec 07 · [watch](https://www.youtube.com/watch?v=3dS0_UQoOxI)
+
+**Bottom line:**  
+The collapse of the Tesla‑SpaceX merger removes a near‑term distraction for both firms, while Nvidia faces heightened regulatory scrutiny and a delayed 10‑Q, keeping investors cautious on its stock; AI‑related capex remains strong but sentiment is softening.
+
+**Signals**
+- 🔴 Cautious NVDA – Bloomberg Tech hosts, Nvidia down a fourth straight session after 10‑Q delay and Capitol Hill scrutiny [0:02](https://youtu.be/3dS0_UQoOxI?t=2)  
+- 🔴 Cautious TSLA – Bloomberg Tech hosts, Tesla shares under pressure from the merger unwind, on track for its biggest single‑day market‑cap drop [0:02](https://youtu.be/3dS0_UQoOxI?t=2)  
+- 🟢 Bullish Engineering talent – John McNeel, both Tesla and SpaceX have “world‑class” engineering teams that create unique products [10:17](https://youtu.be/3dS0_UQoOxI?t=617)  
+- 🔴 Cautious AI‑related capex – Shanti Kellerman (co‑CIO 7 a.m.), sentiment weaker over past month, trimmed equity risk [16:21](https://youtu.be/3dS0_UQoOxI?t=981)  
+- 🔴 Cautious AI adoption metrics – Shanti Kellerman, early‑stage adoption makes productivity gains hard to track [17:21](https://youtu.be/3dS0_UQoOxI?t=1041)  
+- 🟡 Mixed Market outlook – Shanti Kellerman, little calendar catalyst this year; higher rates less threatening after valuation falls [19:23](https://youtu.be/3dS0_UQoOxI?t=1163)  
+- 🔴 Cautious Tesla‑SpaceX merger – Bloomberg Intelligence (Robert Shiffman), termination removes “potential distraction”; focus returns to SpaceX capex [21:28](https://youtu.be/3dS0_UQoOxI?t=1288)  
+- 🟡 Mixed Tesla‑SpaceX merger – Robert Shiffman, could re‑emerge in H1 2025 with efficiency gains [22:29](https://youtu.be/3dS0_UQoOxI?t=1349)  
+- 🟢 Bullish TSLA – Alexander Mertz, remains “very happy all‑in Tesla shareholder” [28:37](https://youtu.be/3dS0_UQoOxI?t=1717)  
+- 🟡 Mixed NVDA – Bloomberg segment “Jensen Wong and Nvidia back in Washington DC” gave no clear tone [41:52](https://youtu.be/3dS0_UQoOxI?t=2512)  
+
+**AI & private markets**
+- 📌 Nvidia delayed its 10‑Q filing to Wednesday, a rare move for a fast‑growing chipmaker [1:03](https://youtu.be/3dS0_UQoOxI?t=63)  
+- 📌 Tesla‑SpaceX collaboration: SpaceX LLM will power Tesla Optimus robot; joint chip development for vehicles and Starlink [5:10](https://youtu.be/3dS0_UQoOxI?t=310)  
+- 📌 Verizon committing $8 bn total ($6.5 bn for Fidium fiber, $1.5 bn for wireless spectrum) to regain ground vs AT&T/T‑Mobile [20:25](https://youtu.be/3dS0_UQoOxI?t=1225)  
+- 📌 SpaceX cash position nearly $90 bn in cash and marketable securities as of end‑Sept [23:30](https://youtu.be/3dS0_UQoOxI?t=1410)  
+- 📌 Cognition CISO Alex Damos warns AI is exposing decades‑old code vulnerabilities across critical sectors, potentially driving a multi‑year security‑work wave [34:45‑37:49]  
+- 📌 Anthropic’s IPO highlighted a multi‑accelerator chip strategy and model‑optimization focus to boost utilization and help capex taper [40:51](https://youtu.be/3dS0_UQoOxI?t=2451)  
+
+**Moats, risks & black swans**
+- Moat: Tesla & SpaceX – shared engineering talent and joint projects (e.g., TerraFab) give a durable advantage despite separate entities [6:12](https://youtu.be/3dS0_UQoOxI?t=372)  
+- Moat: SpaceX – AI‑driven satellite and Starship programs, large capex pipeline and access to capital (e.g., $40 bn SPV funded by Nvidia chips) [21:28](https://youtu.be/3dS0_UQoOxI?t=1288)  
+- Risk: SpaceX – Louis de Palmer flags China ties creating regulatory and national‑security complications for any Tesla‑SpaceX combination [2:06](https://youtu.be/3dS0_UQoOxI?t=126)  
+- Risk: Tesla merger vote – Alexandra Mets notes retail & institutional voting thresholds (~80 % each) pose a major hurdle; Elon’s 80 % voting power at SpaceX vs Tesla’s dispersed shareholders creates “prenup‑like” complications [24:32‑25:32]  
+- Risk: TerraFab joint venture – stalled progress; Tesla’s $3 bn pilot at Gigafactory Austin and IP/trademark disputes create uncertainty [27:37](https://youtu.be/3dS0_UQoOxI?t=1657)  
+- Black swan: AI‑driven cryptographic attacks – Cognition warns breakthroughs could become practical as compute costs fall, potentially compromising global security [37:49](https://youtu.be/3dS0_UQoOxI?t=2269)  
+
+**Key insights**
+- Nvidia cited a 25 % contribution to U.S. GDP growth from AI at its developers conference, underscoring the macro impact of AI despite current stock pressure [16:21](https://youtu.be/3dS0_UQoOxI?t=981)  
+- SpaceX’s $250 bn capex plan for next year will prioritize AI‑heavy hardware projects, signaling a broader industry shift toward AI‑focused spending [27:37](https://youtu.be/3dS0_UQoOxI?t=1657)  
+- AI spending still drives real‑GDP growth, and mega‑cap companies plan to increase AI investment next year, but sentiment has softened, prompting a slight reduction in equity risk [16:21](https://youtu.be/3dS0_UQoOxI?t=981)  
+- Post‑quantum security concerns are rising: NSA urges cloud providers serving DoD to adopt post‑quantum‑secure algorithms, highlighting future crypto risk [38:50](https://youtu.be/3dS0_UQoOxI?t=2330)  
+
+**Jump to:**  
+[0:02](https://youtu.be/3dS0_UQoOxI?t=2) Nvidia & Tesla cautious signals · [21:28](https://youtu.be/3dS0_UQoOxI?t=1288) SpaceX capex & moat focus · [39:50](https://youtu.be/3dS0_UQoOxI?t=2390) AI data‑center capex slowdown prediction
+
+## 'Can't Afford' AI Gaps in National Security, Says Miriam Vogel
+
+**Bloomberg Podcasts** · 6:18 · Dec 07 · [watch](https://www.youtube.com/watch?v=pt9I5RQFRmw)
+
+**Bottom line:** National‑security concerns over AI governance and chip supply could slow adoption, making companies with diversified chip sources and strong compliance frameworks more attractive.
+
+**Signals:**
+- 🟢 Bullish Nvidia (NVDA), Miriam Vogel – believes chips remain a “key ingredient” and the company’s semiconductor dominance may help it survive governance issues [1:01](https://youtu.be/pt9I5RQFRmw?t=61)
+- 🔴 Cautious AI‑focused startups, Miriam Vogel – notes only <47% have governance, risking regulatory backlash [5:12](https://youtu.be/pt9I5RQFRmw?t=312)
+- 🟡 Mixed US government policy, Miriam Vogel – bipartisan interest could lead to regulation that both protects and constrains AI firms [3:10](https://youtu.be/pt9I5RQFRmw?t=190)
+
+**AI & private markets:**
+- AI governance gap: 91% of firms use AI in pivotal functions, but <47% have governance [5:12](https://youtu.be/pt9I5RQFRmw?t=312)
+- Potential regulatory impact on “Frontier Labs” (e.g., Anthropic, OpenAI) could affect private valuations and funding [4:11](https://youtu.be/pt9I5RQFRmw?t=251)
+- No specific private‑company valuations, funding rounds, or IPO timelines mentioned → None
+
+**Moats, risks & black swans:**
+- Moat: Nvidia’s semiconductor leadership provides a durable advantage in AI infrastructure [1:01](https://youtu.be/pt9I5RQFRmw?t=61)
+- Risk: Concentration of national‑security reliance on a single executive (Jensen Wong) creates systemic risk [2:04](https://youtu.be/pt9I5RQFRmw?t=124)
+- Black swan: Sweeping NSA regulations on AI‑powered cryptography could abruptly limit model development [3:10](https://youtu.be/pt9I5RQFRmw?t=190)
+
+**Key insights:**
+- Over 91% of companies now use AI in critical roles, yet less than half have any governance, highlighting a massive compliance gap [5:12](https://youtu.be/pt9I5RQFRmw?t=312)
+- Bipartisan US congressional hearings signal that AI safety will become a political priority, potentially shaping future funding and market access [3:10](https://youtu.be/pt9I5RQFRmw?t=190)
+- The “Frontier Labs” concept suggests a future regulatory tier for firms with the most capable models, which could create a competitive divide [4:11](https://youtu.be/pt9I5RQFRmw?t=251)
+
+**Jump to:** [1:01](https://youtu.be/pt9I5RQFRmw?t=61) Chips as key ingredient · [5:12](https://youtu.be/pt9I5RQFRmw?t=312) Governance gap statistics · [3:10](https://youtu.be/pt9I5RQFRmw?t=190) Bipartisan political focus on AI safety
+
+## Why the SpaceX-Tesla Merger Fell Apart
+
+**The Information** · 11:17 · Dec 07 · [watch](https://www.youtube.com/watch?v=Rpk5ec5poPA)
+
+**Bottom line:** The SpaceX-Tesla merger fell apart due to valuation issues and Elon Musk's desire to keep control of both companies, leading to a temporary push down in Tesla's stock price.
+
+**Moats, risks & black swans:**
+- Moat: SpaceX, a company with great assets and cash flow from Starlink, XAI, and Starship. Risk: Overpaying for Tesla, which is overvalued by historic numbers. Black swan: Elon Musk's tweets could lead to more conflicts of interest and dilution for SpaceX shareholders.
+
+**Key insights:**
+- SpaceX needed Tesla's cash flow to fund its ambitions, but the merger would dilute SpaceX shareholders.
+- The news of the day does not change the appetite for either stock, as Tesla's valuation is uncertain.
+- Keeping the companies separate might create more conflicts of interest, while merging them could solve some issues but not all.
+
+**Jump to:** [1:03](https://youtu.be/Rpk5ec5poPA?t=63) SpaceX talks, [4:06](https://youtu.be/Rpk5ec5poPA?t=246) SpaceX debt offering, [9:12](https://youtu.be/Rpk5ec5poPA?t=552) Elon Musk's tweets on the merger.
+
+## 50 Companies to Watch in 2027 | Bloomberg Intelligence
+
+**Bloomberg Podcasts** · 21:48 · Dec 07 · [watch](https://www.youtube.com/watch?v=Ci1VO9RhzSA)
+
+**Bottom line:** The investor learns about potential bullish and cautious views on various companies, sectors, and assets, providing insights into the AI industry, private markets, and macro trends that could impact investment decisions.
+
+**Signals:**
+- 🔴 Cautious: BYD (BYD) — Bloomberg Intelligence — BYD is a strong, growing company with a competitive edge in the Chinese EV market, expected to expand globally, and is seen as a potential disruptor in the auto industry.
+- 🔺 Mixed: Verizon (VZ) — Bloomberg Intelligence — Verizon's valuation has increased by 20% this year, with a dividend yield of almost 6%.
+
+**Moats, risks & black swans:**
+- Moat: BYD — BYD is expanding beyond China and has factories in Europe and Latin America to avoid tariffs.
+- Risk: Copyright litigation — The New York Times filed a lawsuit against OpenAI and Microsoft in 2023, which is currently being heard by Judge Sydney Stein in the Southern District of New York.
+- Black swan: AI — The difference between AI and search is that AI creates a copy of the underlying work, while search directs users to the initial product. This could lead to copyright issues similar to those faced by search engines.
+
+**Key insights:**
+- BYD's expansion beyond China and its competitive edge in the EV market make it a potential disruptor in the auto industry.
+- Verizon's valuation increase and dividend yield provide a stable investment opportunity.
+- The potential for copyright issues in AI could impact the industry's growth and legal landscape.
+
+**Jump to:** [12:34](https://youtu.be/Ci1VO9RhzSA?t=754) BYD · [15:24](https://youtu.be/Ci1VO9RhzSA?t=924) Verizon
+
+## NVIDIA has become the central bank of AI.
+
+**SemiAnalysis** · 3:44 · Dec 07 · [watch](https://www.youtube.com/watch?v=1Xa2GfmK2SA)
+
+**Bottom line:** The video discusses how Nvidia has become the central bank of AI by offering to backstop large-scale GPU leases and power payments, leveraging its credit and market dominance to secure financing for AI data centers.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia's market dominance and ability to backstop large-scale GPU leases and power payments [1:45](https://youtu.be/1Xa2GfmK2SA?t=105)
+- Risk: Weak demand for GPUs could lead to financial losses for Nvidia and its customers [1:45](https://youtu.be/1Xa2GfmK2SA?t=105)
+- Black swan: A significant downturn in the AI industry could trigger large payouts from Nvidia, potentially leading to financial losses for both Nvidia and its customers [1:45](https://youtu.be/1Xa2GfmK2SA?t=105)
+
+**Key insights:**
+- Nvidia's financial position is heavily reliant on its ability to backstop large GPU leases and power payments, which could be risky if demand for GPUs weakens [2:45](https://youtu.be/1Xa2GfmK2SA?t=165)
+- The Central Bank of AI analogy highlights Nvidia's central role in financing AI data centers, but also suggests potential risks if demand for GPUs declines [2:45](https://youtu.be/1Xa2GfmK2SA?t=165)
+- Nvidia's financial position is heavily dependent on its ability to secure financing for AI data centers, and any downturn in the AI industry could trigger large payouts, potentially leading to financial losses for both Nvidia and its customers [3:45](https://youtu.be/1Xa2GfmK2SA?t=225)
+
+**Jump to:** 3:05 · 4:00 · 5:00
+
+## Bloomberg Surveillance TV: December 7th, 2026 | Bloomberg Surveillance
+
+**Bloomberg Podcasts** · 20:30 · Dec 07 · [watch](https://www.youtube.com/watch?v=x6TdXC5-uNY)
+
+**Bottom line:** The investor learns that the AI industry is expected to see significant spending growth, with spending on AI models, chips, and semiconductors projected to reach $100 billion by 2028, driven by increasing adoption and advancements in the field.
+
+**Signals:**
+- 🔴 Cautious: S&P 500 (SPY), [0:30](https://youtu.be/x6TdXC5-uNY?t=30)
+- 🔲 Mixed: Oil (USO), [1:01](https://youtu.be/x6TdXC5-uNY?t=61)
+- 🔴 Cautious: Tech sector earnings growth (S&P 500), [2:01](https://youtu.be/x6TdXC5-uNY?t=121)
+- 🔴 Cautious: Core Weave (CW), [7:05](https://youtu.be/x6TdXC5-uNY?t=425)
+- 🔴 Cautious: Equities (SPY), [8:07](https://youtu.be/x6TdXC5-uNY?t=487)
+- 🔴 Cautious: Trade policy (USDCAD), [9:14](https://youtu.be/x6TdXC5-uNY?t=554)
+
+**AI & private markets:**
+- 🔴 Cautious: AI spending (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- 🔴 Cautious: AI models and chips (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- 🔴 Cautious: Private companies in AI (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- 🔴 Cautious: AI models and chips (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- 🔴 Cautious: Quantum computing (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- 🔴 Cautious: Cybersecurity spending (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+
+**Moats, risks & black swans:**
+- Moat: Anthropic (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- Risk: Quantum computing breakthrough (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+- Black swan: Quantum computing breakthrough (S&P 500), [12:34](https://youtu.be/x6TdXC5-uNY?t=754)
+
+**Key insights:**
+- AI spending is expected to grow significantly in the next few years, with spending on AI models, chips, and semiconductors projected to reach $100 billion by 2028 (12:34)
+- The adoption of AI is accelerating, with companies and governments investing heavily in models and chips (12:34)
+- The trend in the AI industry is towards more advanced models and chips, with a shift in spending from traditional encryption methods to cybersecurity solutions (12:34)
+- Anthropic is seen as having a strong competitive advantage due to its advanced models and its ability to solve security issues (12:34)
+- The risk in the AI industry is the potential for quantum computing to undermine traditional encryption methods, leading to a shift in spending towards cybersecurity (12:34)
+
+**Jump to:** [12:34](https://youtu.be/x6TdXC5-uNY?t=754) AI, [12:34](https://youtu.be/x6TdXC5-uNY?t=754) Private, [12:34](https://youtu.be/x6TdXC5-uNY?t=754) Moat
+
+## This AI Dip Is a Buying Opportunity: 5 Stocks to Own
+
+**TheStreet** · 24:22 · Dec 07 · [watch](https://www.youtube.com/watch?v=P5-EFqoPidI)
+
+**Bottom line:** The video provides insights into the AI industry and private markets, with specific recommendations for tech investments, including Google and Amazon, and highlights the importance of analyzing AI spending and the AI trade.
+
+**Signals:**
+- 🔴 Cautious / NVIDIA (NVDA) — George C, founder and chairman of Andell Capital, mentions buying Nvidia at lower prices, potentially to 125 or 115, and expects the AI trade to slow down, making current AI stocks relatively attractive compared to other over-owned industries.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA — NVIDIA's balance sheet, cash flow, and buyback authorization are strong, but the company is facing challenges due to the AI scandal and potential for further regulatory scrutiny.
+- Risk: NVIDIA — AI scandal, regulatory scrutiny, and potential for earnings disappointments.
+- Black swan: A significant negative event in the AI industry, such as a major scandal or regulatory action, could disrupt the market and cause a significant drop in NVIDIA's stock price.
+
+**Key insights:**
+- The AI industry is expected to continue to grow, with NVIDIA leading the market, but concerns about the AI trade slowing down or dissipating have caused some market volatility.
+- Earnings have been strong, but investors are cautious about the outlook for the second quarter and beyond.
+- The FTSE has outperformed the S&P 500 index over the last 5 years, indicating that international and emerging market stocks are attractive and have potential for strong performance.
+
+**Jump to:**
+12:34 · 22:19
+
+## BI's 50 Global Stocks Facing Major Turning Points in 2027
+
+**Bloomberg Podcasts** · 6:18 · Dec 07 · [watch](https://www.youtube.com/watch?v=mpfVia1hOTc)
+
+**Bottom line:** The investor learns about a filtered list of 50 companies to watch in 2027, each with a strong fundamental view and a significant catalyst or development coming up. The list is balanced with roughly two-thirds constructive and one-third cautionary, covering the U.S., Asia, and Europe.
+
+**Signals:**
+- 🔴 Cautious (PSC & G) - Electric utilities in the U.S. building new plants or signing long-term contracts with data center providers.
+- 🔲 Mixed (Montrose) - European company focusing on cooling data centers, but margins are under pressure.
+- 🔵 Constructive (BYD) - Chinese auto company with great technology and expanding globally, moving factories to avoid tariffs.
+- 🔵 Constructive (Porsche) - German automaker moving towards higher-end models to offset pressure from the Chinese market.
+- 🔵 Constructive (Toyota) - Japanese automaker streamlining manufacturing and expanding services to create a broader portfolio.
+
+**Moats, risks & black swans:**
+- Moat: (BYD) - Competitive pricing and localization strategy in China and abroad.
+- Risk: (BYD) - Potential tariff ban and competition from other Chinese automakers.
+- Black swan: (BYD) - Rapidly changing market dynamics and regulatory pressures.
+
+**Key insights:**
+- Data center build-out is a significant theme, with companies like PSC & G and Montrose involved.
+- BYD is a global player with a competitive edge, moving beyond China.
+- Toyota is streamlining manufacturing and expanding services to create a broader portfolio.
+
+**Jump to:**
+- [3:11](https://youtu.be/mpfVia1hOTc?t=191) Data center cooling companies
+- [4:14](https://youtu.be/mpfVia1hOTc?t=254) BYD's global expansion
+- [5:15](https://youtu.be/mpfVia1hOTc?t=315) Porsche's strategy to offset Chinese market pressure
+
+## Stocks Slide as Pressure on Nvidia Keeps Mounting
+
+**Bloomberg Podcasts** · 7:23 · Dec 07 · [watch](https://www.youtube.com/watch?v=7ZHBD_GRsns)
+
+**Bottom line:** The market has shifted from broad-based technology gains to a more selective approach, focusing on companies delivering on their spending commitments.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia, the market is scrutinizing spending and margins, [1:02](https://youtu.be/7ZHBD_GRsns?t=62)
+- Risk: Mid-term elections and data center build-out uncertainty, [2:03](https://youtu.be/7ZHBD_GRsns?t=123)
+- Black swan: A significant geopolitical event impacting tech spending, [3:03](https://youtu.be/7ZHBD_GRsns?t=183)
+
+**Key insights:**
+- The market is now more selective, focusing on companies delivering on their spending commitments, [1:02](https://youtu.be/7ZHBD_GRsns?t=62)
+- Nvidia's performance is being closely watched, [1:02](https://youtu.be/7ZHBD_GRsns?t=62)
+- Other sectors are expected to have lower earnings growth, [7:11](https://youtu.be/7ZHBD_GRsns?t=431)
+
+**Jump to:** [1:02](https://youtu.be/7ZHBD_GRsns?t=62) Nvidia, [2:03](https://youtu.be/7ZHBD_GRsns?t=123) mid-term elections, [3:03](https://youtu.be/7ZHBD_GRsns?t=183) geopolitical event
+
+## AI Chips 101: CPUs vs. GPUs explained
+
+**The Wall Street Skinny** · 2:54 · Dec 07 · [watch](https://www.youtube.com/shorts/DzFeA2Snw7A)
+
+**Bottom line:** The video explains the fundamental difference between CPUs and GPUs, which are crucial for understanding AI chip technology, and how they are used in data centers to train and run AI models.
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA, the company that pioneered GPUs and is now expanding into AI chips, has a strong moat due to its market leadership and proprietary technology. [2:01](https://youtu.be/DzFeA2Snw7A?t=121)
+- Risk: The rise of custom AI chips like XPU, which are highly specialized and can outperform general-purpose GPUs and CPUs. [2:01](https://youtu.be/DzFeA2Snw7A?t=121)
+- Black swan: The emergence of a new AI chip technology that disrupts the current market, potentially leading to a shift in market dominance. [2:01](https://youtu.be/DzFeA2Snw7A?t=121)
+
+**Key insights:**
+- GPUs are designed to handle parallel processing, making them ideal for AI tasks that require processing large amounts of data simultaneously. [1:00](https://youtu.be/DzFeA2Snw7A?t=60)
+- CPUs are sequential processors and are not well-suited for AI tasks that require processing massive amounts of information in parallel. [1:00](https://youtu.be/DzFeA2Snw7A?t=60)
+- The combination of CPUs and GPUs is crucial for training and running AI models in data centers. [1:00](https://youtu.be/DzFeA2Snw7A?t=60)
+- Custom AI chips like XPU are becoming more prevalent and could pose a threat to the dominance of general-purpose GPUs and CPUs. [2:01](https://youtu.be/DzFeA2Snw7A?t=121)
+
+**Jump to:** [2:01](https://youtu.be/DzFeA2Snw7A?t=121) GPUs · [1:00](https://youtu.be/DzFeA2Snw7A?t=60) CPUs
+
+## Skipped as off-topic
+
+- [Waltz a 'Really Good Hire' As Press Secretary, Says Mulvaney](https://www.youtube.com/watch?v=q0F8bDfq9QE) — Bloomberg Podcasts
+- [Schumer Lays Out Lofty Aims for Dems Ahead of 2028 Retirement](https://www.youtube.com/watch?v=sDNsWXgl25o) — Bloomberg Podcasts
+- [The First Bluetooth Connection to Space](https://www.youtube.com/shorts/IK9YQrcP9K8) — Y Combinator
+- [Verizon Inks Two Deals Totaling $8 Billion in Network Push](https://www.youtube.com/watch?v=H4joUwpxt_k) — Bloomberg Podcasts
+- [Lilly’s Next Obesity Shot Outperformed Blockbuster Zepbound](https://www.youtube.com/watch?v=Lst0WjnvXvg) — Bloomberg Podcasts
+
+## No transcript available
+
+- [Goldman Sachs' Sharmin Mossavar-Rahmani on staying calm in irrational markets](https://www.youtube.com/shorts/5f3upRqemPk) — Goldman Sachs
+- [Goldman Sachs' Sharmin Mossavar-Rahmani on the resilience of the US economy](https://www.youtube.com/shorts/xbhMgNome_o) — Goldman Sachs
+- [Goldman Sachs' Sharmin Mossavar-Rahmani on curiosity and a long investing career](https://www.youtube.com/shorts/YyZ5tclgeww) — Goldman Sachs
+- [Goldman Vice Chair: Why Rate Hikes Won't Slow AI Capex](https://www.youtube.com/watch?v=jMNKHaGBtlY) — Goldman Sachs
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
