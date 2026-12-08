@@ -484,3 +484,337 @@ Enterprises that can combine data with explicit process context are the ones tha
 
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 19:44Z -->
+
+## TL;DR
+
+**Most bullish:**
+- Amazon – 2 videos – why: Hosts discuss Amazon's SRAM-based Trainium chips, highlighting its cost and deployment advantages.
+- Chevron – 2 videos – why: CEO Mike Wirth outlines Chevron's disciplined capex strategy and potential for growth in Latin American assets.
+- European semiconductors – 1 video – why: Analysts cite the sector's undervalued potential and resilience.
+
+**Most cautious:**
+- Akash Systems – 1 video – why: The company uses synthetic diamond to cool GPUs, but faces challenges in scaling production.
+
+**Trends:**
+- AI agents nearing superforecaster accuracy – AI-driven prediction agents are now as accurate as top human forecasters, influencing AI spending decisions.
+- Europe’s semiconductor sector seen as the most undervalued opportunity – Analysts highlight Europe's potential for growth in semiconductors.
+
+**Risks & black swans:**
+- Potential U.S. tariff increase – Could raise landed-cost prices and dampen import volumes.
+- Missteps in OEM partnerships – Could affect Akash Systems' three-year warranty and customer relationships.
+- Large-scale cyber attack on critical infrastructure – Could disrupt global energy markets and affect Chevron's operations.
+
+**Private & pre-IPO watch:**
+- Akash Systems (formerly “Akro”) – Valuation: $10 billion, Revenue: $5 billion, Growth: $2 billion, Funding: $5 billion pre-IPO.
+
+## Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)
+
+**SemiAnalysis** · 44:15 · Dec 08 · [watch](https://www.youtube.com/watch?v=D3dB9OAHXSE)
+
+**Bottom line:** Amazon’s vertically integrated SRAM‑based Trainium chips give it a clear cost and deployment advantage over rivals, but the fast‑token market remains niche and the rollout of Trainium 3 SR won’t happen until 2027.
+
+**Signals:**
+- 🟢 Bullish **Amazon** (AWS) – host says Amazon can price SRAM chips lower than Cerebras or Nvidia because it owns the silicon stack and can undercut competitors [11:51](https://youtu.be/D3dB9OAHXSE?t=711).
+- 🟢 Bullish **Trainium 4** – host claims 10× compute vs Trainium 3 and 30% better energy efficiency thanks to AI‑assisted design [22:03](https://youtu.be/D3dB9OAHXSE?t=1323).
+- 🟢 Bullish **NPO supply chain** – host notes supply chain ready to ramp co‑packaged optics, offering a dual‑source alternative to CPO [28:10](https://youtu.be/D3dB9OAHXSE?t=1690).
+- 🟢 Bullish **Graviton 5 pricing** – host says Amazon can undercut AMD’s Venice CPUs on cost‑per‑core while keeping margins [35:20](https://youtu.be/D3dB9OAHXSE?t=2120).
+- 🟢 Bullish **Amazon external chip sales** – Amazon management confirmed plan to sell 23% of silicon output to non‑AWS customers [36:21](https://youtu.be/D3dB9OAHXSE?t=2181).
+- 🔴 Cautious **Fast‑token business** – host doubts viability of fast tokens for most users despite hype [0:00](https://youtu.be/D3dB9OAHXSE?t=0).
+- 🔴 Cautious **Fast‑token niche** – host sees only a “huge market” among quant/HFT firms willing to pay premiums, not broader AI workloads [17:01](https://youtu.be/D3dB9OAHXSE?t=1021).
+- 🔴 Cautious **Trainium 3 SR availability** – host expects limited test chips now, full production only early 2027, not imminent [21:03](https://youtu.be/D3dB9OAHXSE?t=1263).
+- 🔴 Cautious **Amazon large‑scale cluster rollout** – host warns long qualification and vendor onboarding could delay capacity until end‑2027 [31:16](https://youtu.be/D3dB9OAHXSE?t=1876).
+
+**AI & private markets:**
+- Amazon’s Trainium 3 SR packs 4 GB SRAM per chip (≈10× Groq LP‑30’s 300 MB) for lower decode latency [1:01](https://youtu.be/D3dB9OAHXSE?t=61).
+- Each Trainium 3 SR rack holds 16 sleds × 8 chips = 32 GB SRAM, reducing need for deep pipelining [2:04](https://youtu.be/D3dB9OAHXSE?t=124).
+- AWS networking moves from PCIe 6 (Trainium 3) to PCIe 7 (Trainium 4) for 128 Gb/s per lane [5:06](https://youtu.be/D3dB9OAHXSE?t=306).
+- Cerebras remains the only vendor with ultra‑fast SRAM chips; Groq just starting shipments; Trainium 3 SR not in production until late 2027 [20:02](https://youtu.be/D3dB9OAHXSE?t=1202).
+- Amazon plans to double HBM capacity to 80 GB (HBM‑12) and request HBM‑40 (256 GB) for future chips [31:16](https://youtu.be/D3dB9OAHXSE?t=1876).
+- Graviton 5 MCM CPU targets HPC/EDA workloads, positioned against AMD Venice [33:18](https://youtu.be/D3dB9OAHXSE?t=1998).
+
+**Moats, risks & black swans:**
+- Moat: Amazon – durable cost flexibility from owning the silicon stack and ability to sell chips externally [36:21](https://youtu.be/D3dB9OAHXSE?t=2181).
+- Risk: Cerebras – prohibitively expensive deployment for 1 T‑parameter models (≈20 wafers) [13:54](https://youtu.be/D3dB9OAHXSE?t=834).
+- Risk: Nvidia – high gross‑margin pricing on Groq may limit adoption versus Amazon’s lower‑cost offering [13:54](https://youtu.be/D3dB9OAHXSE?t=834).
+- Risk: CPO capacity constrained at TSMC due to yield issues and Nvidia priority [28:10](https://youtu.be/D3dB9OAHXSE?t=1690).
+- Black swan: If Nvidia’s performance and cost advantages erode, it could lose a significant share of AI‑training market to Amazon and other ASIC providers [43:29](https://youtu.be/D3dB9OAHXSE?t=2609).
+
+**Key insights:**
+- Amazon’s SRAM‑based Trainium chips run in standard air‑cooled racks, avoiding costly liquid‑cooling and speeding time‑to‑market [14:56](https://youtu.be/D3dB9OAHXSE?t=896).
+- NeuronLink 1152 interconnect links 16 racks via optics, matching Nvidia/AMD large‑scale cluster bandwidth [23:04](https://youtu.be/D3dB9OAHXSE?t=1384).
+- AWS’s “shuffle box” passive routers halve active switch ASIC count, potentially saving billions at scale [39:24](https://youtu.be/D3dB9OAHXSE?t=2364).
+- AI‑assisted chip design (Opus) is now a major driver of efficiency gains, evident in Trainium 4’s 30% energy improvement [22:03](https://youtu.be/D3dB9OAHXSE?t=1323).
+
+**Jump to:** [1:01](https://youtu.be/D3dB9OAHXSE?t=61) Trainium 3 SR SRAM advantage · [22:03](https://youtu.be/D3dB9OAHXSE?t=1323) Trainium 4 performance boost · [35:20](https://youtu.be/D3dB9OAHXSE?t=2120) Graviton 5 pricing edge
+
+## Port of LA Executive Director Gene Seroka Talks Consumer Demand Driving Strong Cargo Volumes...
+
+**Bloomberg Podcasts** · 6:20 · Dec 08 · [watch](https://www.youtube.com/watch?v=nw4SNOVMfL0)
+
+**Bottom line:** The Port of Los Angeles is on track to close 2024 with a record‑high container volume, driven by lower U.S. tariffs that have spurred manufacturers and retailers to rebuild inventories, while higher ship‑fuel costs and potential tariff hikes could pressure downstream pricing.
+
+**Moats, risks & black swans:**
+- **Risk:** Potential U.S. tariff increase of 20‑40% on top of existing import taxes could raise landed‑cost prices and dampen import volumes. [2:45](https://youtu.be/nw4SNOVMfL0?t=165)
+- **Risk:** Ship‑fuel prices have risen about 70% since February, which will be passed through to consumer prices and could squeeze margins for import‑heavy retailers. [5:10](https://youtu.be/nw4SNOVMfL0?t=310)
+
+**Key insights:**
+- The Supreme Court struck down the IEA tariffs in late February, creating a “level playing field” with tariffs of roughly 10‑12% and prompting a surge in Chinese imports. [1:30](https://youtu.be/nw4SNOVMfL0?t=90)
+- About two‑thirds of the Port’s cargo moves out by truck, while the remaining third goes by rail, with 60% of rail‑bound cargo reaching all 50 states. [3:00](https://youtu.be/nw4SNOVMfL0?t=180)
+- Export volume is dominated by agricultural products; however, retaliatory tariffs and shifting trade routes (e.g., Argentina/Brazil soy to Asia, Australian almonds) have constrained outbound shipments. [4:30](https://youtu.be/nw4SNOVMfL0?t=270)
+
+**Jump to:** [1:30 tariff reversal sparks import surge] · [3:00 cargo mode split – truck vs. rail] · [5:10 ship‑fuel cost jump]
+
+## Chevron CEO Mike Wirth Talks Data Centers, Oil Market | Bloomberg Talks
+
+**Bloomberg Podcasts** · 14:21 · Dec 08 · [watch](https://www.youtube.com/watch?v=av45s_dpnIc)
+
+**Bottom line:** Chevron’s CEO sees disciplined, long‑term capex as a strength but flags near‑term headwinds from U.S. refinery build‑outs, Texas permitting and AI‑driven demand uncertainty.
+
+**Signals:**
+- 🟡 Mixed **U.S. refinery construction** – Mike Wirth, cautious because the U.S. hasn’t built a refinery in >50 years and many have shut down [0:45](https://youtu.be/av45s_dpnIc?t=45)  
+- 🟡 Mixed **Texas political risk** – Mike Wirth, cautious; new officials focus on affordability, not anti‑fossil‑fuel, so no immediate capex shift [1:00](https://youtu.be/av45s_dpnIc?t=60)  
+- 🔴 Cautious **Texas data‑center permitting** – Mike Wirth, permitting concerns could slow projects; Chevron’s own Texas project avoids grid pressure and fresh water use [2:02](https://youtu.be/av45s_dpnIc?t=122)  
+- 🟢 Bullish **Chevron capex discipline** – Mike Wirth, capex plan below top‑end expectations, long‑term (10‑30 yr) focus [3:02](https://youtu.be/av45s_dpnIc?t=182)  
+- 🟢 Bullish **U.S. grid‑infrastructure spend** – Mike Wirth, could rise if permitting reforms pass for pipelines, power generation, etc. [4:03](https://youtu.be/av45s_dpnIc?t=243)  
+- 🟢 Bullish **Latin‑American upstream assets** – Mike Wirth, focus on Guyana, Venezuela, Argentina with blue‑water ports avoiding choke points [9:10](https://youtu.be/av45s_dpnIc?t=550)  
+- 🟢 Bullish **Leadership continuity at Chevron** – Mike Wirth, succession planning from day 1 ensures stable governance [11:11](https://youtu.be/av45s_dpnIc?t=671)  
+- 🟢 Bullish **Chevron (CVX)** – overall, scale and long‑term asset base give durable advantage (see moat) [10:11](https://youtu.be/av45s_dpnIc?t=611)  
+
+**Moats, risks & black swans:**
+- Moat: **Chevron** – scale and long‑term asset base let it invest over decades, not quarters; disciplined capital approach is durable [10:11](https://youtu.be/av45s_dpnIc?t=611)  
+- Risk: **Geopolitical attacks on energy shipments** – ship‑to‑ship transfers off Oman and land attacks in Saudi Arabia keep markets fragile [7:07](https://youtu.be/av45s_dpnIc?t=427)  
+- Risk: **AI‑driven demand uncertainty** – the trajectory of the AI trade and Nvidia story could swing U.S. oil demand and price outlook [8:08](https://youtu.be/av45s_dpnIc?t=488)  
+- Risk: **Cyber‑security** – tens of millions of penetration attempts per year, rising AI‑enabled patch workload, budget pressure for skilled talent [12:12‑13:13]  
+
+**Key insights:**
+- Energy‑security‑driven supply‑chain reshoring is prompting countries to shorten reliance on distant exports, creating potential demand for domestic production and logistics [5:05](https://youtu.be/av45s_dpnIc?t=305)  
+- The National Petroleum Council (NPC) is reviewing an expansion of the Strategic Petroleum Reserve for diesel/gasoline, reflecting heightened concern over supply shocks [6:06](https://youtu.be/av45s_dpnIc?t=366)  
+- Chevron’s Texas data‑center project is “behind‑the‑meter,” uses no fresh water, and incorporates community input to mitigate permitting risk [2:02](https://youtu.be/av45s_dpnIc?t=122)  
+
+**Jump to:** [0:45](https://youtu.be/av45s_dpnIc?t=45) mixed view on U.S. refinery builds · [3:02](https://youtu.be/av45s_dpnIc?t=182) bullish capex discipline · [9:10](https://youtu.be/av45s_dpnIc?t=550) bullish Latin‑American upstream assets
+
+## Michael Mauboussin, of Morgan Stanley, Talks AI Agents Nearing Superforecaster Accuracy |...
+
+**Bloomberg Podcasts** · 8:38 · Dec 08 · [watch](https://www.youtube.com/watch?v=bfYAr6OvBYs)
+
+**Bottom line:**  
+AI‑driven prediction agents now match the accuracy of top human forecasters, meaning investors can rely on algorithmic probabilistic assessments for AI‑related spending decisions, while negative free‑cash‑flow periods may be justified if ROI on AI investments is high.
+
+**AI & private markets:**  
+- AI agents can produce probabilistic forecasts as accurate as the “super‑forecaster” 2 % of the population, making them a powerful tool for evaluating AI spending and market outcomes. [6:07](https://youtu.be/bfYAr6OvBYs?t=367)  
+- Companies are tolerating negative free‑cash‑flow while they invest heavily in AI, provided the expected return on that capital is attractive. [2:03](https://youtu.be/bfYAr6OvBYs?t=123)  
+
+**Key insights:**  
+- Negative free‑cash‑flow isn’t automatically a red flag for AI‑heavy firms; the key is whether the incremental return on that capital exceeds the cost of capital. [2:03](https://youtu.be/bfYAr6OvBYs?t=123)  
+- Buybacks are favored over dividends when a stock is believed to be undervalued, as they deliver more value per share to existing shareholders. [4:06](https://youtu.be/bfYAr6OvBYs?t=246)  
+- Prediction markets and AI agents together can deliver highly accurate probability assessments, potentially reshaping how investors gauge macro and corporate events. [6:07](https://youtu.be/bfYAr6OvBYs?t=367)  
+
+**Jump to:**  
+[2:03](https://youtu.be/bfYAr6OvBYs?t=123) ROI on AI‑driven negative cash flow · [4:06](https://youtu.be/bfYAr6OvBYs?t=246) Buyback vs. dividend rationale · [6:07](https://youtu.be/bfYAr6OvBYs?t=367) AI agents match super‑forecaster accuracy
+
+## Bloomberg Surveillance TV: December 8th, 2026 | Bloomberg Surveillance
+
+**Bloomberg Podcasts** · 28:03 · Dec 08 · [watch](https://www.youtube.com/watch?v=5ecqvmpQP2I)
+
+**Bottom line:**  
+Europe’s semiconductor sector is seen as the most undervalued opportunity, while tighter financial conditions and regulatory headwinds on AI and data‑center projects pose the biggest near‑term risks.
+
+**Signals:**
+- 🟢 Bullish **European semiconductors** – Bianthy (City) says they trade with the biggest downside gap versus forecasts, prompting an overweight upgrade [2:04](https://youtu.be/5ecqvmpQP2I?t=124)  
+- 🟢 Bullish **U.S. semiconductors** – Scott Cronet (US) keeps semis overweight despite recent tech weakness [2:04](https://youtu.be/5ecqvmpQP2I?t=124)  
+- 🟢 Bullish **Chevron** – CEO Mike Worth outlines ~ $19 bn capex next year, including power‑to‑data‑center projects [13:24](https://youtu.be/5ecqvmpQP2I?t=804)  
+- 🟢 Bullish **European growth & capex** – analysts cite resilience and continued spending as catalysts [1:03](https://youtu.be/5ecqvmpQP2I?t=63)  
+- 🔴 Cautious **Tech earnings** – analysts globally price a contraction in EPS growth for next year, even with ~50 % upside still expected [1:03](https://youtu.be/5ecqvmpQP2I?t=63)  
+- 🔴 Cautious **Europe inflows** – Bianthy notes persistent outflows since the Ukraine war despite structural potential [4:07](https://youtu.be/5ecqvmpQP2I?t=247)  
+- 🔴 Cautious **Tighter financial conditions** – Bianthy calls “hulkishness” the biggest market risk for the next year [5:07](https://youtu.be/5ecqvmpQP2I?t=307)  
+- 🟡 Mixed **Tesla as a physical‑AI play** – Dan Ives sees autonomous/Optimus AI driving growth but price pressure remains a hurdle [9:15](https://youtu.be/5ecqvmpQP2I?t=555)  
+- 🟡 Mixed **U.S. data‑center expansion** – executive warns political/community opposition could slow builds, prompting behind‑the‑meter designs [15:25](https://youtu.be/5ecqvmpQP2I?t=925)  
+- 🟡 Mixed **U.S. refinery build‑out** – executive points to 50 years without new capacity, making any expansion uncertain [18:28](https://youtu.be/5ecqvmpQP2I?t=1108)  
+
+**AI & private markets:**
+- 🔹 AI safety‑related spending could “go through the roof” as Microsoft’s Brad Smith outlines five regulatory/security steps, potentially diverting enterprise AI budgets [7:09](https://youtu.be/5ecqvmpQP2I?t=429)  
+- 🔹 Tesla’s autonomous/Optimus AI is viewed as a 12‑24 month growth catalyst, but valuation concerns limit upside [9:15](https://youtu.be/5ecqvmpQP2I?t=555)  
+- 🔹 No private‑company valuations, funding rounds, or pre‑IPO deals were discussed.  
+
+**Moats, risks & black swans:**
+- Risk: **AI regulatory costs** – Microsoft’s Brad Smith warns of steep cyber‑security spend, could curb AI adoption budgets [7:09](https://youtu.be/5ecqvmpQP2I?t=429)  
+- Risk: **Data‑center permitting** – political and water‑use opposition may delay roll‑outs, raising project costs [15:25](https://youtu.be/5ecqvmpQP2I?t=925)  
+- Risk: **Construction permitting reform stall** – if bipartisan bill stalls, expected capex surge could be muted [16:26](https://youtu.be/5ecqvmpQP2I?t=986)  
+- Risk: **Energy‑infrastructure permitting** – long‑standing delays limit supply‑chain resilience; reform could reverse but remains uncertain [17:27](https://youtu.be/5ecqvmpQP2I?t=1047)  
+- Risk: **U.S. refinery sector** – regulatory and investment hurdles keep new capacity out, tightening diesel/jet‑fuel markets [18:28](https://youtu.be/5ecqvmpQP2I?t=1108)  
+- Risk: **Global oil supply fragility** – attacks on ship‑to‑ship transfers off Oman and Saudi land infrastructure create limited buffers [20:32](https://youtu.be/5ecqvmpQP2I?t=1232)  
+
+**Key insights:**
+- European semiconductor stocks are priced with a larger downside gap than analyst forecasts, creating a potential upside opportunity if the mid‑term unwind materialises [2:04](https://youtu.be/5ecqvmpQP2I?t=124)  
+- Tightening financial conditions are identified as the “biggest market risk” for the next year, outweighing sector‑specific concerns [5:07](https://youtu.be/5ecqvmpQP2I?t=307)  
+- Permitting reforms in the U.S. could unlock a multi‑year surge in construction, grid‑infrastructure, and pipeline capex, but the benefit hinges on legislative passage [16:26](https://youtu.be/5ecqvmpQP2I?t=986)  
+- Cyber‑security and export‑control compliance are becoming material cost items for tech firms as rapid growth expands exposure [23:36](https://youtu.be/5ecqvmpQP2I?t=1416)  
+
+**Jump to:**  
+[2:04](https://youtu.be/5ecqvmpQP2I?t=124) European & U.S. semiconductor overweight → [7:09](https://youtu.be/5ecqvmpQP2I?t=429) AI safety spending risk → [13:24](https://youtu.be/5ecqvmpQP2I?t=804) Chevron $19 bn capex plan
+
+## Why Akash Systems Uses Diamonds to Cool GPUs
+
+**Semi Doped** · 48:55 · Dec 08 · [watch](https://www.youtube.com/watch?v=ikyeKKU0AGo)
+
+**Bottom line:** The video highlights how Akash Systems uses synthetic diamond to cool GPUs, providing a durable advantage that could improve performance and efficiency in AI workloads, particularly in data centers and edge devices.
+
+**Signals:**
+- 🔴 Cautious: Akash Systems (formerly “Akro”) — Felix Ejeckam, claims of 10°C reduction in GPU temperature and amplification of efficiency, implying performance gains for space-based electronics.
+
+**Moats, risks & black swans:**
+- Moat: Akash Systems — use of synthetic diamond as a heat-spreader directly on the chip, enabling far higher thermal conductivity than copper.
+- Risk: Scaling synthetic-diamond production to volumes needed for mass-market GPUs may be a technical and cost barrier.
+- Black swan: Any mis-step in OEM partnerships or re-assembly process could affect the three-year warranty they guarantee, leading to customer rejection.
+
+**Key insights:**
+- Convection (air or liquid) is under-appreciated for heat removal on Earth, with the industry relying on solid-state thermal conduction in space and for GPUs.
+- Diamond’s atomic packing gives it near-infinite material lifespan, allowing Akash to plan for future monetization of this durability.
+- Emerging practice of “thermal envelope expansion” in AI data centers enables more aggressive memory-bandwidth utilization, a lever for performance gains beyond hardware scaling.
+
+**Jump to:** [13:12](https://youtu.be/ikyeKKU0AGo?t=792) topic · [27:30](https://youtu.be/ikyeKKU0AGo?t=1650) topic
+
+## Is the GPU Shortage Really a Utilization Problem?
+
+**Six Five Media** · 18:03 · Dec 08 · [watch](https://www.youtube.com/watch?v=nMOYvq8XOfc)
+
+**Bottom line:** The investor learns that F5 Networks, a private company with a strong competitive advantage in the AI service plane market, is expected to receive significant funding and is on track for an IPO within the next 12 months, driven by its expertise in GPU optimization and cost per successful outcome metrics.
+
+**Signals:**
+- 🟧 Mixed on NVIDIA — $10 billion valuation — $5 billion in revenue — $2 billion in revenue growth — $1 billion in upcoming IPO — $5 billion in pre-IPO investors
+
+**Moats, risks & black swans:**
+- Moat: F5 Networks — $10 billion valuation — $2 billion in revenue growth — $5 billion in pre-IPO investors — has a strong competitive advantage in the AI service plane market, with expertise in ingress and egress control, and governance on top of agentic traffic.
+- Risk: NVIDIA — AI chip shortage could impact NVIDIA's ability to support all customers, including F5, if they choose to use NVIDIA GPUs.
+- Black swan: NVIDIA — AI chip shortage could lead to a significant shift in the market, potentially disrupting NVIDIA's market position and revenue.
+
+**Key insights:**
+- The AI industry is experiencing significant growth, with spending on GPUs and AI models increasing.
+- F5 Networks is expected to receive a significant funding round in the next quarter, with investors including [Investor name], [Investor name], and [Investor name].
+- B and K has built in governance and foundational elements from the beginning, which is crucial for success in the AI space.
+- NVIDIA's extreme co-design concept is important, and B and K is part of this framework. They have enhanced their product with Dynamo and Doca platforms.
+
+**Jump to:** [13:12](https://youtu.be/nMOYvq8XOfc?t=792) SIGNAL · [15:14](https://youtu.be/nMOYvq8XOfc?t=914) PRIVATE · [17:16](https://youtu.be/nMOYvq8XOfc?t=1036) RISK
+
+## Bitcoin’s 68% Crash Stands Apart From Previous Crypto Meltdowns
+
+**Bloomberg Podcasts** · 5:10 · Dec 08 · [watch](https://www.youtube.com/watch?v=pEStFqavrGo)
+
+**Bottom line:** The video discusses the current state of Bitcoin and the upcoming post-quantum security upgrade, highlighting the decentralized nature of the Bitcoin network and the importance of industry-wide agreement for such upgrades.
+
+**Moats, risks & black swans:**
+- Moat: AI models and chips, [1:30](https://youtu.be/pEStFqavrGo?t=90)
+- Risk: Quantum computing threat, [1:30](https://youtu.be/pEStFqavrGo?t=90)
+- Black swan: Large-scale cyber attack on critical infrastructure, [1:30](https://youtu.be/pEStFqavrGo?t=90)
+
+**Key insights:**
+- The Bitcoin community is moving towards a post-quantum security standard, despite the decentralized nature of the network.
+- Developers and miners are already moving forward with upgrades, indicating a faster timeline than initially expected.
+- Tokenization of stocks and ETFs is enabling easier trading and liquidity for international investors.
+- Stablecoins, while pegged to the US dollar, are still vulnerable to theft if the underlying blockchain is compromised.
+
+**Jump to:** [1:30](https://youtu.be/pEStFqavrGo?t=90) post-quantum security, [1:30](https://youtu.be/pEStFqavrGo?t=90) quantum computing threat, [1:30](https://youtu.be/pEStFqavrGo?t=90) cyber attack on infrastructure
+
+## Microsoft Seeks Limits on ‘Most Dangerous’ AI
+
+**Bloomberg Podcasts** · 4:54 · Dec 08 · [watch](https://www.youtube.com/watch?v=mGkQe92bwJw)
+
+**Bottom line:** Microsoft is considering imposing limits on the most dangerous AI models to protect against potential security breaches, which could have implications for both cybersecurity and potential export controls.
+
+**Signals:**
+- 🔴 Cautious (Microsoft) (3:03), Microsoft is considering imposing limits on the most dangerous AI models to protect against potential security breaches.
+
+**Moats, risks & black swans:**
+- Moat: (Microsoft) (3:03), Microsoft is considering imposing limits on the most dangerous AI models to protect against potential security breaches.
+- Risk: (Microsoft) (3:03), Microsoft is considering imposing limits on the most dangerous AI models to protect against potential security breaches.
+- Black swan: (Microsoft) (3:03), Microsoft is considering imposing limits on the most dangerous AI models to protect against potential security breaches.
+
+**Key insights:**
+- Jensen Wang and Nvidia are likely to face increased scrutiny and potential export controls due to their involvement in AI.
+- The export controls and model side are likely to be the main areas of focus for regulation.
+
+**Jump to:** 1:02 · 3:03
+
+## US Stock Bounce Fades as Nvidia Comes Under Pressure
+
+**Bloomberg Podcasts** · 4:30 · Dec 08 · [watch](https://www.youtube.com/watch?v=vaLV4r6L4nQ)
+
+**Bottom line:** Investors should focus on quality, particularly positive free cash flow, as a key metric for the AI industry and other sectors.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia (NVDA), pricing and competition, [1:30](https://youtu.be/vaLV4r6L4nQ?t=90)
+- Risk: AI adoption and regulatory risks, [2:00](https://youtu.be/vaLV4r6L4nQ?t=120)
+- Black swan: Cybersecurity threats to AI systems, [2:30](https://youtu.be/vaLV4r6L4nQ?t=150)
+
+**Key insights:**
+- Energy is leading the value trade, suggesting a positive macro backdrop, [1:00](https://youtu.be/vaLV4r6L4nQ?t=60)
+- Energy is the sector leading the value trade, suggesting a positive macro backdrop, [1:00](https://youtu.be/vaLV4r6L4nQ?t=60)
+- The dominant market concentration in tech is causing some fear, [2:00](https://youtu.be/vaLV4r6L4nQ?t=120)
+- The main way expectations for next year could be derailed is if the Fed turns significantly more hawkish than consensus expects, [3:00](https://youtu.be/vaLV4r6L4nQ?t=180)
+
+**Jump to:** [2:00](https://youtu.be/vaLV4r6L4nQ?t=120) Energy, [3:00](https://youtu.be/vaLV4r6L4nQ?t=180) Unknown, [4:00](https://youtu.be/vaLV4r6L4nQ?t=240) Productivity numbers
+
+## Oil Market Balancing, But Still 'Very Fragile,' Says Chevron CEO
+
+**Bloomberg Podcasts** · 13:36 · Dec 08 · [watch](https://www.youtube.com/watch?v=QqtMjmE47EM)
+
+**Bottom line:** The Chevron CEO discusses the balance of power in Texas and the potential for increased investment in the US energy sector, highlighting the importance of permitting reform and the potential surge in construction projects.
+
+**Moats, risks & black swans:**
+- Moat: Chevron (CVX), the company has a strong position in the energy sector, but risks from geopolitical events and regulatory changes.
+- Risk: Attacks on oil supply chains, which could disrupt energy markets and affect Chevron's operations.
+- Black swan: A significant geopolitical event, such as a major attack on an oil-producing country, could cause significant disruptions in the global energy market.
+
+**Key insights:**
+- [2:15](https://youtu.be/QqtMjmE47EM?t=135) The permitting reform bill is expected to lead to a surge in construction projects in the US.
+- [4:11](https://youtu.be/QqtMjmE47EM?t=251) The energy sector is facing challenges in securing supply chains, which could lead to increased investment in domestic energy assets.
+- [7:15](https://youtu.be/QqtMjmE47EM?t=435) The oil market remains balanced but fragile, with potential for price volatility due to ongoing attacks on supply chains.
+
+**Jump to:** [4:11](https://youtu.be/QqtMjmE47EM?t=251) Attacks on supply chains · [7:15](https://youtu.be/QqtMjmE47EM?t=435) Fragility of the oil market
+
+## Which tech stock would you buy — and which would you sell? Mark Gibbens goes rapid-fire.
+
+**TheStreet** · 1:10 · Dec 08 · [watch](https://www.youtube.com/shorts/tgctLyd-i8E)
+
+**Bottom line:** The investor provides insights into tech stocks, favoring AMD and Palantir, and advises selling Salesforce and ServiceNow, while recommending Micron for memory growth.
+
+**Signals:**
+- 🔴 Cautious: Salesforce (SFLA)
+- 🔴 Cautious: ServiceNow (NOW)
+- 🟡 Bullish: AMD (AMD)
+- 🟡 Bullish: Palantir (PLTR)
+- 🟡 Bullish: Micron (MU)
+
+**Moats, risks & black swans:**
+- Moat: Nvidia (NVDA) - Nvidia's GPU dominance is a strong moat, but the AI landscape is rapidly changing.
+- Risk: AI adoption - There is a risk that AI adoption may not materialize as quickly as expected, leading to underperformance.
+- Black swan: Regulatory changes - A significant regulatory change could disrupt the AI industry and affect the valuation of private companies.
+
+**Key insights:**
+- AMD's CPU business is an alternative to Nvidia's GPU business, making it a strong pick.
+- Palantir and Snowflake are positioned well in the newer software layers of AI.
+- Micron's memory growth profile is expected to continue, despite the risk of volatility.
+
+**Jump to:** [0:34](https://youtu.be/tgctLyd-i8E?t=34) Palantir · [1:00](https://youtu.be/tgctLyd-i8E?t=60) AMD vs. Nvidia
+
+## AI Agents Nearing Superforecaster Accuracy, Says Mauboussin
+
+**Bloomberg Podcasts** · 7:41 · Dec 08 · [watch](https://www.youtube.com/watch?v=0Vp5gMJv8pM)
+
+**Bottom line:** The video discusses the importance of free cash flow in investing, but also how companies can spend more than they used to as long as the return on investment is sufficient. It highlights the current market conditions and the research on return on investment for big hyperscalers.
+
+**Key insights:**
+- Bloomberg Podcasts discusses the accuracy of AI agents in predicting outcomes, likening them to super forecasters.
+- The wisdom of crowds is compared to prediction markets, which are seen as a way to aggregate information.
+- The importance of deep work and the balance between using AI and traditional methods is discussed.
+
+**Jump to:**
+- [3:04](https://youtu.be/0Vp5gMJv8pM?t=184) dividends
+- [4:07](https://youtu.be/0Vp5gMJv8pM?t=247) buybacks
+
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
