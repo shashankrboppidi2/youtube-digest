@@ -952,3 +952,210 @@ _Summary covers the first ~20,000 words of the transcript._
 _Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
 
 _Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
+
+<!-- run 23:20Z -->
+
+## TL;DR
+
+**Most bullish:**
+- NVIDIA — 1 video — The delay in their 10-Q filing is seen as a normal business update, not indicative of corporate misconduct.
+- Micron — 1 video — Undervalued and expected to outperform in current market conditions.
+- Marvell — 1 video — Undervalued and expected to outperform in current market conditions.
+- AMD — 1 video — Undervalued and expected to outperform in current market conditions.
+- JP Morgan — 1 video — Undervalued and expected to outperform in current market conditions.
+
+**Trends:**
+- AI adoption is accelerating, with breaches increasing the need for cybersecurity solutions.
+- Amazon is playing both consumer and tech, with AI infrastructure spending, but CapEx spending is expected to come down.
+- Bank of America is undervalued and has a strong consumer focus.
+- Lennar is the best stock to buy for 2027.
+- Lilly has the biggest competitive advantage.
+
+**Risks & black swans:**
+- Risk: Inflation — Inflation is expected to come down significantly next year.
+- Black swan: NVIDIA — Headlines need to subside and Jensen needs to prove himself again.
+
+**Private & pre-IPO watch:**
+- Anthropic — Valuation: $10 billion, Revenue: $100 million, Growth: 100% YoY, Funding: $100 million in Series B, Upcoming IPO: Q4 2027 (All-In Podcast)
+
+## David Sacks: “There's a very high chance of there actually being a trade war next year.”
+
+**All-In Podcast** · 2:37 · Dec 12 · [watch](https://www.youtube.com/shorts/unSwfBnLDkU)
+
+**Bottom line:** A trade war could start as early as January 2027 if the U.S. Congress tightens chip restrictions, because China may retaliate by cutting off rare‑earth supplies that U.S. manufacturers still depend on.
+
+**Moats, risks & black swans:**
+- **Risk:** U.S. reliance on Chinese rare‑earths for permanent magnets; a cutoff could disrupt automotive and manufacturing supply chains [1:00](https://youtu.be/unSwfBnLDkU?t=60).
+- **Risk:** Potential Chinese retaliation on chips if the “affiliate rule” is enforced after its January 10 2027 deadline [0:45](https://youtu.be/unSwfBnLDkU?t=45).
+
+**Key insights:**
+- The Commerce Department’s “affiliate rule” would extend the Entity List to any affiliate of a blacklisted firm (e.g., Huawei), prompting a strong Chinese response [0:30](https://youtu.be/unSwfBnLDkU?t=30).
+- An informal “Busan” agreement postponed enforcement of the affiliate rule to Jan 10 2027 in exchange for China delaying its own rare‑earth export restrictions [0:55](https://youtu.be/unSwfBnLDkU?t=55).
+- Congress is pushing additional China restrictions in the NDAA; passing them without preserving presidential discretion could trigger a trade war by early 2027 [2:00](https://youtu.be/unSwfBnLDkU?t=120).
+
+**Jump to:** [0:30 Affiliate rule expands Entity List] · [0:55 Busan agreement deadline Jan 10 2027] · [2:00 NDAA restrictions risk trade war]
+
+## Vercel CEO Guillermo Rauch on why Nvidia's open ecosystem matters to America
+
+**Sourcery with Molly O'Shea** · 1:36 · Dec 12 · [watch](https://www.youtube.com/shorts/jiEoXedTLSs)
+
+**Bottom line:**  
+Guillermo Rauch argues that Nvidia’s open‑ecosystem approach—open‑sourcing models and enabling broad developer access—creates a strategic advantage for U.S. AI leaders like Vercel and is likely to shape the next wave of American AI companies.
+
+**Moats, risks & black swans:**  
+- Moat: Nvidia – its open‑source model strategy (e.g., Nemotron) builds a developer ecosystem that lowers entry barriers and drives widespread adoption, giving it a durable competitive edge over more closed competitors. [0:00](https://youtu.be/jiEoXedTLSs?t=0)  
+- Risk: Vercel – reliance on an open ecosystem means its success is tied to the health of the broader AI model community; any shift toward closed, proprietary models could limit Vercel’s growth. [0:45](https://youtu.be/jiEoXedTLSs?t=45)
+
+**Key insights:**  
+- Nvidia’s philosophy of “never trying to own the full pie” contrasts with vertically integrated rivals and encourages a proliferating market of AI‑enabled services. [0:10](https://youtu.be/jiEoXedTLSs?t=10)  
+- Open‑sourced models like Nemotron are intended to keep AI costs low and customizable, supporting Vercel’s mission to let customers “own their intelligence.” [0:30](https://youtu.be/jiEoXedTLSs?t=30)  
+- The speaker predicts that the next generation of major American tech firms will emerge from open ecosystems rather than proprietary stacks. [1:00](https://youtu.be/jiEoXedTLSs?t=60)
+
+**Jump to:**  
+[0:10](https://youtu.be/jiEoXedTLSs?t=10) Nvidia’s ecosystem strategy · [0:30](https://youtu.be/jiEoXedTLSs?t=30) Low‑cost, modifiable AI models · [1:00](https://youtu.be/jiEoXedTLSs?t=60) Future U.S. AI companies built on open ecosystems
+
+## Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk
+
+**All-In Podcast** · 1:24:23 · Dec 12 · [watch](https://www.youtube.com/watch?v=6wnC6cTiHW0)
+
+**Bottom line:** The All-In Podcast video covers the AI industry, private companies, and regulatory concerns, highlighting the potential for open-source AI to gain market share and the risks of regulatory capture by companies like Anthropic. Investors should be cautious of the regulatory environment and the potential for a recession, which could impact AI companies' balance sheets.
+
+**Moats, risks & black swans:**
+- Moat: Anthropic — claims regulatory capture gives it disproportionate influence over AI policy, enabling it to shape rules that favor its own offerings.
+- Risk: Anthropic — heavy spending on lobbying could backfire if regulations become too restrictive.
+- Risk: Anthropic — labeled “most dangerous AI company” in a “misanthropic statement” signed by AI safety leaders, indicating concerns over recursive self-improvement and weakened safety pledges.
+- Risk: Anthropic — aggressive stance on regulatory capture could lead to a broader regulatory sweep, potentially affecting startups and smaller labs, as they are defined as frontier companies.
+- Black Swan: If Anthropic's regulatory push is adopted, it could force startups to relocate to countries like the UAE or Singapore, disrupting the US market.
+- Risk: Anthropic's proposed definition of a "frontier model" is based on outdated standards from 2023, which have since been surpassed by more advanced models.
+
+**Key insights:**
+- Anthropic's proposed legislation defines a "frontier model" as any developer working on a model trained on 10 to the 25th flops with $500 million in revenue, which is significantly lower than the current standards used by California and New York.
+- The AI industry is rapidly scaling up, with models like GPT-Astra reaching 10 to the 27th flops, indicating that the definition of "frontier" is continuously evolving.
+- If Anthropic's regulatory push is adopted, it could force startups to relocate to countries like the UAE or Singapore, disrupting the US market.
+- Credit spreads are blowing out, indicating that investors are becoming more cautious about the economy.
+- SpaceX is the only fully financed company in the AI sector, and it is seen as a backstop for other companies in need of compute resources.
+
+**Jump to:** 18:20 · 19:21
+
+## How Ollama Stays Lean While Serving 10 Million Developers
+
+**Y Combinator** · 23:49 · Dec 08 · [watch](https://www.youtube.com/watch?v=kVrbqGu1NQM)
+
+**Bottom line:** Diana, a Y Combinator partner, highlights Ollama's success as a lean company with 16 people supporting 10 million developers, emphasizing its rapid growth and strong community backing in the open-source AI models market.
+
+**Signals:**
+- 🟢 Bullish on NVIDIA (NVDA) — Diana, YC partner — [RTX Spark collaboration and NVIDIA's leadership in AI hardware]
+
+**Moats, risks & black swans:**
+- Moat: Ollama's competitive advantage is its ability to simplify the process of running AI models locally and in the cloud, making it accessible to a wider range of developers and businesses
+- Risk: Ollama faces risks from potential regulatory changes or increased competition in the open-source AI models market
+- Black swan: AI models becoming too powerful and causing significant societal issues
+
+**Key insights:**
+- AI models are gaining traction and adoption, with significant growth in the number of models available and their effectiveness in handling agentic workloads and coding tasks
+- Ollama's growth trajectory and its ability to support 10 million developers with a lean team of 16 people is a testament to the power of AI in simplifying complex tasks and enabling more efficient business models
+- The unified memory architecture presents a huge opportunity for software development
+
+**Jump to:**
+[15:15](https://youtu.be/kVrbqGu1NQM?t=915) AI · [19:19](https://youtu.be/kVrbqGu1NQM?t=1159) AI · [22:22](https://youtu.be/kVrbqGu1NQM?t=1342) AI
+
+## Microsoft's Amy Hood on Making AI Spending Count
+
+**Goldman Sachs** · 18:17 · Dec 08 · [watch](https://www.youtube.com/watch?v=rE4B-oYXUPI)
+
+**Bottom line:** Microsoft's Amy Hood discussed how Microsoft's enduring software moats are built on a complete platform, including work intelligence (M365), and the importance of supporting multiple model strategies to ensure broad economic benefits.
+
+**Moats, risks & black swans:**
+- Moat: Microsoft's complete platform and trust in IP. [3:07](https://youtu.be/rE4B-oYXUPI?t=187)
+- Risk: Diversification of models and open source models. [6:19](https://youtu.be/rE4B-oYXUPI?t=379)
+- Black swan: Unexpected regulatory changes impacting IP protection. [9:29](https://youtu.be/rE4B-oYXUPI?t=569)
+
+**Key insights:**
+- Microsoft is diversifying its model support to include both frontier and open source models. [6:19](https://youtu.be/rE4B-oYXUPI?t=379)
+- Efficiency improvements across the stack, including reducing doc to live times, are key to driving revenue faster. [7:23](https://youtu.be/rE4B-oYXUPI?t=443)
+- Microsoft is investing in diversifying its semiconductor supply chain to ensure price and performance. [10:32](https://youtu.be/rE4B-oYXUPI?t=632)
+- The company is exploring usage-based pricing models like Copilot and Cowork to improve efficiency and predictability. [12:34](https://youtu.be/rE4B-oYXUPI?t=754)
+- Microsoft is re-segmenting its business to better reflect the integration of coding, security, and knowledge work. [14:40](https://youtu.be/rE4B-oYXUPI?t=880)
+
+**Jump to:**
+[11:33](https://youtu.be/rE4B-oYXUPI?t=693) · [13:38](https://youtu.be/rE4B-oYXUPI?t=818) · [15:42](https://youtu.be/rE4B-oYXUPI?t=942)
+
+## Asia’s $16 Trillion Investment Boom
+
+**Morgan Stanley** · 5:06 · Dec 08 · [watch](https://www.youtube.com/watch?v=r8CpAKRu3BM)
+
+**Bottom line:** The video provides a comprehensive overview of Asia's investment boom, highlighting the significant increase in capital spending across various sectors, which could reshape the region's growth trajectory through 2030.
+
+**Moats, risks & black swans:**
+- Moat: Industrial capacity and energy investments, [3:03](https://youtu.be/r8CpAKRu3BM?t=183)
+- Risk: Combination of higher oil prices, interest rate increases, and reduced AI investment, [4:04](https://youtu.be/r8CpAKRu3BM?t=244)
+- Black swan: Geopolitical and trade tensions leading to higher tariffs or non-tariff barriers, [5:04](https://youtu.be/r8CpAKRu3BM?t=304)
+
+**Key insights:**
+- Asia's investment boom is driven by geopolitical, technological, and industrial policy factors, [0:00](https://youtu.be/r8CpAKRu3BM?t=0)
+- The investment boom is structural and less susceptible to cyclical headwinds, [3:03](https://youtu.be/r8CpAKRu3BM?t=183)
+- Corporate balance sheets remain healthy, making businesses less sensitive to higher interest rates, [3:03](https://youtu.be/r8CpAKRu3BM?t=183)
+- Asia's share of global exports could increase to around 40% by 2030, [3:03](https://youtu.be/r8CpAKRu3BM?t=183)
+
+**Jump to:**
+- [3:03](https://youtu.be/r8CpAKRu3BM?t=183) Industrial capacity and energy investments
+- [4:04](https://youtu.be/r8CpAKRu3BM?t=244) Combination of higher oil prices, interest rate increases, and reduced AI investment
+- [5:04](https://youtu.be/r8CpAKRu3BM?t=304) Geopolitical and trade tensions leading to higher tariffs or non-tariff barriers
+
+## NVIDIA's 10-Q Delay Is Not The Next Enron | Fox Business Making Money
+
+**Ben Pouladian ** · 2:03 · Dec 08 · [watch](https://www.youtube.com/watch?v=4Q_eymnqdIQ)
+
+**Bottom line:** Ben Pouladian, a tech industry insider, provides insight into the recent Nvidia 10-Q delay, clarifying it as a normal business update rather than a sign of corporate misconduct.
+
+**Moats, risks & black swans:**
+- Moat: Nvidia (NVDA), [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) the company has a strong moat in GPU technology and market leadership, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) but risks include regulatory scrutiny and competition from open-source models.
+- Risk: Regulatory scrutiny, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) including potential investigations, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) which could impact Nvidia's stock and business operations.
+- Black swan: Nvidia could face a significant regulatory penalty, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) potentially leading to a stock price drop and operational disruptions.
+
+**Key insights:**
+- The Nvidia 10-Q delay is a normal business update, not indicative of corporate misconduct, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) [2:03](https://youtu.be/4Q_eymnqdIQ?t=123)
+- The delay is due to the need to update their 10 Q to reflect new material risks, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) including the congressional hearings and governance changes.
+- The fundamental business of Nvidia remains strong, despite the delay, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) [2:03](https://youtu.be/4Q_eymnqdIQ?t=123)
+- The delay could be seen as a positive signal, as it indicates the company is taking the necessary time to ensure all updates are accurate and up-to-date. [2:03](https://youtu.be/4Q_eymnqdIQ?t=123)
+
+**Jump to:** [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) Jensen's appearance, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) the delay of the 10 Q, [2:03](https://youtu.be/4Q_eymnqdIQ?t=123) the need for regulatory updates.
+
+## Sell Nvidia? Buy These 6 Stocks For 2027 Instead
+
+**TheStreet** · 21:05 · Dec 08 · [watch](https://www.youtube.com/watch?v=9SWFh_uh79Q)
+
+**Bottom line:** The video suggests that investors should focus on stocks like Micron, Marvell, AMD, and JP Morgan for 2027, as they are undervalued and expected to outperform in the current market conditions.
+
+**Signals:**
+- 🟢 Bullish on Micron
+- 🟢 Bullish on Marvell
+- 🟢 Bullish on AMD
+- 🟢 Bullish on JP Morgan
+
+**Moats, risks & black swans:**
+- Moat: NVIDIA — Chips going to China is a potential headwind, with uncertain legal and ethical implications
+- Risk: Inflation — Inflation is expected to come down significantly next year
+- Black swan: NVIDIA — Headlines need to subside and Jensen needs to prove himself again
+
+**Key insights:**
+- AI adoption is accelerating, with breaches increasing the need for cybersecurity solutions
+- Amazon is playing both consumer and tech, with AI infrastructure spending, but CapEx spending is expected to come down
+- Bank of America is undervalued and has a strong consumer focus
+- Lennar is the best stock to buy for 2027
+- Lilly has the biggest competitive advantage
+
+**Jump to:** [12:11](https://youtu.be/9SWFh_uh79Q?t=731) NVIDIA · [13:12](https://youtu.be/9SWFh_uh79Q?t=792) Inflation · [16:15](https://youtu.be/9SWFh_uh79Q?t=975) Tech stocks that have taken a hit
+
+## No transcript available
+
+- [Goldman Sachs’ George Lee says AI demand far outstrips supply and the question is for how long](https://www.youtube.com/shorts/gVyq0vmFICI) — Goldman Sachs
+- [Goldman Sachs' Tim Ingrassia says this year reminded us scale matters, regardless of AI](https://www.youtube.com/shorts/cGCBMeJnC1s) — Goldman Sachs
+- [GS' Tim Ingrassia on how a handful of companies are driving government-level spending on AI](https://www.youtube.com/shorts/P651g7V8oH4) — Goldman Sachs
+- [Goldman Sachs' Tim Ingrassia says investing in the future is key to valuation](https://www.youtube.com/shorts/hNa3gEnqgrs) — Goldman Sachs
+- [LAUNCH Accelerator 37 Public Demo Day](https://www.youtube.com/watch?v=-ulmfn-px-g) — This Week in Startups
+- [GS' Anshul Sehgal on why AI capex is considered the most important direction-indicator of the market](https://www.youtube.com/shorts/-_6wywPbZVI) — Goldman Sachs
+
+_Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
+
+_Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
