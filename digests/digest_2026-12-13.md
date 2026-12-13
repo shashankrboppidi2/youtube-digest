@@ -103,3 +103,15 @@ _Summaries by openai/gpt-oss-120b (open-source models)._
 
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
+
+<!-- run 23:04Z -->
+
+## Skipped as off-topic
+
+- [Israel’s New Government Faces Netanyahu Protests](https://www.youtube.com/watch?v=7G6hgC3D0nw) — Bloomberg Podcasts
+
+## No transcript available
+
+- [BCI & Other Form Factors](https://www.youtube.com/shorts/BdHPMHDa7XE) — Morgan Stanley
+
+_Summaries by openai/gpt-oss-120b (open-source models)._
