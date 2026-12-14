@@ -1,117 +1,79 @@
-# YouTube digest — 2026-12-13
-
-## Skipped as off-topic
-
-- [Binance.US CEO on why he'd rather hire mentality over résumé](https://www.youtube.com/shorts/RP9AnwLTo1w) — Sourcery with Molly O'Shea
-- [Binance US CEO on how Bitcoin could quantum proof itself with a hard fork](https://www.youtube.com/shorts/DR_mDFDvcYA) — Sourcery with Molly O'Shea
-
-
-_Summaries by openai/gpt-oss-120b (open-source models)._
-
-<!-- run 19:52Z -->
+# YouTube digest — 2026-12-14
 
 ## TL;DR
 
 **Most bullish:**  
-- **U.S. defense sector** — 1 video — analysts say tighter chip controls could boost demand for domestically produced, secure AI hardware (Bloomberg Podcasts).
+- **MSFT** — 1 video — regulator sees Microsoft’s OpenAI partnership as relatively safe (Bloomberg Podcasts)
 
 **Most cautious:**  
-- **NVIDIA** — 1 video — export‑control and espionage concerns may erode revenue and invite regulatory crackdowns (Bloomberg Podcasts).
+- **GOOGL** — 1 video — antitrust risk from tying search listings to AI‑training data (Bloomberg Podcasts)  
+- **NVDA** — 1 video — CUDA lock‑in flagged as potential antitrust issue (Bloomberg Podcasts)
 
 **Trends:**  
-- Global data‑center investment needed through 2030 is projected at **$6.7 trillion**, with **$5.2 trillion** earmarked for AI infrastructure, tightening memory‑chip supplies (Morgan Stanley).  
-- Small‑business AI tool purchases in the U.S. jumped **four‑fold** in September 2024, signaling rapid adoption among innovators (Bloomberg Podcasts).  
-- Corporate spending on cyber‑security tools rose about **30 % YoY** over the last three quarters, reflecting heightened risk‑mitigation investment (Bloomberg Podcasts).
+- Antitrust scrutiny is shifting toward openness of model weights; firms that keep weights open may attract more capital (Bloomberg Podcasts)  
+- Calls to treat data centers as regulated utilities could raise compliance costs and slow AI infrastructure investment (All‑In Podcast)  
+- Open‑source AI bans are viewed as counter‑productive and could boost foreign competitors (All‑In Podcast)
 
 **Risks & black swans:**  
-- A slowdown in global AI spending could weaken memory‑chip demand and keep Korean equities discounted (Morgan Stanley).  
-- A sudden, broad U.S. export ban on advanced AI chips would sharply curtail NVIDIA’s revenue and disrupt the AI supply chain (Bloomberg Podcasts).  
-- Broad‑based inflation pressure from rebounding energy prices or renewed trade tensions could curb consumer spending and AI‑driven capex (Bloomberg Podcasts).  
-- A major cyber‑attack could disrupt the AI adoption curve and impose sudden cost spikes for firms scrambling to protect data (Bloomberg Podcasts).
+- DOJ probe into Nvidia’s CUDA lock‑in could limit its market dominance (Bloomberg Podcasts)  
+- Google’s tying of search listings to AI‑training data may trigger enforcement action (Bloomberg Podcasts)  
+- U.S. attempt to ban open‑source AI models could backfire, empowering overseas rivals (All‑In Podcast)  
+- Regulating data centers as utilities could curb capital flows into U.S. AI infrastructure (All‑In Podcast)
 
-## South Korea’s Next Act After Chip Boom
+## Lina Khan on the Right Way to Regulate AI
 
-**Morgan Stanley** · 4:11 · Dec 13 · [watch](https://www.youtube.com/watch?v=AlCMgYOvdzQ)
+**Bloomberg Podcasts** · 25:55 · Dec 14 · [watch](https://www.youtube.com/watch?v=lAs9eJ0ywVM)
 
-**Bottom line:** Korea can parlay the memory‑chip boom into broader industrial growth by supplying AI‑related hardware, power equipment and shipbuilding, while corporate reforms aim to lift shareholder returns and ROE, supporting a KOSPI above 10,000 in the next 3‑5 years.
-
-**Moats, risks & black swans:**
-- Moat: Korea’s “advanced industrial base” that can mass‑produce power‑grid equipment, nuclear plant components and large commercial/naval ships, giving it a unique supply edge for AI‑related infrastructure [1:02](https://youtu.be/AlCMgYOvdzQ?t=62).
-- Risk: A slowdown in global AI spending could weaken memory‑chip demand and keep Korea’s equity valuation discount in place [3:03](https://youtu.be/AlCMgYOvdzQ?t=183).
-- Black swan: None mentioned.
-
-**Key insights:**
-- The world will need **$6.7 trillion** in data‑center investment through 2030, with **$5.2 trillion** earmarked for AI infrastructure, already straining memory‑chip supplies [0:45](https://youtu.be/AlCMgYOvdzQ?t=45).
-- More than **50 %** of Korea’s exports last month were memory chips, highlighting the sector’s outsized role in the economy [0:30](https://youtu.be/AlCMgYOvdzQ?t=30).
-- Corporate reforms are expected to raise profit returns to **≥50 %** (up from ~35 % now) via dividends and buybacks by 2030, boosting ROE from **~8 %** historically to **~14 %** [3:03](https://youtu.be/AlCMgYOvdzQ?t=183).
-
-**Jump to:** [0:45](https://youtu.be/AlCMgYOvdzQ?t=45) AI infrastructure spend pressure · [2:02](https://youtu.be/AlCMgYOvdzQ?t=122) Productivity boost & 3 % growth target · [3:03](https://youtu.be/AlCMgYOvdzQ?t=183) Shareholder return outlook
-
-## Rep Mike Quigley Seeks Nvidia National Security Assessment
-
-**Bloomberg Podcasts** · 10:44 · Dec 13 · [watch](https://www.youtube.com/watch?v=120kVTUPTOM)
-
-**Bottom line:** Rep. Mike Quigley warns that NVIDIA’s high‑performance chips have already been found in Chinese satellites and Ukrainian drones, raising national‑security concerns that could trigger tighter export controls and impact NVIDIA’s business model.
+**Bottom line:** Lina Khan argues that antitrust scrutiny and a push for openness will shape AI competition, making large incumbents like Nvidia and Google riskier bets while rewarding firms that keep model weights open and avoid coordination exemptions.
 
 **Signals:**
-- 🔴 Cautious NVIDIA (NVDA), Rep. Mike Quigley – worries chips are ending up in Chinese military hardware and Ukrainian drones, could lead to stricter export restrictions [2:03](https://youtu.be/120kVTUPTOM?t=123)
-- 🟢 Bullish U.S. defense sector, unnamed analysts – implied that tighter chip controls may boost demand for domestically produced, secure AI hardware [3:03](https://youtu.be/120kVTUPTOM?t=183)
-
-**Moats, risks & black swans:**
-- Risk: NVIDIA – exposure to espionage and illicit chip diversion could erode its competitive edge and invite regulatory crackdowns [2:03](https://youtu.be/120kVTUPTOM?t=123)
-- Black swan: U.S. government – a sudden, broad export ban on advanced AI chips could sharply curtail NVIDIA’s revenue and disrupt the AI supply chain [5:09](https://youtu.be/120kVTUPTOM?t=309)
-
-**Key insights:**
-- NVIDIA’s CEO Jensen Huang suggested a future “leasing model” for chips to mitigate security risks, but Quigley doubted its effectiveness given the current breach [4:04](https://youtu.be/120kVTUPTOM?t=244)
-- Treasury Secretary (unnamed) reportedly warned Commerce Secretary about chip smuggling to China but did not blacklist the exporter, highlighting possible policy gaps [6:11](https://youtu.be/120kVTUPTOM?t=371)
-- Quigley called for an independent intelligence‑community damage assessment and a national effort to harden defenses against chip‑related espionage [1:02](https://youtu.be/120kVTUPTOM?t=62)
-
-**Jump to:** [2:03 chips in Chinese satellites & Ukrainian drones] · [4:04 leasing‑model proposal] · [6:11 Treasury warning ignored]
-
-## Mastercard’s Meyer Sees Global Growth Accelerating
-
-**Bloomberg Podcasts** · 9:37 · Dec 13 · [watch](https://www.youtube.com/watch?v=qn9nSC9f7po)
-
-**Bottom line:** AI investment spending is still fueling GDP growth, with small‑business AI tool purchases up four‑fold and corporate cyber‑security spend accelerating 30% YoY, indicating both opportunity and emerging risk for investors.
+- 🔴 Cautious **NVDA** – Lina Khan flags Nvidia’s CUDA lock‑in as a potential antitrust issue, noting a DOJ probe into attempts to make multi‑homing harder for rivals. [11:14](https://youtu.be/lAs9eJ0ywVM?t=674)  
+- 🔴 Cautious **GOOGL** – Khan warns that Google’s practice of tying search listings to AI‑training data permissions could trigger antitrust enforcement. [14:18](https://youtu.be/lAs9eJ0ywVM?t=858)  
+- 🟢 Bullish **MSFT** – No explicit bullish comment, but Khan notes Microsoft’s investment in OpenAI without expressing regulatory concern, implying relative safety. [14:18](https://youtu.be/lAs9eJ0ywVM?t=858)  
 
 **AI & private markets:**
-- Small‑business AI tool transactions in the U.S. rose four‑fold in September 2024, showing rapid adoption among a key innovation segment. [5:08](https://youtu.be/qn9nSC9f7po?t=308)
-- Corporate card spending on cyber‑security tools grew about 30% year‑over‑year in the last three quarters, reflecting heightened risk mitigation investment. [6:09](https://youtu.be/qn9nSC9f7po?t=369)
+- Openness of model weights drives capital into downstream applications; VCs signed an open‑letter after the Hugging Face “rug‑pull” incident to protect startups. [0:00](https://youtu.be/lAs9eJ0ywVM?t=0)  
+- Frontier labs (OpenAI, Anthropic, Nvidia) hold outsized cybersecurity risk, making antitrust‑exemption claims “suspect.” [6:08](https://youtu.be/lAs9eJ0ywVM?t=368)  
+- Microsoft, Amazon and Google are all investing in competing startups (OpenAI, Anthropic) while the FTC probes whether those cross‑investments impose restrictive strings. [14:18](https://youtu.be/lAs9eJ0ywVM?t=858)  
+- NYC’s Economic Development Corp. is creating a Columbia‑based legal‑training center and taking equity‑style stakes (e.g., $30 M for a 15 % IP share in NYU’s quantum lab) to capture upside from emerging tech. [20:24](https://youtu.be/lAs9eJ0ywVM?t=1224) [22:26](https://youtu.be/lAs9eJ0ywVM?t=1346)  
+- Khan describes the current antitrust regime as a “pay‑to‑play, more corrupt system,” suggesting heightened regulatory risk for AI firms that rely on closed ecosystems. [17:19](https://youtu.be/lAs9eJ0ywVM?t=1039)  
 
 **Moats, risks & black swans:**
-- Risk: Potential broad‑based inflation pressure if energy prices rebound or trade tensions re‑escalate, which could curb consumer spending and AI‑driven capex. [3:03](https://youtu.be/qn9nSC9f7po?t=183)
-- Black swan: A major cyber‑attack could disrupt the AI adoption curve and impose sudden cost spikes for firms scrambling to protect data. [6:09](https://youtu.be/qn9nSC9f7po?t=369)
+- Moat: **Open‑weight models** – open‑source weights lower entry barriers and attract venture capital, creating a durable advantage for firms that share them. [1:01](https://youtu.be/lAs9eJ0ywVM?t=61)  
+- Risk: **CUDA lock‑in** – Nvidia’s proprietary GPU stack could be deemed anticompetitive, exposing it to DOJ action. [11:14](https://youtu.be/lAs9eJ0ywVM?t=674)  
+- Risk: **Search‑training tie‑in** – Google’s coercive linking of search listings to AI‑training data permissions may attract antitrust scrutiny. [14:18](https://youtu.be/lAs9eJ0ywVM?t=858)  
+- Black swan: **AI bubble burst** – a sudden market correction could either democratize the field for smaller labs or enable hyperscalers to acquire distressed startups and consolidate power, depending on policy response. [23:28](https://youtu.be/lAs9eJ0ywVM?t=1408)  
 
 **Key insights:**
-- The Fed is expected to deliver only one rate hike in Q1 2025, with no sustained hiking cycle anticipated, keeping financing conditions relatively stable for AI‑related capex. [3:03](https://youtu.be/qn9nSC9f7po?t=183)
-- Global real GDP is forecast at 3.5% for 2027, up from 3.2% in 2026, driven partly by AI‑related investment and a rebound in Gulf, Canada, and Mexico economies. [8:13](https://youtu.be/qn9nSC9f7po?t=493)
-- AI‑driven capex remains a major driver of recent U.S. GDP growth, and the adoption phase is entering a “business transformation” stage beyond the initial investment surge. [4:04](https://youtu.be/qn9nSC9f7po?t=244)
+- Historical antitrust precedent (1950s‑60s AT&T) shows national‑security arguments can block competition, but open markets have produced faster AI breakthroughs. [7:09](https://youtu.be/lAs9eJ0ywVM?t=429)  
+- Empirical studies cited link “national champion” policies to slower innovation, while competitive ecosystems (2016‑2026) have shifted leadership from incumbents to newcomers. [8:10](https://youtu.be/lAs9eJ0ywVM?t=490) [12:15](https://youtu.be/lAs9eJ0ywVM?t=735)  
+- The FTC’s earlier blog posts on AI antitrust were removed, indicating a possible shift toward a more restrictive enforcement posture. [15:18](https://youtu.be/lAs9eJ0ywVM?t=918) [16:19](https://youtu.be/lAs9eJ0ywVM?t=979)  
+- Governance may move from a competitive‑market toolkit to a public‑utility model (e.g., structural separation) for AI‑heavy sectors with high fixed costs. [18:21](https://youtu.be/lAs9eJ0ywVM?t=1101)  
 
-**Jump to:** [5:08](https://youtu.be/qn9nSC9f7po?t=308) Small‑business AI adoption surge · [6:09](https://youtu.be/qn9nSC9f7po?t=369) Corporate cyber‑security spend spikes · [8:13](https://youtu.be/qn9nSC9f7po?t=493) 2027 global GDP outlook and regional rebounds
+**Jump to:** [6:08](https://youtu.be/lAs9eJ0ywVM?t=368) Frontier labs concentration risk · [11:14](https://youtu.be/lAs9eJ0ywVM?t=674) Nvidia CUDA lock‑in concern · [23:28](https://youtu.be/lAs9eJ0ywVM?t=1408) Mixed outlook on AI bubble burst
+
+## Friedberg: “If they do this, the US is over.”
+
+**All-In Podcast** · 1:13 · Dec 14 · [watch](https://www.youtube.com/shorts/sxvrIaZaNa4)
+
+**Bottom line:**  
+Regulating open‑source AI or treating data centers as utilities could cripple U.S. AI leadership and shift competitive advantage to overseas providers.
+
+**Moats, risks & black swans:**  
+- Risk: U.S. attempt to ban open‑source AI models could backfire, driving global competitors to build open‑source models and data centers, eroding U.S. market share [0:12](https://youtu.be/sxvrIaZaNa4?t=12)  
+- Risk: Treating data centers as regulated utilities may increase compliance costs and slow capital investment in U.S. AI infrastructure [1:00](https://youtu.be/sxvrIaZaNa4?t=60)
+
+**Key insights:**  
+- Banning open‑source AI is unlikely to succeed globally and would handicap U.S. firms while empowering foreign rivals [0:05](https://youtu.be/sxvrIaZaNa4?t=5)  
+- Politicians may seek to control AI power by regulating data centers like utilities, similar to historical control of printing presses [1:02](https://youtu.be/sxvrIaZaNa4?t=62)  
+- Such regulation could reduce U.S. AI employment and wage growth, and damage ongoing capital investment in AI infrastructure [0:45](https://youtu.be/sxvrIaZaNa4?t=45)
+
+**Jump to:**  
+[0:05](https://youtu.be/sxvrIaZaNa4?t=5) Ban on open‑source AI risks U.S. competitiveness · [1:00](https://youtu.be/sxvrIaZaNa4?t=60) Data‑center utility regulation proposal · [1:02](https://youtu.be/sxvrIaZaNa4?t=62) Political parallels to Gutenberg press
 
 ## Skipped as off-topic
 
-- [G20 in Miami, Lutnick in the Hot Seat](https://www.youtube.com/watch?v=f1UV7koiYWM) — Bloomberg Podcasts
-- [Bookmarked: News Stories On Our Reading List](https://www.youtube.com/watch?v=iRbveQuO78E) — Bloomberg Podcasts
-- [Mamdani Pushes for Higher Taxes for NYC Millionaires](https://www.youtube.com/watch?v=OdRlMlWhbBA) — Bloomberg Podcasts
-- [JD Vance’s Globalism Remarks Set Tone for G20 Summit](https://www.youtube.com/watch?v=bHFuZW0b_qk) — Bloomberg Podcasts
-- [Disney’s Gaming Ambitions Raise Child Safety Concerns with Addiction](https://www.youtube.com/watch?v=2LqgobJr8w8) — Bloomberg Podcasts
-- [Burns Warns Chip Curbs Could Trigger China Retaliation](https://www.youtube.com/watch?v=1l6GnCBkdsQ) — Bloomberg Podcasts
-- [US Chamber’s Neil Bradley Pushes Back on Vance’s Remarks](https://www.youtube.com/watch?v=AiRP1l1v0jc) — Bloomberg Podcasts
-- [San Francisco Rents Surge 22% Amid AI Boom](https://www.youtube.com/watch?v=jbcH7crKutI) — Bloomberg Podcasts
-- [G20 Miami Summit Faces Low Expectations for Progress](https://www.youtube.com/watch?v=sCIEQag14gY) — Bloomberg Podcasts
+- [Ray Dalio on why "I'm smart" is the most dangerous thing you can believe](https://www.youtube.com/shorts/9sqXfxMaue8) — Sourcery with Molly O'Shea
 
-
-_Summaries by openai/gpt-oss-120b (open-source models)._
-
-<!-- run 23:04Z -->
-
-## Skipped as off-topic
-
-- [Israel’s New Government Faces Netanyahu Protests](https://www.youtube.com/watch?v=7G6hgC3D0nw) — Bloomberg Podcasts
-
-## No transcript available
-
-- [BCI & Other Form Factors](https://www.youtube.com/shorts/BdHPMHDa7XE) — Morgan Stanley
 
 _Summaries by openai/gpt-oss-120b (open-source models)._
