@@ -746,3 +746,209 @@ _Summary covers the first ~20,000 words of the transcript._
 _Problems this run: openai/gpt-oss-120b hit its free-tier limit, so later summaries are by qwen2.5:3b_
 
 _Summaries by openai/gpt-oss-120b and qwen2.5:3b (open-source models)._
+
+<!-- run 15:55Z -->
+
+## TL;DR
+
+**Most bullish:**  
+- **Nvidia** — 2 videos — strong GPU demand and software layer (Dynamo) improving inference utilization; partnership with Palantir shows “infinite demand” (Ben Pouladian, TechSurge)  
+- **Apple** — 1 video — locking in U.S.‑made Micron memory to secure supply and protect margins (Bloomberg Podcasts)  
+- **Cyera** — 1 video — $1 B Series round at >$20 B valuation; board with IPO‑ready executives; rapid AI‑driven cyber‑security spend (Sourcery)  
+- **Mistral** — 1 video — hybrid licensing and on‑premise control delivering 3× ROI for a client; Europe‑focused open‑weight model gaining traction (Norges Bank)  
+- **Palantir** — 1 video — driving “sovereign AI” revenue through Nvidia supply‑chain optimization (Ben Pouladian)  
+
+**Most cautious:**  
+- **Micron** — 1 video — memory price volatility threatens margins for Apple and Micron (Bloomberg Podcasts)  
+- **Closed‑model providers** — 1 video — EU enterprises wary of U.S. data‑access rules (Norges Bank)  
+- **Margin outlook for model providers** — 1 video — token‑price decline vs. rising compute costs compresses profitability (Norges Bank)  
+- **Regulatory environment** — 1 video — EU AI Act adds documentation burden, could slow adoption (Norges Bank)  
+- **Broader cyber‑security spend** — 1 video — past data‑security projects failed; CISOs doubt ROI of new solutions (Sourcery)  
+
+**Trends:**  
+- Sovereign AI adoption is accelerating as enterprises build and fine‑tune proprietary models, highlighted by Palantir‑Nvidia collaboration (Ben Pouladian).  
+- GPU inference inefficiency is prompting interest in specialized ASICs (Groq, Cerebras) and Nvidia’s software orchestration to capture decode‑phase workloads (TechSurge).  
+- Europe’s open‑weight AI ecosystem (Mistral) is gaining enterprise contracts by offering on‑premise control and lower total‑cost‑of‑ownership (Norges Bank).  
+- Cyber‑security budgets are “insatiable,” with data‑centric AI security startups like Cyera attracting multi‑billion‑dollar valuations (Sourcery).  
+
+**Risks & black swans:**  
+- Memory price spikes could erode Apple’s margins and strain Micron’s pricing power (Bloomberg Podcasts).  
+- EU AI Act compliance costs may slow adoption of both open‑ and closed‑model AI solutions (Norges Bank).  
+- Token‑price declines combined with rising compute costs could compress margins for model providers, limiting profitability (Norges Bank).  
+- A sudden slowdown in cyber‑security spend due to failed pilot projects could hurt valuations of firms like Cyera (Sourcery).  
+
+**Private & pre‑IPO watch:**  
+- **Cyera** — $20 B+ valuation after a $1 B funding round; board includes Frank Slootman (Snowflake) and Stefan Tomlinson (Stripe CFO); targeting enterprise AI‑driven security market (Sourcery).
+
+## Micron, Apple, Enter $8.5B Memory Product Partnership
+
+**Bloomberg Podcasts** · 4:12 · Dec 16 · [watch](https://www.youtube.com/watch?v=jh0L6qMiyu8)
+
+**Bottom line:**  
+Apple is locking in U.S.-made Micron memory to protect against rising component costs and supply bottlenecks, signaling a strategic push for domestic chip sourcing amid higher memory prices.
+
+**Signals:**
+- 🟢 Bullish **Apple** (AAPL), analysts note the company “has been the best performing stock amongst our lot” over the past 12 months despite broader tech sell‑offs, suggesting confidence in its supply‑chain moves [2:03](https://youtu.be/jh0L6qMiyu8?t=123).
+- 🔴 Cautious **Micron** (MU), the discussion of “sharp rise in memory prices” and “gross margin degradation” for Apple implies pressure on Micron’s pricing power [1:00](https://youtu.be/jh0L6qMiyu8?t=60).
+
+**Moats, risks & black swans:**
+- Risk: **Memory price volatility** – rising memory prices could squeeze Apple’s margins and strain Micron’s pricing if supply tightens [1:00](https://youtu.be/jh0L6qMiyu8?t=60).
+- Moat: **Domestic supply advantage** – the U.S.-made Micron‑Apple partnership gives Apple a more secure, politically favored supply chain versus overseas sources [0:45](https://youtu.be/jh0L6qMiyu8?t=45).
+
+**Key insights:**
+- Apple is signing long‑term commitments with Micron to lock in memory supply and avoid “bottlenecks” that could affect component availability [1:00](https://youtu.be/jh0L6qMiyu8?t=60).
+- The partnership is framed as a “made‑in‑U.S.” effort to satisfy U.S. government expectations on domestic chip investment [0:45](https://youtu.be/jh0L6qMiyu8?t=45).
+- Analysts expect higher component costs to cause “gross margin degradation” for Apple in the next quarter, prompting the supply‑security move [1:00](https://youtu.be/jh0L6qMiyu8?t=60).
+
+**Jump to:**  
+[0:45](https://youtu.be/jh0L6qMiyu8?t=45) U.S.-made Micron‑Apple partnership rationale · [1:00](https://youtu.be/jh0L6qMiyu8?t=60) Memory price rise and Apple margin pressure · [2:03](https://youtu.be/jh0L6qMiyu8?t=123) Apple’s relative stock performance versus peers
+
+## Sequoia’s Doug Leone on His Next Monster Company, Cyera at $20B
+
+**Sourcery with Molly O'Shea** · 1:01:25 · Dec 16 · [watch](https://www.youtube.com/watch?v=eWmMNjZKBiI)
+
+**Bottom line:**  
+Doug Leone sees Cyera as the next $20 B‑plus cyber‑security “monster” built on a unified data‑security platform, with strong board talent and rapidly growing enterprise spend on AI‑driven threats.
+
+**Signals**
+- 🟢 Bullish **Cyera** – Doug Leone (Sequoia) – $1 B round at $20 B valuation, board includes Frank Slootman & Stefan Tomlinson, expects valuation “much larger than $20 B” within six months [0:02](https://youtu.be/eWmMNjZKBiI?t=2)  
+- 🟢 Bullish **cyber‑security market** – Doug Leone – describes demand as “insatiable,” budgets are increasing despite “uncontrolled avalanche” of spending [35:39](https://youtu.be/eWmMNjZKBiI?t=2139)  
+- 🟢 Bullish **cyber‑budget growth** – Doug Leone – customers “throwing money at the problem” with no best‑practice standards yet [39:43](https://youtu.be/eWmMNjZKBiI?t=2383)  
+- 🟢 Bullish **board composition** – Doug Leone – Frank Slootman (Snowflake, ServiceNow, Data Domain) and Stefan Tomlinson (Stripe CFO) bring IPO‑ready operational expertise [16:19](https://youtu.be/eWmMNjZKBiI?t=979)  
+- 🟢 Bullish **data‑centric AI security** – Doug Leone – Cyera aims to be “the most valuable private cyber security company” focusing on data & AI as fastest‑growing need [51:53](https://youtu.be/eWmMNjZKBiI?t=3113)  
+- 🟢 Bullish **cyber‑spending** – Doug Leone – companies are increasing budgets despite “avalanche” of spend [35:39](https://youtu.be/eWmMNjZKBiI?t=2139)  
+- 🔴 Cautious **broader cyber‑security spend** – Doug Leone – past data‑security projects failed, CISOs doubt new solutions, ROI proof needed [8:13](https://youtu.be/eWmMNjZKBiI?t=493)  
+- 🔴 Cautious **early‑stage founders with Leone** – board member – Leone is “tough” and may be a difficult coach for first‑time founders [15:19](https://youtu.be/eWmMNjZKBiI?t=919)  
+- 🔴 Cautious **exit environment for cyber startups** – Doug Leone – large acquisitions will target market leaders; cheaper firms may be bought at low valuations, pressuring non‑leaders [48:50](https://youtu.be/eWmMNjZKBiI?t=2930)  
+- 🟡 Mixed **traditional security models** – Doug Leone – attack windows shrink 1,000‑10,000× with AI agents, requiring instant blocking, creating uncertainty for legacy models [31:34](https://youtu.be/eWmMNjZKBiI?t=1894)  
+
+**AI & private markets**
+- Cyera valuation $20 B after two consecutive $1 B rounds; Sequoia and other VCs have collectively put about $1 B into the space [2:05](https://youtu.be/eWmMNjZKBiI?t=125)  
+- Cyera’s TAM described as “$100 B‑$200 B of value” for a unified data‑security platform [26:27](https://youtu.be/eWmMNjZKBiI?t=1587)  
+- AI expands attack surface dramatically, creating demand for “agentic” attacker defenses and data‑security posture management [28:30](https://youtu.be/eWmMNjZKBiI?t=1710)  
+- AI‑driven cyber attacks are democratizing offensive capabilities, lowering barrier for small actors and “teenagers” to launch sophisticated breaches [45:46](https://youtu.be/eWmMNjZKBiI?t=2746)  
+- AI‑powered coding agents accelerate development cycles for cyber firms, increasing market churn [50:53](https://youtu.be/eWmMNjZKBiI?t=3053)  
+
+**Moats, risks & black swans**
+- Moat: Cyera – unified platform correlating agents, identities, data; high switching costs and network effects [40:46](https://youtu.be/eWmMNjZKBiI?t=2446)  
+- Moat: Cyera founders (Yotam & Tamar) – first‑principles thinking, deep cyber‑military background provide durable advantage [12:17](https://youtu.be/eWmMNjZKBiI?t=737)  
+- Risk: Early‑stage cyber firms – market indifference, many customers don’t prioritize data security, “no‑one‑cares” risk [4:08](https://youtu.be/eWmMNjZKBiI?t=248)  
+- Risk: Go‑to‑market execution – founders must build US sales, marketing, finance from scratch, steep learning curve [6:10](https://youtu.be/eWmMNjZKBiI?t=370)  
+- Risk: Key‑rotation complexity – rotating all keys after a breach is “very hard” and can disrupt production [44:46](https://youtu.be/eWmMNjZKBiI?t=2686)  
+- Black swan: Nation‑state actors leveraging AI‑generated tools, turning cyber from niche skill to mass‑accessible threat [45:46](https://youtu.be/eWmMNjZKBiI?t=2746)  
+
+**Key insights**
+- Cyber‑security market consolidation: from ~435 companies (2015‑2023) to a handful of platform leaders, creating high entry barriers for new entrants [3:07](https://youtu.be/eWmMNjZKBiI?t=187)  
+- CISOs manage 200+ problems; data‑security is low‑priority but high‑impact, meaning solutions that prove ROI can win rapid adoption [7:12](https://youtu.be/eWmMNjZKBiI?t=432)  
+- AI‑driven “agentic” attackers shrink detection windows 1,000‑10,000×, forcing a shift to instant blocking and layered security architectures [31:34](https://youtu.be/eWmMNjZKBiI?t=1894)  
+- Hiring advantage: Israeli talent pool (mandatory military service) provides cultural resilience and hard‑core execution compared with US talent pools, influencing founder temperament and scaling speed [13:18](https://youtu.be/eWmMNjZKBiI?t=798)  
+
+**Jump to:**  
+[0:02](https://youtu.be/eWmMNjZKBiI?t=2) bullish on Cyera · [31:34](https://youtu.be/eWmMNjZKBiI?t=1894) AI‑driven attack‑window shrinkage · [35:39](https://youtu.be/eWmMNjZKBiI?t=2139) cyber‑budget growth & spending surge
+
+## NVIDIA Runs on Palantir: Chad Wahlquist on Owning Your AI
+
+**Ben Pouladian ** · 8:19 · Dec 16 · [watch](https://www.youtube.com/watch?v=CpwC4jRNcyc)
+
+**Bottom line:** Enterprises are moving toward “sovereign AI” – building and fine‑tuning their own models on proprietary data – and Palantir’s partnership with Nvidia to optimize Nvidia’s supply chain is presented as a proof point that this approach can create a self‑reinforcing productivity loop.
+
+**Signals:**
+- 🟢 **Bullish PLTR** – Chad Wahlquist says Palantir’s work with Nvidia on supply‑chain optimization and fine‑tuned NeMoTron models is “the biggest driver” of their sovereign‑AI business, implying strong growth potential. [5:03](https://youtu.be/CpwC4jRNcyc?t=303)  
+- 🟢 **Bullish NVDA** – Wahlquist describes Nvidia’s “infinite demand” for GPUs and notes that Nvidia is “dog‑fooding” its own models via Palantir, suggesting continued high GPU utilization. [4:02](https://youtu.be/CpwC4jRNcyc?t=242)  
+
+**AI & private markets:**
+- Open‑weight, sovereign AI demand has “shot up” after Alex Karp’s June CNBC interview, with Fortune‑500 CEOs fearing loss of data moats to closed‑weight providers. [2:01](https://youtu.be/CpwC4jRNcyc?t=121)  
+- Palantir is positioning itself as the “orchestrator of intelligence,” offering deterministic optimizers, solvers and custom LLMs rather than off‑the‑shelf software. [7:04](https://youtu.be/CpwC4jRNcyc?t=424)  
+- No private‑company valuations, funding rounds, or IPO timelines were disclosed.  
+
+**Moats, risks & black swans:**
+- **Moat:** Palantir’s ability to keep enterprise data secure while enabling custom model fine‑tuning is presented as a durable advantage. [6:04](https://youtu.be/CpwC4jRNcyc?t=364)  
+- **Risk:** Closed‑weight models could “homogenize” enterprises, making them vulnerable to competitors that train on the same LLMs. [6:04](https://youtu.be/CpwC4jRNcyc?t=364)  
+- **Black swan:** None mentioned.  
+
+**Key insights:**
+- Enterprises view “token‑maxing” costs as the *least* of their concerns; the primary worry is losing control of proprietary data to external AI providers. [3:01](https://youtu.be/CpwC4jRNcyc?t=181)  
+- A single missing screw in Nvidia’s supply chain can delay a $20 million rack, highlighting the high financial stakes of supply‑chain optimization. [4:02](https://youtu.be/CpwC4jRNcyc?t=242)  
+- Fine‑tuned NeMoTron models running on Palantir create a “learning loop” that improves supply‑chain performance over time, effectively an RSI for Nvidia’s own operations. [5:03](https://youtu.be/CpwC4jRNcyc?t=303)  
+
+**Jump to:**  
+[2:01](https://youtu.be/CpwC4jRNcyc?t=121) Alex Karp warns CEOs about data‑moat loss · [4:02](https://youtu.be/CpwC4jRNcyc?t=242) Nvidia‑Palantir supply‑chain partnership · [5:03](https://youtu.be/CpwC4jRNcyc?t=303) NeMoTron fine‑tuning creates self‑improving loop
+
+## Why GPUs Are Underused in AI Inference: Prefill vs. Decode Explained
+
+**TechSurge: Deep Tech VC Podcast** · 5:08 · Dec 16 · [watch](https://www.youtube.com/watch?v=8ZAs6OevQ8A)
+
+**Bottom line:**  
+Splitting inference into prefill (compute‑heavy) and decode (memory‑bandwidth‑heavy) reveals that current GPUs are mismatched to each phase, creating an opening for specialized ASICs and for Nvidia’s software orchestration layer to capture more efficient workloads.
+
+**Signals:**
+- 🟢 Bullish **Nvidia** – Nvidia’s Dynamo software layer can orchestrate GPUs across prefill and decode, improving utilization and giving Nvidia a competitive edge in the inference market [4:05](https://youtu.be/8ZAs6OevQ8A?t=245).
+- 🟡 Mixed **Groq** – Groq’s SRAM‑based ASICs excel at decode‑phase memory bandwidth, positioning them as a niche challenger to GPUs, but they remain early‑stage and unproven at scale [5:06](https://youtu.be/8ZAs6OevQ8A?t=306).
+- 🟡 Mixed **Cerebras** – Cerebras’ high‑bandwidth on‑chip memory also targets decode workloads, offering a potential alternative to GPUs, yet the company’s commercial traction is still limited [5:06](https://youtu.be/8ZAs6OevQ8A?t=306).
+
+**AI & private markets:**
+- Nvidia’s observation that GPUs are “compute‑heavy in prefill, memory‑heavy in decode” suggests a shift in AI‑inference spending toward heterogeneous hardware solutions [3:05](https://youtu.be/8ZAs6OevQ8A?t=185).
+- Groq and Cerebras, founded before the transformer boom, have built ASICs with large SRAM caches that are “really good at decode” and can outperform GPUs on that phase, indicating possible upside for private‑market valuations if decode demand grows [5:06](https://youtu.be/8ZAs6OevQ8A?t=306).
+
+**Moats, risks & black swans:**
+- Moat: Nvidia’s Dynamo software layer provides system‑level orchestration that can lock customers into Nvidia’s GPU ecosystem for both phases of inference [4:05](https://youtu.be/8ZAs6OevQ8A?t=245).
+- Risk: The cost of high‑bandwidth memory (HBM) is “very expensive … getting more expensive by the day,” which could erode GPU margins if decode workloads dominate [0:00](https://youtu.be/8ZAs6OevQ8A?t=0).
+- Black swan: A rapid industry pivot to ASICs that dominate both prefill and decode could dramatically reduce demand for general‑purpose GPUs, threatening Nvidia’s market share [5:06](https://youtu.be/8ZAs6OevQ8A?t=306).
+
+**Key insights:**
+- Prefill runs parallel matrix multiplications and is compute‑bound; decode is sequential and memory‑bandwidth‑bound, leading to opposite utilization patterns on the same GPU hardware [2:04‑3:05].
+- Nvidia’s GPUs are underutilized on memory during prefill and underutilized on compute during decode, indicating inefficiency in current data‑center deployments [3:05](https://youtu.be/8ZAs6OevQ8A?t=185).
+- ASIC startups (Groq, Cerebras) leveraged SRAM to achieve higher on‑chip bandwidth, giving them a natural advantage for the decode phase once the workload split became clear [5:06](https://youtu.be/8ZAs6OevQ8A?t=306).
+
+**Jump to:**  
+[1:02](https://youtu.be/8ZAs6OevQ8A?t=62) Prefill vs. decode fundamentals · [3:05](https://youtu.be/8ZAs6OevQ8A?t=185) GPU utilization mismatch · [4:05](https://youtu.be/8ZAs6OevQ8A?t=245) Nvidia’s Dynamo orchestration layer
+
+## Arthur Mensch: Who Will Control Europe's AI? | Podcast | In Good Company
+
+**Norges Bank Investment Management** · 1:04:31 · Dec 16 · [watch](https://www.youtube.com/watch?v=GJPP6OCKa4U)
+
+**Bottom line:**  
+Mistral shows that open‑weight, Europe‑focused AI models can win enterprise contracts by offering lower cost, on‑premise control and sector‑specific performance, but scaling will be limited by chip supply and rising compute costs.
+
+**Signals:**  
+- 🟢 Bullish **Mistral** – hybrid licensing (on‑prem licences + metered API) generates revenue while keeping customers’ data sovereign, cited as a growth driver [3:06](https://youtu.be/GJPP6OCKa4U?t=186)  
+- 🔴 Cautious **Closed‑model providers** – risk of US extraterritorial data access makes European enterprises reluctant [2:03](https://youtu.be/GJPP6OCKa4U?t=123)  
+- 🟡 Mixed **European large‑cap manufacturers** (e.g., Airbus, TotalEnergies) – strong demand for physics‑aware AI, but chip shortage caps scaling [16:21](https://youtu.be/GJPP6OCKa4U?t=981)  
+- 🟢 Bullish **European data‑center capacity** – >200 MW planned for next year, 15 MW already operating, locations in France, Sweden, potential Norway site [21:29](https://youtu.be/GJPP6OCKa4U?t=1289)  
+- 🔴 Cautious **AI‑related GDP impact** – Mensch says $1 AI spend yields ≈$1 incremental growth, current contribution near zero [27:34](https://youtu.be/GJPP6OCKa4U?t=1654)  
+- 🟢 Bullish **Enterprise AI ROI** – shipping client spent $16 m on Mistral services, generated $50 m revenue (~3× return) [29:37](https://youtu.be/GJPP6OCKa4U?t=1777)  
+- 🔴 Cautious **Margin outlook for model providers** – token‑price decline vs. rising compute costs compress margins [13:20](https://youtu.be/GJPP6OCKa4U?t=800)  
+- 🔴 Cautious **Regulatory environment** – EU AI Act adds documentation burdens, may push startups to the U.S. [34:43](https://youtu.be/GJPP6OCKa4U?t=2083)  
+
+**AI & private markets:**  
+- Mistral valued at > €20 bn, founded 2023 by ex‑Google DeepMind researcher (30 y) [0:00](https://youtu.be/GJPP6OCKa4U?t=0)  
+- Open‑weight models cost ~25 % less at scale vs. closed models, using only 2‑3 % of US compute for similar results [5:11](https://youtu.be/GJPP6OCKa4U?t=311) [10:15](https://youtu.be/GJPP6OCKa4U?t=615)  
+- Open‑weight frontier models lag closed models by 4‑6 months, but gap “no longer matters” for most enterprises [4:09](https://youtu.be/GJPP6OCKa4U?t=249)  
+- Mistral aims to increase FLOPs from 2 × 10^25 to ≈10× that (E26 regime) next year to match US‑scale models [14:20](https://youtu.be/GJPP6OCKa4U?t=860)  
+- Staffing: ~300 researchers, ~600 engineers; talent inflow from US, compensation “millions in equity” [36:47](https://youtu.be/GJPP6OCKa4U?t=2207) [37:48](https://youtu.be/GJPP6OCKa4U?t=2268)  
+- Cyber‑security offering: open‑source harden model + closed‑source attack model for European customers [49:10](https://youtu.be/GJPP6OCKa4U?t=2950)  
+
+**Moats, risks & black swans:**  
+- Moat: sector‑specific data (industrial engineering, geospatial, defense) gives Mistral superior performance in cyber and industrial domains [15:20](https://youtu.be/GJPP6OCKa4U?t=920)  
+- Moat: compute‑heavy AI factories with AI‑augmented code generation every 10 minutes, reducing reliance on individual programmers [38:49](https://youtu.be/GJPP6OCKa4U?t=2329)  
+- Moat: cultural “collective‑first” engineering culture, low‑ego, high‑ambiguity tolerance [52:15](https://youtu.be/GJPP6OCKa4U?t=3135)  
+- Risk: service‑layer cut‑off – providers can abruptly revoke access, higher than hardware risk [20:25](https://youtu.be/GJPP6OCKa4U?t=1225)  
+- Risk: grid/power access for new data‑center sites [22:29](https://youtu.be/GJPP6OCKa4U?t=1349)  
+- Black swan: 95 % of AI token economics flowing out of Europe could erode EU R&D leadership [24:30](https://youtu.be/GJPP6OCKa4U?t=1470)  
+
+**Key insights:**  
+- Open‑weight models can achieve comparable results with a fraction of compute, delivering ~25 % cost advantage at scale for enterprises [5:11](https://youtu.be/GJPP6OCKa4U?t=311) [10:15](https://youtu.be/GJPP6OCKa4U?t=615)  
+- Token prices are trending down, turning models into a commodity, while compute costs rise due to memory and logic shortages, squeezing margins [12:18](https://youtu.be/GJPP6OCKa4U?t=738) [13:20](https://youtu.be/GJPP6OCKa4U?t=800)  
+- European enterprises prioritize data sovereignty; US extraterritorial laws create legal risk for closed‑model providers [7:11](https://youtu.be/GJPP6OCKa4U?t=431) [8:13](https://youtu.be/GJPP6OCKa4U?t=493)  
+- AI‑driven capex will shift cost structure: today ~5 % of token revenue goes to energy/construction, but over the next 5 years energy will become a larger cost driver as demand grows [25:31](https://youtu.be/GJPP6OCKa4U?t=1531)  
+
+**Jump to:**  
+[3:06](https://youtu.be/GJPP6OCKa4U?t=186) hybrid licensing model · [21:29](https://youtu.be/GJPP6OCKa4U?t=1289) European data‑center expansion · [29:37](https://youtu.be/GJPP6OCKa4U?t=1777) enterprise AI ROI example
+
+## Skipped as off-topic
+
+- [The TRUTH About Why Crypto Is Under Siege: Encryption, Quantum Computing, & AI for Dummies (Part I)](https://www.youtube.com/shorts/CvklFO3ze5k) — The Wall Street Skinny
+- [Bloomberg News Now: Trump and Xi Discuss Trade, Chips](https://www.youtube.com/watch?v=bdO8InKoeJE) — Bloomberg Podcasts
+
+
+_Summaries by openai/gpt-oss-120b (open-source models)._
